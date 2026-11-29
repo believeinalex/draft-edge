@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: fouled out (13-2-2 in 19 min). Lloyd (Nov 7): a schedule play for week 4 (4 games, Mon–Tue back-to-back), not a long-term hold; was a 14-team add. Nov 16 (Lloyd): 17 minutes; the week-4 schedule play did not pay off.
+Nov 29 (Lloyd): named a week-7 add after about 30 minutes in his last game; PHX 3 games with a back-to-back. Nov 25: fouled out (13-2-2 in 19 min). Lloyd (Nov 7): a schedule play for week 4 (4 games, Mon–Tue back-to-back), not a long-term hold; was a 14-team add. Nov 16 (Lloyd): 17 minutes; the week-4 schedule play did not pay off.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: add, minutes, schedule
+- **Analysis:** One of the under-rostered week-7 adds Lloyd names, same in category and points leagues [23:03, 24:00]. "Played like 30 minutes last game. That's interesting." [23:27] (The transcript reads "Osgad"/"Igodaro"; read as Ighodaro of Phoenix.)
+- **Stat:** Suns play 3 games in week 7, with a Tue-Wed back-to-back [11:00-11:23, 14:48-14:56].
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

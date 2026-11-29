@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: Tre played 20 min (10-4-8) alongside Giddey, a positive sign, but Lloyd still lacks confidence when Giddey plays well. Chicago has one game Fri to Mon. Lloyd (Nov 9): "no reason he's a 12-team league guy. Get that garbage out of here." He didn't start with Powell out and played 14 minutes. Season check (HTB through Nov 5): 18.2 mpg, 10.9 pts, 182nd. A drop for Finn.
+Nov 29: week 7: CHI only 2 games; Powell expected back late in the week. Nov 25: Tre played 20 min (10-4-8) alongside Giddey, a positive sign, but Lloyd still lacks confidence when Giddey plays well. Chicago has one game Fri to Mon. Lloyd (Nov 9): "no reason he's a 12-team league guy. Get that garbage out of here." He didn't start with Powell out and played 14 minutes. Season check (HTB through Nov 5): 18.2 mpg, 10.9 pts, 182nd. A drop for Finn.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule, role
+- **Stat:** Bulls play only 2 games in week 7 [11:41-12:08].
+- **Analysis:** Lloyd expects Norman Powell back toward the end of the week [20:45]. (He does not name Tre; Powell's absence is when Tre's minutes jumped, per earlier notes.)
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

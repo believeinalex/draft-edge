@@ -4,11 +4,17 @@
 
 ## Current take
 
-Lloyd is positive on the role on Oct 22 and Nov 5; Toronto is short of creators without Kawhi Leonard. On Nov 9 he flagged Quickley's (and Barnes') status as deciding whether Collin Murray-Boyles keeps starting, so check the injury report before Monday's lineup. Season check (HTB through Nov 5): 31.8 mpg, 17.4 pts, 5.8 ast, 2.6 3PM, 40.9% FG, 0.0 blk, 82nd. Shooting is still the problem (see the Quickley benching open question, Nov 9). Nov 16 (Lloyd): a solid line with Barnes back; no change. Besperris (Nov 19): a reliable 60-75 player without upside; usable as the chip for a buy low like Brandon Miller or Lendeborg.
+Nov 29: week 7: TOR only 2 games (Tue-Wed back-to-back), done after Wed. Lloyd is positive on the role on Oct 22 and Nov 5; Toronto is short of creators without Kawhi Leonard. On Nov 9 he flagged Quickley's (and Barnes') status as deciding whether Collin Murray-Boyles keeps starting, so check the injury report before Monday's lineup. Season check (HTB through Nov 5): 31.8 mpg, 17.4 pts, 5.8 ast, 2.6 3PM, 40.9% FG, 0.0 blk, 82nd. Shooting is still the problem (see the Quickley benching open question, Nov 9). Nov 16 (Lloyd): a solid line with Barnes back; no change. Besperris (Nov 19): a reliable 60-75 player without upside; usable as the chip for a buy low like Brandon Miller or Lendeborg.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule, injury
+- **Stat:** Raptors play 2 games in week 7, with a Tue-Wed back-to-back, and are done after Wednesday [11:41-12:08, 14:48-14:56, 17:36].
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: outlook, trade

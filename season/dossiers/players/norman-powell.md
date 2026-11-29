@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd is bearish.
+Nov 29 (Lloyd): expects him back late in the week for CHI (2 games). Lloyd is bearish.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: injury, schedule
+- **Analysis:** "Norman Pal [sic] should return towards the end of the week for the Bulls." [20:45] (read as Powell; the transcript is auto-captioned).
+- **Stat:** Bulls play only 2 games in week 7 [11:41-12:08].
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

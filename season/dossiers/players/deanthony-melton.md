@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: Melton 24-4-7 with 8 threes (57% FG, 67% 3P). Lloyd: add while Curry is out, though the shooting is a hot night. Lloyd is bearish. (opening-week single game; season stats are the better guide now)
+Nov 29 (Lloyd): not worth holding through the one-game GSW week. Nov 25: Melton 24-4-7 with 8 threes (57% FG, 67% 3P). Lloyd: add while Curry is out, though the shooting is a hot night. Lloyd is bearish. (opening-week single game; season stats are the better guide now)
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Warriors play 1 game in week 7 (Tuesday), then five days with no games [12:17-13:16].
+- **Analysis:** Lloyd is excited about the "resurgence of DeAnthony Melton", but "for Melton in particular, not worth it" holding through the one-game week [12:42-13:05].
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

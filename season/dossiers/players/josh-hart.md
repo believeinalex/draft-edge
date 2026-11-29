@@ -4,11 +4,16 @@
 
 ## Current take
 
-Nov 25: Hart is cooking with Anunoby out (15-7-12, 3 stl, 2 blk; minutes way up) but Lloyd isn't massively into him rest of season. Out (ankle) as of Nov 5. Nov 16 (Lloyd): moved from 'out (ankle)' to an explicit drop candidate. Fits the drop-candidate list for Finn.
+Nov 29: week 7: NYK 3 games with a Tue-Wed back-to-back. Nov 25: Hart is cooking with Anunoby out (15-7-12, 3 stl, 2 blk; minutes way up) but Lloyd isn't massively into him rest of season. Out (ankle) as of Nov 5. Nov 16 (Lloyd): moved from 'out (ankle)' to an explicit drop candidate. Fits the drop-candidate list for Finn.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Knicks play 3 games in week 7, with a Tue-Wed back-to-back [11:00-11:23, 14:48-14:56].
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

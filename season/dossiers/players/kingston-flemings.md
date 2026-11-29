@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: starting, a 12-team must-roster held through Thanksgiving, but minutes/usage are capped. Light week 4 (3 games, Tue–Thu gap); don't start in weekly leagues. Nov 16 (Lloyd): reverses 'must-roster'; now droppable.
+Nov 29 (Lloyd): a streaming-type add for week 7 on ATL's 3-in-4, not a must-roster. Lloyd: starting, a 12-team must-roster held through Thanksgiving, but minutes/usage are capped. Light week 4 (3 games, Tue–Thu gap); don't start in weekly leagues. Nov 16 (Lloyd): reverses 'must-roster'; now droppable.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: add, schedule
+- **Analysis:** A week-7 add Lloyd names (same in category and points leagues): "not a must-roster player just through all of it... you want to just hit the right schedule" [23:30-23:38, 24:00]. He cites the Hawks' three-in-four period (Tue/Wed/Fri) as a strong schedule [23:30].
+- **Stat:** Hawks play 3 games in four nights (Tue, Wed back-to-back, Fri Cup quarterfinal vs Philadelphia) [13:36-14:17].
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

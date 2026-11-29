@@ -2,11 +2,18 @@
 
 ## Current take
 
-Nov 25: Edey played 9 min with ankle soreness (7-4, 2 blk, 21 fantasy points). Lloyd wouldn't drop; thinks Memphis is being cautious and it may be a Thanksgiving rest. Lloyd expected his minutes to ramp up (Oct 22) and saw signs on Nov 4 (25 min). Season check (HTB through Nov 5): 20.7 mpg, 8.1 reb, 1.6 blk, 55.3% FG, 141st. A buy-low target in the Edey open questions (Nov 9) if Drew will sell at his current rank.
+Nov 29: Weekly leagues: Lloyd would sit him in week 7; MEM has a back-to-back he may rest for. Nov 25: Edey played 9 min with ankle soreness (7-4, 2 blk, 21 fantasy points). Lloyd wouldn't drop; thinks Memphis is being cautious and it may be a Thanksgiving rest. Lloyd expected his minutes to ramp up (Oct 22) and saw signs on Nov 4 (25 min). Season check (HTB through Nov 5): 20.7 mpg, 8.1 reb, 1.6 blk, 55.3% FG, 141st. A buy-low target in the Edey open questions (Nov 9) if Drew will sell at his current rank.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: rest, schedule, weekly
+- **Analysis:** Memphis has a Tue-Wed back-to-back; Edey "probably sits one of them" [23:11].
+- **Analysis:** In weekly leagues Lloyd is "not playing Zach Edey for this week" [24:46-24:54].
+- **Stat:** Grizzlies play 3 games in week 7, including the Cup quarterfinal vs Portland on Saturday [2:44, 11:00-11:23].
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: 12-team center option if he keeps starting. Nov 16 (Lloyd): still fine off the bench.
+Nov 29 (Lloyd): expects him back this week but the team is cagey; OKC has 3 games. Lloyd: 12-team center option if he keeps starting. Nov 16 (Lloyd): still fine off the bench.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: injury, minutes
+- **Analysis:** "I think Aday Mara probably returns this week. That's my expectation, but again, they're being very coy with that." [20:24-20:33]
+- **Stat:** Thunder play 3 games in week 7 [11:00-11:23].
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

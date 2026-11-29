@@ -4,11 +4,17 @@
 
 ## Current take
 
-Lloyd is content on Oct 22 and Nov 5: big minutes and assists next to Anthony Davis. Season check (HTB through Nov 5): 35.8 mpg, 19.6 pts, 9.5 ast, 40.6% FG, 33rd. Nov 16 (Lloyd): a buy-low, not a worry. Earlier notes were content with his role; this one is about shooting luck, not role. Hold through the regression. Besperris (Nov 19): a build-specific player; trading him for Miller only makes sense as a build fix.
+Nov 29: week 7: WAS 3 games. Lloyd is content on Oct 22 and Nov 5: big minutes and assists next to Anthony Davis. Season check (HTB through Nov 5): 35.8 mpg, 19.6 pts, 9.5 ast, 40.6% FG, 33rd. Nov 16 (Lloyd): a buy-low, not a worry. Earlier notes were content with his role; this one is about shooting luck, not role. Hold through the regression. Besperris (Nov 19): a build-specific player; trading him for Miller only makes sense as a build fix.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Wizards play 3 games in week 7 [11:00-11:23].
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: trade

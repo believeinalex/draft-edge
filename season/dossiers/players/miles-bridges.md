@@ -4,11 +4,16 @@
 
 ## Current take
 
-Nov 25: Lloyd says Bridges' hot start is gone (25 min, 2 pts, 13% FG; outside top 100 over last two weeks) but holds; he is settling where he should. Lloyd (Nov 5): a "huge sell high", because the steals won't last, but Phoenix's schedule is good if you keep him. Season check (HTB through Nov 5): 32.7 mpg, 17.3 pts, 7.0 reb, 1.5 stl, 2.2 3PM, 41st, far above his 103rd-ranked projection. Shop him for a better-projected player, especially one who helps blocks or rebounds. Nov 16 (Lloyd): the minutes trend is now against him (4 straight games under 29), which strengthens the Nov 5 sell-high call. Shop him rather than wait.
+Nov 29: week 7: PHX 3 games with a Tue-Wed back-to-back. Nov 25: Lloyd says Bridges' hot start is gone (25 min, 2 pts, 13% FG; outside top 100 over last two weeks) but holds; he is settling where he should. Lloyd (Nov 5): a "huge sell high", because the steals won't last, but Phoenix's schedule is good if you keep him. Season check (HTB through Nov 5): 32.7 mpg, 17.3 pts, 7.0 reb, 1.5 stl, 2.2 3PM, 41st, far above his 103rd-ranked projection. Shop him for a better-projected player, especially one who helps blocks or rebounds. Nov 16 (Lloyd): the minutes trend is now against him (4 straight games under 29), which strengthens the Nov 5 sell-high call. Shop him rather than wait.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Suns play 3 games in week 7, with a Tue-Wed back-to-back [11:00-11:23, 14:48-14:56].
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

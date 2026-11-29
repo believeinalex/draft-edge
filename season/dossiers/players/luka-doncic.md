@@ -4,11 +4,17 @@
 
 ## Current take
 
-The best player in fantasy. Sat the first night of the Lakers' Nov 8–9 back-to-back, so watch for rest days on back-to-backs. Season check (HTB through Nov 5): 1st (38.5 pts, 5.9 3PM). Nov 16 (Lloyd): free-throw percentage may be a real improvement, not a hot streak.
+Nov 29: week 7: LAL 3 games; week 8 is a one-game week for LAL. The best player in fantasy. Sat the first night of the Lakers' Nov 8–9 back-to-back, so watch for rest days on back-to-backs. Season check (HTB through Nov 5): 1st (38.5 pts, 5.9 3PM). Nov 16 (Lloyd): free-throw percentage may be a real improvement, not a hot streak.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule, rest
+- **Stat:** Lakers play 3 games in week 7 [11:00-11:23]; next week (week 8) the Lakers are one of two one-game teams, with Dallas [12:25].
+- **Analysis:** Lloyd had LeBron on his weekly-league sit list, but that was "an artifact of their previous schedule": LeBron is fine to play this week [24:32]. (He also said the Tue-Fri three-in-four was "not great for LeBron" at [13:44], then corrected himself; the Lakers do not have that stretch.)
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

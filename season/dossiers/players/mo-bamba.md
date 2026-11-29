@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd (Nov 5): a deep-league stream at best. Relevant to the Bamba-for-Robert Williams open question (Nov 9). Nov 16 (Lloyd): a pickup while Hayes is out; relevant to the Bamba-for-Williams question.
+Nov 29: week 7: UTA 3 games. Lloyd (Nov 5): a deep-league stream at best. Relevant to the Bamba-for-Robert Williams open question (Nov 9). Nov 16 (Lloyd): a pickup while Hayes is out; relevant to the Bamba-for-Williams question.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Jazz play 3 games in week 7 [11:00-11:23].
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

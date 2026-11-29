@@ -4,11 +4,16 @@
 
 ## Current take
 
-Lloyd: a 12-team player for now. Questionable for Mon Nov 9 vs Houston with most of Denver because of the Mexico City travel delay; check before lock. DeRozan's and Spencer Jones's returns could squeeze the wings. Season check (HTB through Nov 5): 35.1 mpg, 14.6 pts, 2.1 stl, 2.0 3PM, 54.9% FG, 59th.
+Nov 29: week 7: DEN 3 games. Lloyd: a 12-team player for now. Questionable for Mon Nov 9 vs Houston with most of Denver because of the Mexico City travel delay; check before lock. DeRozan's and Spencer Jones's returns could squeeze the wings. Season check (HTB through Nov 5): 35.1 mpg, 14.6 pts, 2.1 stl, 2.0 3PM, 54.9% FG, 59th.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Nuggets play 3 games in week 7 [11:00-11:23].
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

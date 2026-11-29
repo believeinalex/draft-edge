@@ -4,11 +4,16 @@
 
 ## Current take
 
-Nov 25: a listener floated Anthony Black as a sweetener to dump Suggs' contract for Orlando to start Kevin Porter. Lloyd calls that unknowable and thinks Porter expectations are wild. Lloyd saw his 32 opening-night minutes as a pleasant surprise. Now out (knee); season line 3 GP, 33.4 mpg, 35.7% FG. The note mainly says Orlando will give him starter minutes when he is healthy. Besperris (Nov 19): ramping up in Orlando.
+Nov 29: week 7: ORL only 2 games. Nov 25: a listener floated Anthony Black as a sweetener to dump Suggs' contract for Orlando to start Kevin Porter. Lloyd calls that unknowable and thinks Porter expectations are wild. Lloyd saw his 32 opening-night minutes as a pleasant surprise. Now out (knee); season line 3 GP, 33.4 mpg, 35.7% FG. The note mainly says Orlando will give him starter minutes when he is healthy. Besperris (Nov 19): ramping up in Orlando.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Magic play only 2 games in week 7 [11:32-12:08].
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

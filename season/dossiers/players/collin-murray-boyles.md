@@ -2,11 +2,18 @@
 
 ## Current take
 
-Lloyd: hold (Oct 22); now starting over Poeltl. Nov 16 (Lloyd): hold; Lloyd is convinced he is better than the start. Concussion protocol (Nov 19), not an illness.
+Nov 29: Weekly leagues: Lloyd would sit him in week 7 (TOR 2 games). Lloyd: hold (Oct 22); now starting over Poeltl. Nov 16 (Lloyd): hold; Lloyd is convinced he is better than the start. Concussion protocol (Nov 19), not an illness.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Raptors play 2 games in week 7, done after Wednesday [11:41-12:08, 17:36].
+- **Analysis:** In weekly leagues Lloyd is "not playing" Collin Murray-Boyles in week 7 (a highly rostered player he would sit given the schedule) [24:39-24:54].
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: injury

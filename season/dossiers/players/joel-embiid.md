@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: out again with illness; the next six Sixers games include two back-to-backs, so at most two Embiid games. Lloyd: healthy so far and a 30th-ranked player; sell for top 40 if offered. Nov 16 (Lloyd): sat the game; Lloyd expected him back Monday. Besperris (Nov 19): still a buy low despite 40% FG; 22nd over the last week.
+Nov 29: week 7: three games in four nights (Tue/Wed/Fri); Lloyd flags rest risk. Nov 25: out again with illness; the next six Sixers games include two back-to-backs, so at most two Embiid games. Lloyd: healthy so far and a 30th-ranked player; sell for top 40 if offered. Nov 16 (Lloyd): sat the game; Lloyd expected him back Monday. Besperris (Nov 19): still a buy low despite 40% FG; 22nd over the last week.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule, rest
+- **Stat:** 76ers play 3 games in four nights in week 7: Tue, Wed (back-to-back), Fri (Cup quarterfinal vs Atlanta) [13:36-14:17].
+- **Analysis:** "That is not great at all... not great for LeBron or Embiid" [13:44-13:58]. Lloyd later corrected the LeBron half (see LeBron), but kept the concern for Embiid.
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

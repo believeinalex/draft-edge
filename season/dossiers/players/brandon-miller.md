@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: Miller scored 35 on 40 usage (4 threes, 3 stl, 52%, 100% FT; 32nd last two weeks) with Hornets guards out. Lloyd stays steadfast: the role is real, but not a 34% shooter and bad games will come. Out as of Nov 9, alongside Knueppel (4+ weeks) and Schröder (2+ weeks); return timing not given in the episode, so check the injury report. When healthy: high volume, poor efficiency (Lloyd). Season check (HTB through Nov 5): 22.0 pts, 3.0 3PM, 35.9% FG, 92nd. Nov 16 (Lloyd): back from injury and played badly, but he calls it the easiest buy-low there is. Hold; for Finn, don't sell at the bottom. Besperris (Nov 19) makes him the week's top buy low (a hot run is coming; buy for a player ranked about 80). For Finn: hold, don't sell.
+Nov 29: week 7: CHA only 2 games, done after Wed; Schröder and Allen expected back (Lloyd); that may trim the usage Miller got with the guards out (my inference, not Lloyd's). Nov 25: Miller scored 35 on 40 usage (4 threes, 3 stl, 52%, 100% FT; 32nd last two weeks) with Hornets guards out. Lloyd stays steadfast: the role is real, but not a 34% shooter and bad games will come. Out as of Nov 9, alongside Knueppel (4+ weeks) and Schröder (2+ weeks); return timing not given in the episode, so check the injury report. When healthy: high volume, poor efficiency (Lloyd). Season check (HTB through Nov 5): 22.0 pts, 3.0 3PM, 35.9% FG, 92nd. Nov 16 (Lloyd): back from injury and played badly, but he calls it the easiest buy-low there is. Hold; for Finn, don't sell at the bottom. Besperris (Nov 19) makes him the week's top buy low (a hot run is coming; buy for a player ranked about 80). For Finn: hold, don't sell.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule, role
+- **Stat:** Hornets play only 2 games in week 7 and are done after Wednesday [11:41-12:08, 17:36].
+- **Analysis:** Lloyd expects Dennis Schröder back this week, with Grayson Allen "also back"; he says how this plays out for Christian Anderson and the Hornets guards is unclear [20:50-20:57]. (He does not name Miller; the Nov 25 take on Miller's 40 usage came with the guards out.)
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

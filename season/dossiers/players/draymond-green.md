@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: 11 assists. Lloyd: not a must in 12-team leagues (Oct 22); an assists-only option (Nov 5). Season check (HTB through Nov 5): 26.6 mpg, 3.2 pts, 6.3 ast, 38.9% FG, 151st.
+Nov 29 (Lloyd): a fringe hold through the one-game GSW week. Nov 25: 11 assists. Lloyd: not a must in 12-team leagues (Oct 22); an assists-only option (Nov 5). Season check (HTB through Nov 5): 26.6 mpg, 3.2 pts, 6.3 ast, 38.9% FG, 151st.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Warriors play 1 game in week 7 (Tuesday), then five days with no games [12:17-13:16].
+- **Analysis:** "Draymond's a fringe guy. You're not holding for five zeros for the most part." [19:07-19:15] Lloyd would not start any Warriors in a weekly league [24:17-24:24].
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

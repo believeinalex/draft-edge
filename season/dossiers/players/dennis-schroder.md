@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: out but might return in a game or two. Lloyd: drop now that Coby White is back.
+Nov 29 (Lloyd): expects him back this week. Nov 25: out but might return in a game or two. Lloyd: drop now that Coby White is back.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Analysis:** "We'll get Dennis Schroder, I think, back for the Hornets" this week [20:50].
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

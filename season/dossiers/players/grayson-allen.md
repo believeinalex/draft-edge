@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd (Nov 9): the clear must-grab with Knueppel, Schröder and Miller out. Nov 16 (Lloyd): hold, but the two-game week limits him.
+Nov 29 (Lloyd): expects him back this week. Lloyd (Nov 9): the clear must-grab with Knueppel, Schröder and Miller out. Nov 16 (Lloyd): hold, but the two-game week limits him.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-11-29 · Locked On Fantasy Basketball (Josh Lloyd): week 7 preview (Mon Nov 30 – Sun Dec 6, combined with week 8)
+Source: sources/2026-11-29_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Analysis:** Grayson Allen "should also be back" this week alongside Schröder [20:50-20:57].
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt
