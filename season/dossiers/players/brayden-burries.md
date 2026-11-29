@@ -2,11 +2,15 @@
 
 ## Current take
 
-Lloyd (Nov 7): now a starter for the rest of the season with minutes upside; a 12-team must-roster after his Nov 6 breakout, though he won't repeat it. Reverses his Nov 5 "droppable." Bucks have 4 games in week 4. Nov 16 (Lloyd): reverses his Nov 7 'must-roster'; now droppable.
+Nov 28 (King): 20/7/5 with 2 stl, a good game (name garbled in transcript). Lloyd (Nov 7): now a starter for the rest of the season with minutes upside; a 12-team must-roster after his Nov 6 breakout, though he won't repeat it. Reverses his Nov 5 "droppable." Bucks have 4 games in week 4. Nov 16 (Lloyd): reverses his Nov 7 'must-roster'; now droppable.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: usage
+- **Stat:** 20 pts, 7 reb, 5 ast, 2 stl, and big free throws down the stretch (transcribed "Braden Barry"; identification inferred from the Bucks roster). [17:28-17:36]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

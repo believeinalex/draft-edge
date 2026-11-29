@@ -2,11 +2,15 @@
 
 ## Current take
 
-Nov 25: Diabate (double-double, 38 min) is a must-roster, still rostered ~66%; a backup big got only 8 min. Lloyd: rosterable, overrated at his current rank. Season check (HTB through Nov 5): 74th. Nov 16 (Lloyd): upgrades from 'rosterable' to 'must player'.
+Nov 28 (King): sat out vs Brooklyn (doubtful/questionable; reason not given). Check the injury report. Nov 25: Diabate (double-double, 38 min) is a must-roster, still rostered ~66%; a backup big got only 8 min. Lloyd: rosterable, overrated at his current rank. Season check (HTB through Nov 5): 74th. Nov 16 (Lloyd): upgrades from 'rosterable' to 'must player'.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: injury
+- **Reported:** Didn't play (transcribed "Musa Diab"). Host says he was doubtful or questionable and he wasn't sure whether he was formally ruled out. Ryan Kalkbrenner started. [7:00-7:10]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

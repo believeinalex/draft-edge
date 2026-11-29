@@ -2,11 +2,15 @@
 
 ## Current take
 
-Lloyd (Nov 7): a week-4 streamer and priority add in category leagues (10-and-6 with good percentages, 4 games). Earlier call was drop. Nov 16 (Lloyd): reverses his Nov 7 week-4 streamer/priority-add call; now a drop.
+Nov 28 (King): 15 pts, nothing else; not a hold. Lloyd (Nov 7): a week-4 streamer and priority add in category leagues (10-and-6 with good percentages, 4 games). Earlier call was drop. Nov 16 (Lloyd): reverses his Nov 7 week-4 streamer/priority-add call; now a drop.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: outlook
+- **Stat:** 15 pts off the bench with little else (transcribed "Obi-Wan"). "You don't need to be holding him at all." [10:00-10:09]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

@@ -4,11 +4,17 @@
 
 ## Current take
 
-Lloyd is content on Oct 22 and Nov 5: big minutes and assists next to Anthony Davis. Season check (HTB through Nov 5): 35.8 mpg, 19.6 pts, 9.5 ast, 40.6% FG, 33rd. Nov 16 (Lloyd): a buy-low, not a worry. Earlier notes were content with his role; this one is about shooting luck, not role. Hold through the regression. Besperris (Nov 19): a build-specific player; trading him for Miller only makes sense as a build fix.
+Nov 28 (King): 19 pts, 7 ast; nothing new, he is who he is. Coach Keefe fired after the game (Wizards 7-13); interim coach Adam Caphorn. Lloyd is content on Oct 22 and Nov 5: big minutes and assists next to Anthony Davis. Season check (HTB through Nov 5): 35.8 mpg, 19.6 pts, 9.5 ast, 40.6% FG, 33rd. Nov 16 (Lloyd): a buy-low, not a worry. Earlier notes were content with his role; this one is about shooting luck, not role. Hold through the regression. Besperris (Nov 19): a build-specific player; trading him for Miller only makes sense as a build fix.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: outlook
+- **Stat:** 19 pts, 7 ast (transcribed "Trey Young"). [3:17-3:26]
+- **Analysis:** "Not really a lot to say about Trae Young. He just kind of is who he is." [3:26]
+- **Reported:** Wizards fired head coach Brian Keefe after this game (team 7-13). Host believes Adam Caphorn (as transcribed; coach of the Australian Boomers) becomes interim head coach and is positioned for the full-time job. [3:42-4:26]
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: trade

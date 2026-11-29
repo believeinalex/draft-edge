@@ -2,11 +2,15 @@
 
 ## Current take
 
-Lloyd (Nov 7): playing well, but with Demin returning and a 2-game week he doesn't expect it to last; a drop for week 4.
+Nov 28 (King): out "for a while"; no details in this episode. Lloyd (Nov 7): playing well, but with Demin returning and a 2-game week he doesn't expect it to last; a drop for week 4.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: injury
+- **Reported:** "Not coming back for a while" (host's words; no injury details or timeline given). [5:13]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

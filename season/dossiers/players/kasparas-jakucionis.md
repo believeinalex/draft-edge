@@ -2,11 +2,15 @@
 
 ## Current take
 
-Fringe; Jenkins's rotation is unsettled. Nov 16 (Lloyd): one big game; not a pickup.
+Nov 28 (King): apparently out vs OKC; name garbled in transcript, no details. Fringe; Jenkins's rotation is unsettled. Nov 16 (Lloyd): one big game; not a pickup.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: injury
+- **Reported:** Apparently out for this game (transcribed "Yakonis"; read as Kasparas Jakucionis). [17:52]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

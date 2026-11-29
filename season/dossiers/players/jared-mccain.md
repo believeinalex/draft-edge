@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: moved to the bench; 9 pts in 28 min; "dud of the night"; Lloyd says drop in standard formats. Lloyd: drop. Nov 16 (Lloyd): drop call stands.
+Nov 28 (King): 4-of-16 in 31 min; streamer for points/threes only. Nov 25: moved to the bench; 9 pts in 28 min; "dud of the night"; Lloyd says drop in standard formats. Lloyd: drop. Nov 16 (Lloyd): drop call stands.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: usage, shooting
+- **Stat:** 31 min off the bench, 4-of-16 FG. [13:32]
+- **Analysis:** "This is why you don't have to roster him." Streamable for points and threes, but "he just doesn't do enough to be rostered." [13:32-13:49]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

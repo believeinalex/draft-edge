@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd: assists will drop. Nov 16 (Lloyd): out Sunday; the assists Lloyd expected to drop went to Quenton Jackson.
+Nov 28 (King): 9 ast, 2 stl but 3-of-15 FG; must-roster the rest of the way, but the ceiling falls when Haliburton returns. Lloyd: assists will drop. Nov 16 (Lloyd): out Sunday; the assists Lloyd expected to drop went to Quenton Jackson.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: usage, outlook
+- **Stat:** 9 ast, 2 stl, 9 pts on 3-of-15 FG. [9:46]
+- **Analysis:** "Once Haliburton is back, we reevaluate. I do think he will be must roster rest of season, but his ceiling will obviously drop quite significantly." [9:46-10:00]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

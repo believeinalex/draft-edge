@@ -2,11 +2,15 @@
 
 ## Current take
 
-Nov 25: Maxey scored 30 with 6 ast in 37 min; Lloyd calls the game incredibly good though behind last season's level. Lloyd expects his usage to settle lower. Nov 16 (Lloyd): 16th on the season, in line with his expectation.
+Nov 28 (King): fine numbers (no line given) in a blowout loss with the stars out. Nov 25: Maxey scored 30 with 6 ast in 37 min; Lloyd calls the game incredibly good though behind last season's level. Lloyd expects his usage to settle lower. Nov 16 (Lloyd): 16th on the season, in line with his expectation.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: usage
+- **Stat:** Host is "pretty happy with the numbers that we got here considering the result" (no line given; transcribed "Tyrese Maxi"). [19:03-19:11]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

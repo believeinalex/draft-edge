@@ -2,11 +2,15 @@
 
 ## Current take
 
-Nov 25: out again with illness; the next six Sixers games include two back-to-backs, so at most two Embiid games. Lloyd: healthy so far and a 30th-ranked player; sell for top 40 if offered. Nov 16 (Lloyd): sat the game; Lloyd expected him back Monday. Besperris (Nov 19): still a buy low despite 40% FG; 22nd over the last week.
+Nov 28 (King): sat out vs Houston; expected back for the next game per the host. Nov 25: out again with illness; the next six Sixers games include two back-to-backs, so at most two Embiid games. Lloyd: healthy so far and a 30th-ranked player; sell for top 40 if offered. Nov 16 (Lloyd): sat the game; Lloyd expected him back Monday. Besperris (Nov 19): still a buy low despite 40% FG; 22nd over the last week.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: injury
+- **Reported:** Out vs Houston. Host expects him and LeBron James to "both come back presumably in the next game." 76ers lost by almost 40. [18:18-18:43]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

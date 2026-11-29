@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: only appears in a listener trade speculation (Black as a sweetener in a Suggs dump). Besperris (Nov 19): sell high before Banchero returns (about two weeks) and Suggs ramps up.
+Nov 28 (King): missed the Wizards game, reason not stated (host guesses the opponent). Expected to return; Bitadze's spike is tied to his absence. Nov 25: only appears in a listener trade speculation (Black as a sweetener in a Suggs dump). Besperris (Nov 19): sell high before Banchero returns (about two weeks) and Suggs ramps up.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: injury, role
+- **Reported:** Out for this game. [2:06-2:15]
+- **Speculation:** Host says the absence "could have had something to do with the opposition" (no reason given). [2:15]
+- **Analysis:** Goga Bitadze got a bigger role in his absence and returns to streamer status once Black is back. [2:19-2:32]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

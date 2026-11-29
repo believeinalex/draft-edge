@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: 13-14 with 2 blk in 20+ min for the 3rd or 4th straight game; Lloyd: grab if on waivers. Lloyd (Nov 7): looks dreadful, but hold as a handcuff: top-50 if Miles Turner goes down. Nov 16 (Lloyd): hold; a rare good game.
+Nov 28 (King): 30/13 in 31 min after Turner's knee injury; if Turner misses time, "all systems go." Minutes were already in the low 20s. Nov 25: 13-14 with 2 blk in 20+ min for the 3rd or 4th straight game; Lloyd: grab if on waivers. Lloyd (Nov 7): looks dreadful, but hold as a handcuff: top-50 if Miles Turner goes down. Nov 16 (Lloyd): hold; a rare good game.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: role, minutes, injury
+- **Stat:** 30 pts, 13 reb, 1 stl, 1 blk and a couple of threes in 31 min (transcribed "KL Wear"). [16:07]
+- **Reported:** Minutes had stabilized in the low 20s over the last week and he was doing enough to be rostered. [16:16-16:25]
+- **Analysis:** "If Myles Turner misses time here, it is all systems go on [Ware]." [16:25-16:32]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

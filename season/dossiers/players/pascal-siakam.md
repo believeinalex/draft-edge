@@ -2,11 +2,16 @@
 
 ## Current take
 
-Fine. Nov 16 (Lloyd): efficient scoring night, 65th for the season. Besperris (Nov 19): a chip for Duren.
+Nov 28 (King): 14/5/4, below his usual; production is scoring-dependent. Fine. Nov 16 (Lloyd): efficient scoring night, 65th for the season. Besperris (Nov 19): a chip for Duren.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: usage
+- **Stat:** 14 pts, 5 reb, 4 ast, "pretty poor by his standards." [9:17]
+- **Analysis:** When he isn't scoring a lot he doesn't do much else. [9:27]
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: trade

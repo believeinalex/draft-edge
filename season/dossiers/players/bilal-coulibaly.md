@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: a defensive stream only. Nov 16 (Lloyd): a reliable steals/blocks stream.
+Nov 28 (King): started with AD out; 15 pts and four 3s but no stocks, so streamers got an off-profile line. Lloyd: a defensive stream only. Nov 16 (Lloyd): a reliable steals/blocks stream.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: role, defense
+- **Reported:** Moved into the starting lineup (transcribed "Bellar Koulibali"; Anthony Davis was out). [2:44]
+- **Stat:** 15 pts with four threes and no defensive stats, which the host calls weird for him ("normally defense and not much else"). Streamers got something but "probably not what you wanted." [2:44-3:02]
+- **Reported:** Wizards fired head coach Brian Keefe after this game (team 7-13). Host believes Adam Caphorn (as transcribed; coach of the Australian Boomers) becomes interim head coach and is positioned for the full-time job. [3:42-4:26]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

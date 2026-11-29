@@ -4,11 +4,15 @@
 
 ## Current take
 
-Nov 25: Lloyd calls Sharpe a patience win (31 min, 11-14-5, 3 stl, 2 blk; top 50 last two weeks, 82nd season) and sees no one coming for the role; Mo Wagner knee soreness is a further tailwind. Hold. Lloyd flipped back to a hold on Nov 9: after 6-4-6 with 2 stl and 2 blk in 20 minutes, he calls Sharpe "a must-roster guy", pencils him in for 25–27 minutes, thinks the assists are real, and would probably hold through the Nets' 2-game week (though he gets it if you don't). On Nov 7 he'd said to cut now if you were thinking about it. Season check (HTB through Nov 5): 23.1 mpg, 7.1 reb, 2.6 ast, 1.1 blk, 50% FG, 170th. Back-of-roster hold for blocks and FG%; only cut for a clear schedule gain this week.
+Nov 28 (King): 19/12/5 with 3 stl, 1 blk vs Charlotte; a very good line, with a soft-matchup caveat. Nov 25: Lloyd calls Sharpe a patience win (31 min, 11-14-5, 3 stl, 2 blk; top 50 last two weeks, 82nd season) and sees no one coming for the role; Mo Wagner knee soreness is a further tailwind. Hold. Lloyd flipped back to a hold on Nov 9: after 6-4-6 with 2 stl and 2 blk in 20 minutes, he calls Sharpe "a must-roster guy", pencils him in for 25–27 minutes, thinks the assists are real, and would probably hold through the Nets' 2-game week (though he gets it if you don't). On Nov 7 he'd said to cut now if you were thinking about it. Season check (HTB through Nov 5): 23.1 mpg, 7.1 reb, 2.6 ast, 1.1 blk, 50% FG, 170th. Back-of-roster hold for blocks and FG%; only cut for a clear schedule gain this week.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: usage
+- **Stat:** 19 pts, 12 reb, 5 ast, 3 stl, 1 blk; hit his only three (transcribed "Dron Sharp"). "A really good line," though not surprising against the Hornets. [5:30-5:46]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

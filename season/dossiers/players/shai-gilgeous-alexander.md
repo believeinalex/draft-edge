@@ -2,11 +2,15 @@
 
 ## Current take
 
-Nov 25: Shai 32-3-5, 5/7 FT, 2 blk; 26th. Lloyd: a bit of a buy low but unlikely to land him for a top 20 player. Elite volume. Nov 16 (Lloyd): 22nd; a buy-low. Besperris (Nov 19): a buy low; expects top-5 by January as his twos and free throws recover.
+Nov 28 (King): 34 pts on 28 shots, 8 ast in a home loss to the Bucks. Nov 25: Shai 32-3-5, 5/7 FT, 2 blk; 26th. Lloyd: a bit of a buy low but unlikely to land him for a top 20 player. Elite volume. Nov 16 (Lloyd): 22nd; a buy-low. Besperris (Nov 19): a buy low; expects top-5 by January as his twos and free throws recover.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: usage
+- **Stat:** 34 pts on 28 shots, 8 ast. Host says "outside of those two" (Shai and Ajay Mitchell) there were few positives in the Thunder loss. [12:50-13:08]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

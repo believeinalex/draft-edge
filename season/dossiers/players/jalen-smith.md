@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: still out with illness (Lloyd jokes about six straight days). Lloyd: was an add (Oct 22); now a drop window, with a hand injury, Claxton back and a light schedule.
+Nov 28 (King): back as a starter (9 pts, 12 reb, 1 blk) and well ahead of Claxton in the rotation, reassuring. Nov 25: still out with illness (Lloyd jokes about six straight days). Lloyd: was an add (Oct 22); now a drop window, with a hand injury, Claxton back and a light schedule.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: role, minutes
+- **Reported:** Back in the starting lineup (transcribed "Jaylen Smith"). [10:17]
+- **Stat:** 9 pts, 12 reb, 1 blk. [10:17-10:29]
+- **Analysis:** "Well ahead of Nick Claxton in the rotation," which the host calls very reassuring for Smith owners. [10:29-10:36]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

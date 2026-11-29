@@ -2,11 +2,15 @@
 
 ## Current take
 
-Nov 25: minutes fell to 25; still top 100 over last two weeks but needs 30+ a night. Lloyd: give it time. Nov 16 (Lloyd): buy low; minutes capped around 20 so far. Besperris (Nov 19): usage is huge in about 22 minutes; the buy-low window has likely closed.
+Nov 28 (King): 37 pts, 3 stl, 8/9 FT in a two-point loss; carried the Hornets. Nov 25: minutes fell to 25; still top 100 over last two weeks but needs 30+ a night. Lloyd: give it time. Nov 16 (Lloyd): buy low; minutes capped around 20 so far. Besperris (Nov 19): usage is huge in about 22 minutes; the buy-low window has likely closed.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: usage
+- **Stat:** 37 pts, 3 stl; 8-of-9 FT (transcribed "Kobe White"). Had a chance to win at the end; host thought the final no-call on Day'Ron Sharpe was a foul. [6:17-6:52]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

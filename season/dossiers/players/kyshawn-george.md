@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd: sell only for a top-60 player. Nov 16 (Lloyd): regression arrived; not worried. Besperris (Nov 19): fair value for Brandon Miller, light on name power.
+Nov 28 (King): 13/5/4 with 2 blk, 1 stl and 9-of-10 FT despite poor shooting. Wizards coaching change pending effect. Lloyd: sell only for a top-60 player. Nov 16 (Lloyd): regression arrived; not worried. Besperris (Nov 19): fair value for Brandon Miller, light on name power.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: shooting
+- **Stat:** 13 pts, 5 reb, 4 ast, 2 blk, 1 stl, 9 of 10 FT. Shot poorly but "still a decent game." (transcribed "Khan George") [3:02-3:10]
+- **Reported:** Wizards fired head coach Brian Keefe after this game (team 7-13). Host believes Adam Caphorn (as transcribed; coach of the Australian Boomers) becomes interim head coach and is positioned for the full-time job. [3:42-4:26]
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: trade

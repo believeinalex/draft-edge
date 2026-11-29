@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: started, 2 pts, 0 shots made in 19 min; Lloyd is torn, holds in a 12-team but says dropping makes sense. Lloyd (Nov 7): benched behind Herro and Burries and looking terrible; give him one or two more games, maybe a week, then move on. Top-70 upside only if a Bucks guard gets hurt. Nov 16 (Lloyd): hold through the illness.
+Nov 28 (King): 28 pts, 7 threes, 6 ast with Herro out, probably his best game this year; host doubts it repeats once Herro returns. Nov 25: started, 2 pts, 0 shots made in 19 min; Lloyd is torn, holds in a 12-team but says dropping makes sense. Lloyd (Nov 7): benched behind Herro and Burries and looking terrible; give him one or two more games, maybe a week, then move on. Top-70 upside only if a Bucks guard gets hurt. Nov 16 (Lloyd): hold through the illness.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: usage, outlook
+- **Stat:** 28 pts, 6 ast, 1 stl, 7 threes with Tyler Herro out; "almost certainly his best game of the season." "This is why we drafted him as a top 50 player." [16:32-16:56]
+- **Analysis:** Not convinced it repeats, because Herro "will come back" and doesn't fit around these players. [16:56-17:10]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

@@ -2,11 +2,15 @@
 
 ## Current take
 
-Lloyd: hold at about 20 mpg. Nov 16 (Lloyd): borderline 12-team on defensive stats.
+Nov 28 (King): 13 pts, 1 stl in 24 min; build-dependent hold. Lloyd: hold at about 20 mpg. Nov 16 (Lloyd): borderline 12-team on defensive stats.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: minutes
+- **Stat:** 13 pts, 4 (line transcribed "13 and four"), 1 stl in 24 min. "You know what you're getting with him. If he fits your build, you hold on to him." [13:49]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

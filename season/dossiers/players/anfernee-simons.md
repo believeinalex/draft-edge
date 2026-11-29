@@ -2,11 +2,15 @@
 
 ## Current take
 
-Lloyd: drop. Nov 16 (Lloyd): drop call reinforced.
+Nov 28 (King): 9 pts; hit or miss, threes only. Lloyd: drop. Nov 16 (Lloyd): drop call reinforced.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: shooting
+- **Stat:** 9 pts (transcribed "Anthony Simons"). "Very hit or miss at the moment. If you need threes, you can give him a look, but there are no guarantees." [19:25-19:32]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

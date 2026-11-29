@@ -2,11 +2,15 @@
 
 ## Current take
 
-Nov 25: 13-4, 2 threes, 2 blk; 141st last two weeks, 88th season; Lloyd expects further drop. Lloyd: expected regression came. Nov 16 (Lloyd): regression arrived, as predicted. Besperris (Nov 19): still a sell high for a top-60 return; 197th over the last week.
+Nov 28 (King): 17/6 in a blowout; minutes limited. Nov 25: 13-4, 2 threes, 2 blk; 141st last two weeks, 88th season; Lloyd expects further drop. Lloyd: expected regression came. Nov 16 (Lloyd): regression arrived, as predicted. Besperris (Nov 19): still a sell high for a top-60 return; 197th over the last week.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: minutes
+- **Stat:** 17 pts, 6 reb in a blowout with limited minutes. [19:41-19:48]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

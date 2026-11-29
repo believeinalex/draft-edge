@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: 12-11-7 with no threes, steals or blocks; Lloyd holds but says it's not that good and game to game unpredictable. Lloyd: a buy-low (Oct 22), a reluctant hold (Nov 5).
+Nov 28 (King): sat out with ankle soreness; host guesses one or two games. Tre Jones got starter minutes in his place. Nov 25: 12-11-7 with no threes, steals or blocks; Lloyd holds but says it's not that good and game to game unpredictable. Lloyd: a buy-low (Oct 22), a reluctant hold (Nov 5).
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: injury
+- **Reported:** Out with ankle soreness; no indication whether it is multiple games. [11:33-11:41]
+- **Speculation:** Host doesn't imagine it's "more than one or two" games. [11:41]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

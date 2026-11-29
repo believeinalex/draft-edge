@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd (Nov 7): likely back in week 4 but a drop given the Nets' 2-game week.
+Nov 28 (King): 16/2/3 with a steal (name garbled in transcript). Worth rostering, but host prefers Mikel Brown. Lloyd (Nov 7): likely back in week 4 but a drop given the Nets' 2-game week.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: role, outlook
+- **Stat:** 16 pts, 2 reb, 3 ast and a steal (transcribed "Jagger Joeman"; identification inferred from the Nets roster; line read from "162 and three"). [5:54]
+- **Analysis:** Worth rostering along with Mikel Brown, but the host prefers Brown. [5:54-6:03]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

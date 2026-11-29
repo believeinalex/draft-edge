@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd is bearish (Oct 22, Nov 5). Nov 16 (Lloyd): more positive than before, but not full faith.
+Nov 28 (King): 9 pts, 4 reb; quiet night. Coaching change under way in Washington. Lloyd is bearish (Oct 22, Nov 5). Nov 16 (Lloyd): more positive than before, but not full faith.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: outlook
+- **Stat:** 9 pts, 4 reb; "not his best game" (transcribed "Alexar"). [3:10-3:17]
+- **Reported:** Wizards fired head coach Brian Keefe after this game (team 7-13). Host believes Adam Caphorn (as transcribed; coach of the Australian Boomers) becomes interim head coach and is positioned for the full-time job. [3:42-4:26]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

@@ -2,11 +2,18 @@
 
 ## Current take
 
-Lloyd: a sell-high (Nov 5) after a healthy start; injury risk remains. Nov 16 (Lloyd): sell high on a top-15/20 return.
+Nov 28 (King): missed the Magic game with illness; don't panic, but a second missed game is possible. Wizards fired coach Keefe afterward (interim Adam Caphorn). Lloyd: a sell-high (Nov 5) after a healthy start; injury risk remains. Nov 16 (Lloyd): sell high on a top-15/20 return.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: injury
+- **Reported:** Ruled out with an illness. [2:35]
+- **Analysis:** "Don't stress"; hopefully a one-off. [2:35]
+- **Speculation:** "Maybe he misses a second game." [2:44]
+- **Reported:** Wizards fired head coach Brian Keefe after this game (team 7-13). Host believes Adam Caphorn (as transcribed; coach of the Australian Boomers) becomes interim head coach and is positioned for the full-time job. [3:42-4:26]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

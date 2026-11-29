@@ -2,11 +2,15 @@
 
 ## Current take
 
-Nov 25: 13 pts in an "inexplicable" 31 min; at least a 12-team streamer. Lloyd (Nov 7): a week-4 streamer (Bucks 3-in-4 Tue–Fri), not a hold. Earlier call was drop.
+Nov 28 (King): out vs OKC; no details. Nov 25: 13 pts in an "inexplicable" 31 min; at least a 12-team streamer. Lloyd (Nov 7): a week-4 streamer (Bucks 3-in-4 Tue–Fri), not a hold. Earlier call was drop.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: injury
+- **Reported:** Out for this game (transcribed "Cole Kosma"; read as Kyle Kuzma). [17:52]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

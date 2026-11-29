@@ -2,11 +2,15 @@
 
 ## Current take
 
-Fine. Besperris (Nov 19): will rest a lot; a chip for Miller or Lendeborg.
+Nov 28 (King): sat out vs Houston; expected back next game per the host. Fine. Besperris (Nov 19): will rest a lot; a chip for Miller or Lendeborg.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: injury
+- **Reported:** Out vs Houston. Host expects him and Joel Embiid to "both come back presumably in the next game." [18:18-18:43]
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: outlook, trade

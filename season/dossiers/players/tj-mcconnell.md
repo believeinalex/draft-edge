@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd (Nov 7): back from a long hamstring injury; expects only ~16 minutes at first. Don't rush to add. Nov 16 (Lloyd): good night, still a stream.
+Nov 28 (King): 8 pts, 2 ast, 1 stl; host says he won't play enough to be a useful streamer. Lloyd (Nov 7): back from a long hamstring injury; expects only ~16 minutes at first. Don't rush to add. Nov 16 (Lloyd): good night, still a stream.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: minutes
+- **Stat:** 8 pts, 2 ast, 1 stl. [10:09]
+- **Analysis:** Assists-and-steals profile, but "I just don't think he's going to play enough to even have value as a streamer." [10:09-10:17]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

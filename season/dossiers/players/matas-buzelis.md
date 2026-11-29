@@ -2,11 +2,15 @@
 
 ## Current take
 
-Nov 25: 34 min, 28% usage, 24 pts on 0 ast/stl/blk/3pm. Top 70 last two weeks; Lloyd would love to sell high before Caleb Wilson returns. Lloyd: hold through the slump.
+Nov 28 (King): 22 pts, 7 reb but empty otherwise, a mild disappointment vs Indiana. Nov 25: 34 min, 28% usage, 24 pts on 0 ast/stl/blk/3pm. Top 70 last two weeks; Lloyd would love to sell high before Caleb Wilson returns. Lloyd: hold through the slump.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: usage
+- **Stat:** 22 pts, 7 reb with no blocks, steals or assists; "a little bit empty. Would have hoped for a bit more against this Pacers team." (transcribed "Mattis Buzzel") [10:53-11:00]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

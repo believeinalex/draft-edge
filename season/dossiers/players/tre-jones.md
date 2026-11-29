@@ -4,11 +4,16 @@
 
 ## Current take
 
-Nov 25: Tre played 20 min (10-4-8) alongside Giddey, a positive sign, but Lloyd still lacks confidence when Giddey plays well. Chicago has one game Fri to Mon. Lloyd (Nov 9): "no reason he's a 12-team league guy. Get that garbage out of here." He didn't start with Powell out and played 14 minutes. Season check (HTB through Nov 5): 18.2 mpg, 10.9 pts, 182nd. A drop for Finn.
+Nov 28 (King): 19 pts, 8 ast, 1 stl, 1 blk on 8/14 as a starter with Giddey out; on the cusp of 12-team value, hold. For Finn: hold, and watch Giddey's return. Nov 25: Tre played 20 min (10-4-8) alongside Giddey, a positive sign, but Lloyd still lacks confidence when Giddey plays well. Chicago has one game Fri to Mon. Lloyd (Nov 9): "no reason he's a 12-team league guy. Get that garbage out of here." He didn't start with Powell out and played 14 minutes. Season check (HTB through Nov 5): 18.2 mpg, 10.9 pts, 182nd. A drop for Finn.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: role, outlook
+- **Stat:** 19 pts, 8 ast, 1 stl, 1 blk on 8-of-14 FG, with Josh Giddey out. "This is what he can do when he is given starter level minutes." [11:24-11:41]
+- **Analysis:** He had been "on the cusp of being a 12 team guy." "I would just hold him if you picked him up." The host added him in a couple of leagues before tip-off. [11:41-11:58]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

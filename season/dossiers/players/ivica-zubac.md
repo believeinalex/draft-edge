@@ -2,11 +2,15 @@
 
 ## Current take
 
-Lloyd: not concerned (minutes limit on return). Nov 16 (Lloyd): 22 minutes in a matchup game; hold but accept volatility. Earlier read was 'not concerned'. Besperris (Nov 19): buy low as a top 75-95 big once minutes rise with Haliburton back; pay only a player outside the top 100.
+Nov 28 (King): 14 pts, 16 reb with no blocks. Earlier trade target (Besperris, Nov 19). Lloyd: not concerned (minutes limit on return). Nov 16 (Lloyd): 22 minutes in a matchup game; hold but accept volatility. Earlier read was 'not concerned'. Besperris (Nov 19): buy low as a top 75-95 big once minutes rise with Haliburton back; pay only a player outside the top 100.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: outlook
+- **Stat:** 14 pts, 16 reb, no blocks (transcribed "Zubats"); would like more defensive stats, but "14 and 16 is still very good." [9:27-9:36]
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: minutes, outlook, trade

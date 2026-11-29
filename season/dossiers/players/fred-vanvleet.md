@@ -2,11 +2,15 @@
 
 ## Current take
 
-Nov 25: 34 min, 13-6; outproducing Lloyd's expectation. Fine. Nov 16 (Lloyd): out Sunday; back Monday.
+Nov 28 (King): 13/3/3 in a blowout. Nov 25: 34 min, 13-6; outproducing Lloyd's expectation. Fine. Nov 16 (Lloyd): out Sunday; back Monday.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: minutes
+- **Stat:** 13 pts, 3, 3 (line transcribed "133 and three"). Starters didn't need to do much in the blowout. [19:55-20:04]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

@@ -2,11 +2,15 @@
 
 ## Current take
 
-Nov 25: another triple-double (23-11-11, 50 FP) with no defense; as expected. Lloyd: top 10 so far; the benching worry hasn't happened. Nov 16 (Lloyd): fine. Besperris (Nov 19): sell high; FT% (74% vs a 69% career norm) and FG% should regress.
+Nov 28 (King): 21/7/4, quiet by his standards; the only Rockets starter with more than low-20s minutes. Nov 25: another triple-double (23-11-11, 50 FP) with no defense; as expected. Lloyd: top 10 so far; the benching worry hasn't happened. Nov 16 (Lloyd): fine. Besperris (Nov 19): sell high; FT% (74% vs a 69% career norm) and FG% should regress.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: usage
+- **Stat:** 21 pts, 7 reb, 4 ast, "a little bit quiet" (transcribed "Shenun"); the one Rocket starter who played above the mid-20s in minutes. [19:48-20:04]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

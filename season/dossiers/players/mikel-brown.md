@@ -2,11 +2,18 @@
 
 ## Current take
 
-Nov 25: bad game (6-2-1 stl in 23 min, foul trouble); Lloyd said give him 2-3 weeks and hold. Lloyd: his favourite of the rookie guards, though not starting; hold through Thanksgiving despite the Nets' 2-game week 4.
+Nov 28 (King): 9 pts, 5 ast in 26 min with Traoré out long-term. Hold; host prefers him to Demin and floats a move to the starting lineup. Nov 25: bad game (6-2-1 stl in 23 min, foul trouble); Lloyd said give him 2-3 weeks and hold. Lloyd: his favourite of the rookie guards, though not starting; hold through Thanksgiving despite the Nets' 2-game week 4.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: role, minutes, outlook
+- **Stat:** 9 pts, 5 ast in 26 min; "the production's not great" but the minutes are encouraging. [5:13]
+- **Reported:** Nolan Traoré "is not coming back for a while." [5:13]
+- **Analysis:** Keep holding; expect ups and downs from a rookie point guard. Host prefers him to Egor Demin. [5:22-6:03]
+- **Speculation:** "It wouldn't be surprising if at one point in the near future they decide to flip this and move into the starting lineup." [6:03-6:10]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

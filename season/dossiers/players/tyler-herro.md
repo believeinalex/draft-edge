@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: red-hot (28-5, 3 stl, 50%); Lloyd would take any top 40 player for him but doubts he'd return that. Lloyd: strong start. (opening-week single game; season stats are the better guide now) Nov 16 (Lloyd): hold, but minutes are unreliable.
+Nov 28 (King): out vs OKC; no timeline given. Rollins's usage rises when he is out. Nov 25: red-hot (28-5, 3 stl, 50%); Lloyd would take any top 40 player for him but doubts he'd return that. Lloyd: strong start. (opening-week single game; season stats are the better guide now) Nov 16 (Lloyd): hold, but minutes are unreliable.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: injury, role
+- **Reported:** Out for this game; host expects him to come back. [16:32-17:00]
+- **Analysis:** "We know that he is not necessarily a team player. He doesn't fit [well] around these guys" (host's read on the Bucks' young guards). [16:56-17:10]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

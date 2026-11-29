@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd: not top 50. (opening-week single game; season stats are the better guide now) Besperris's Nov 12 buy low has hit (14th over the last week, 59th overall).
+Nov 28 (King): 7-pt dud; inconsistent all season like last year, but a hold and a buy low (vs Wagner as a sell high). Lloyd: not top 50. (opening-week single game; season stats are the better guide now) Besperris's Nov 12 buy low has hit (14th over the last week, 59th overall).
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: outlook, trade
+- **Stat:** 7 pts. [1:12]
+- **Analysis:** Up and down all season, as he was last season. Still holding, and unlike Franz Wagner he is a buy low rather than a sell high. [1:12-1:20]
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: outlook

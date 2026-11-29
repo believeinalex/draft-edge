@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: started: 5 pts, 0 reb in 19 min, 1/4 3P; Lloyd calls him putrid. Not an add.
+Nov 28 (King): still starting but producing little (3 pts); host baffled by the role. Nov 25: started: 5 pts, 0 reb in 19 min, 1/4 3P; Lloyd calls him putrid. Not an add.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: role
+- **Reported:** Starting, though the host has "no idea why." [5:03]
+- **Stat:** 3 pts. [5:03]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

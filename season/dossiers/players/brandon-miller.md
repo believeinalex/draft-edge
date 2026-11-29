@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: Miller scored 35 on 40 usage (4 threes, 3 stl, 52%, 100% FT; 32nd last two weeks) with Hornets guards out. Lloyd stays steadfast: the role is real, but not a 34% shooter and bad games will come. Out as of Nov 9, alongside Knueppel (4+ weeks) and Schröder (2+ weeks); return timing not given in the episode, so check the injury report. When healthy: high volume, poor efficiency (Lloyd). Season check (HTB through Nov 5): 22.0 pts, 3.0 3PM, 35.9% FG, 92nd. Nov 16 (Lloyd): back from injury and played badly, but he calls it the easiest buy-low there is. Hold; for Finn, don't sell at the bottom. Besperris (Nov 19) makes him the week's top buy low (a hot run is coming; buy for a player ranked about 80). For Finn: hold, don't sell.
+Nov 28 (King): 4 pts on 1-of-14 FG, shortly after a 35-pt game; the host still sees a top-50 finish and calls him a huge buy low (offer a top-80 player). For Finn: hold, don't sell at the bottom. The older "out as of Nov 9" line is superseded (he has been playing). Nov 25: Miller scored 35 on 40 usage (4 threes, 3 stl, 52%, 100% FT; 32nd last two weeks) with Hornets guards out. Lloyd stays steadfast: the role is real, but not a 34% shooter and bad games will come. When healthy: high volume, poor efficiency (Lloyd). Season check (HTB through Nov 5): 22.0 pts, 3.0 3PM, 35.9% FG, 92nd. Nov 16 (Lloyd): back from injury and played badly, but he calls it the easiest buy-low there is. Hold; for Finn, don't sell at the bottom. Besperris (Nov 19) makes him the week's top buy low (a hot run is coming; buy for a player ranked about 80). For Finn: hold, don't sell.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+### 2026-11-28 · Old Man Squad (Stuff It Fantasy Basketball, Adam King): recap of Saturday Nov 28, 5 games
+Source: sources/2026-11-28_old-man-squad.txt
+Tags: shooting, outlook, trade
+- **Stat:** 4 pts, 3 ast, 1-of-14 FG vs Brooklyn. [7:30-7:36]
+- **Analysis:** "A huge buy-low opportunity. Throw out a top 80 player for him. See if the manager bites." Still "pretty confident Miller will be a top 50 player this season." Calls it "just a really bad game" after a 30-something-point, 55% game with 3 steals; he inexplicably struggles against the Nets. [7:36-8:12]
+- **Reported:** Host says there is a lot of chatter around Miller, including Josh Lloyd. [7:36-7:44]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt
