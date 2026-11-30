@@ -365,7 +365,7 @@
             "rank": 54
           },
           "injury": {
-            "status": "O",
+            "status": "Q",
             "note": "Knee"
           },
           "thisWeek": {
@@ -592,7 +592,7 @@
             "rank": 321
           },
           "injury": {
-            "status": "O",
+            "status": "Q",
             "note": "Toe"
           },
           "thisWeek": {
@@ -1117,7 +1117,10 @@
             "valueTotal": 1.91,
             "rank": 92
           },
-          "injury": null,
+          "injury": {
+            "status": "Q",
+            "note": "Wrist"
+          },
           "thisWeek": {
             "slot": "C",
             "status": null,
@@ -1193,7 +1196,7 @@
             "rank": 129
           },
           "injury": {
-            "status": "O",
+            "status": "Q",
             "note": "Illness"
           },
           "thisWeek": {
@@ -2063,7 +2066,7 @@
             "rank": 156
           },
           "injury": {
-            "status": "O",
+            "status": "Q",
             "note": "Calf"
           },
           "thisWeek": {
@@ -2180,7 +2183,10 @@
             "valueTotal": 3.76,
             "rank": 56
           },
-          "injury": null,
+          "injury": {
+            "status": "Q",
+            "note": "Illness"
+          },
           "thisWeek": {
             "slot": "Util",
             "status": null,
@@ -2848,7 +2854,7 @@
             "rank": 66
           },
           "injury": {
-            "status": "O",
+            "status": "Q",
             "note": "Ankle"
           },
           "thisWeek": {
@@ -3121,7 +3127,10 @@
             "valueTotal": -2.16,
             "rank": 200
           },
-          "injury": null,
+          "injury": {
+            "status": "Q",
+            "note": "Rest"
+          },
           "thisWeek": {
             "slot": "Util",
             "status": null,
@@ -3697,7 +3706,7 @@
             "rank": 125
           },
           "injury": {
-            "status": "O",
+            "status": "Q",
             "note": "Ankle"
           },
           "thisWeek": {
@@ -4024,10 +4033,7 @@
           "acquiredDate": "2026-11-09 21:01",
           "projZ": -2.02,
           "stats": null,
-          "injury": {
-            "status": "O",
-            "note": "Knee"
-          },
+          "injury": null,
           "thisWeek": {
             "slot": "IL",
             "status": "O",
@@ -5789,7 +5795,7 @@
             "rank": 104
           },
           "injury": {
-            "status": "Q",
+            "status": "P",
             "note": "Shoulder"
           },
           "thisWeek": {
@@ -6118,7 +6124,7 @@
             "rank": 41
           },
           "injury": {
-            "status": "Q",
+            "status": "P",
             "note": "Foot"
           },
           "thisWeek": {
@@ -7533,7 +7539,7 @@
             "rank": 43
           },
           "injury": {
-            "status": "Q",
+            "status": "P",
             "note": "Back"
           },
           "thisWeek": {
@@ -7572,7 +7578,10 @@
             "valueTotal": 10.52,
             "rank": 5
           },
-          "injury": null,
+          "injury": {
+            "status": "Q",
+            "note": "Rest"
+          },
           "thisWeek": {
             "slot": "Util",
             "status": null,
@@ -7685,7 +7694,10 @@
             "valueTotal": -4.82,
             "rank": 286
           },
-          "injury": null,
+          "injury": {
+            "status": "Q",
+            "note": "Back"
+          },
           "thisWeek": {
             "slot": "PF",
             "status": null,
@@ -9564,7 +9576,7 @@
             "rank": 68
           },
           "injury": {
-            "status": "O",
+            "status": "Q",
             "note": "Calf"
           },
           "thisWeek": {
@@ -9605,7 +9617,7 @@
             "rank": 35
           },
           "injury": {
-            "status": "O",
+            "status": "Q",
             "note": "Thigh"
           },
           "thisWeek": {
