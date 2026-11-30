@@ -16,7 +16,7 @@
  *   shooting luck). This is smooth, so near-ties count for half a point instead of flipping whole ranks.
  * - Search: every legal 9-player subset of the roster (a few hundred to a few thousand), exhaustively.
  *
- * Usage: node season/lineup_solver.js [--team Finn] [--week YYYY-MM-DD] [--top 5] [--blend] [--json] [--swap "In:Out" ...] [--field] [--standings]
+ * Usage: node season/lineup_solver.js [--team Finn] [--week YYYY-MM-DD] [--top 5] [--blend] [--json] [--swap "In:Out" ...] [--field] [--standings] [--bench "Name" ...]
  *   --field: solve every other team's lineup too (max expected roto against the league, two passes) instead of best-nine-by-value.
  *   --standings: print projected end-of-week standings with every team's lineup.
  * Default teams: both managed teams. Default week: the week starting today if today is Monday, else next Monday.
@@ -219,9 +219,11 @@ function main() {
     }
     return best || healthy.slice(0, 9);
   };
+  // --bench "Name" (repeatable): rule a player out of consideration for this run (e.g. a role cut the projections don't see)
+  const benched = args.map((a, i) => a === '--bench' ? args[i + 1] : null).filter(Boolean).map(x => x.toLowerCase());
   const weekly = new Map();
   for (const t of league.teams) {
-    const cs = t.roster.map(contrib).filter(Boolean);
+    const cs = t.roster.map(contrib).filter(Boolean).map(c => benched.some(b => c.name.toLowerCase().includes(b)) ? { ...c, games: 0, benchedByUser: true } : c);
     let lineup;
     const lk = locked.get(t.name);
     if (lk) lineup = lk.players.map(p => cs.find(c => normName(c.name) === normName(p.name))).filter(Boolean);
