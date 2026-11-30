@@ -16,7 +16,9 @@
  *   shooting luck). This is smooth, so near-ties count for half a point instead of flipping whole ranks.
  * - Search: every legal 9-player subset of the roster (a few hundred to a few thousand), exhaustively.
  *
- * Usage: node season/lineup_solver.js [--team Finn] [--week YYYY-MM-DD] [--top 5] [--blend] [--json] [--swap "In:Out" ...]
+ * Usage: node season/lineup_solver.js [--team Finn] [--week YYYY-MM-DD] [--top 5] [--blend] [--json] [--swap "In:Out" ...] [--field] [--standings]
+ *   --field: solve every other team's lineup too (max expected roto against the league, two passes) instead of best-nine-by-value.
+ *   --standings: print projected end-of-week standings with every team's lineup.
  * Default teams: both managed teams. Default week: the week starting today if today is Monday, else next Monday.
  */
 const fs = require('fs');
@@ -241,13 +243,41 @@ function main() {
   const baseDist = new Map();
   for (const [name, w] of weekly) { const d = distFor(name, w.lineup); if (d) baseDist.set(name, d); }
 
+  // --field: instead of assuming each other team plays its best nine by projected value, solve every
+  // other team's lineup the same way (max expected roto points against the rest of the league), with
+  // two passes so each team responds to the others' choices. Locked lineups are kept as pasted.
+  const solveFor = (name, w) => {
+    const pool = w.all.filter(c => c.games > 0);
+    const k = Math.min(9, pool.length);
+    let best = null;
+    for (const s of combos(pool, k)) {
+      if (k === 9 && !feasible(s.map(c => c.pos))) continue;
+      const dist = new Map(baseDist);
+      dist.set(name, distFor(name, s));
+      const e = expectedRoto(dist).get(name).total;
+      if (!best || e > best.exp) best = { lineup: s, exp: e };
+    }
+    return best;
+  };
+  const field = flag('--field');
+  const managedNames = new Set([league.myTeam, ...(league.managedTeams || ['Finn will turn Bert into bacon'])]);
+  if (field) {
+    for (let pass = 0; pass < 2; pass++) {
+      for (const [name, w] of weekly) {
+        if (managedNames.has(name) || w.source === 'locked' || !baseDist.has(name)) continue;
+        const b = solveFor(name, w);
+        if (b) { w.lineup = b.lineup; w.source = 'solved'; baseDist.set(name, distFor(name, b.lineup)); }
+      }
+    }
+  }
+
   const want = opt('--team');
   const managed = want ? league.teams.filter(t => t.name.toLowerCase().includes(want.toLowerCase())).map(t => t.name)
     : [league.myTeam, ...(league.managedTeams || ['Finn will turn Bert into bacon'])].filter((x, i, a) => x && a.indexOf(x) === i && teamByName.has(x));
 
   const results = [];
   const md = [`# Lineup solver: week of ${weekStart}`, '',
-    `Base totals: ${useEow ? 'end-of-week projection' : 'current totals'} from reports/${repDate}.json (standings base ${rep.base}). Projections: ${blend ? 'players.js blended with season-to-date stats' : 'players.js per-game'} x games x availability. Other teams: ${lineupFile ? `locked lineups from ${path.basename(lineupFile)}` : 'their best healthy nine'}.`
+    `Base totals: ${useEow ? 'end-of-week projection' : 'current totals'} from reports/${repDate}.json (standings base ${rep.base}). Projections: ${blend ? 'players.js blended with season-to-date stats' : 'players.js per-game'} x games x availability. Other teams: ${lineupFile ? `locked lineups from ${path.basename(lineupFile)}` : field ? 'each solved for its own best expected roto lineup (--field)' : 'their best healthy nine'}.`
     + (missing.length ? ` WARNING: no schedule for ${missing.join(', ')}.` : ''), ''];
   for (const name of managed) {
     const w = weekly.get(name);
@@ -293,7 +323,9 @@ function main() {
     for (const sw of swaps) {
       const [inN, outN] = sw.split(':').map(x => x.trim().toLowerCase());
       const inP = w.all.find(c => c.name.toLowerCase().includes(inN)), outP = best.lineup.find(c => c.name.toLowerCase().includes(outN));
-      if (!inP || !outP) { md.push(`Swap "${sw}": player not found in this lineup/roster.`); continue; }
+      if (!inP) continue; // that player is on another team's roster
+      if (!outP) { md.push(`Swap "${sw}": ${inP.name} is on this roster, but the player to swap out isn't in the best lineup.`); continue; }
+      if (best.lineup.includes(inP)) { md.push(`Swap ${inP.name} in for ${outP.name}: ${inP.name} is already in the best lineup.`); continue; }
       const s = best.lineup.filter(c => c !== outP).concat([inP]);
       const hit = scored.find(x => s.every(c => x.lineup.includes(c)));
       md.push(hit ? `Swap ${inP.name} in for ${outP.name}: ${hit.exp.toFixed(1)} expected (${(hit.exp - best.exp).toFixed(2)}); categories ${CATS.map(c => `${c} ${(hit.cats[c] - best.cats[c] >= 0 ? '+' : '')}${(hit.cats[c] - best.cats[c]).toFixed(2)}`).join(', ')}.`
@@ -301,6 +333,28 @@ function main() {
     }
     md.push('', `Next best lineups: ${scored.slice(1, topN).map(x => `${x.exp.toFixed(1)} (bench ${w.all.filter(c => !x.lineup.includes(c) && c.games > 0).map(c => c.name.split(' ').slice(-1)[0]).join(', ')})`).join('; ')}.`, '');
     results.push({ team: name, week: weekStart, expected: best.exp, cats: best.cats, lineup: Object.fromEntries([...SLOTS.filter(s => slots[s]).map(s => [s, slots[s].name]), ['Util', slots.Util.map(c => c.name)]]), bench: bench.map(c => c.name), byValueExpected: valueExp.total });
+  }
+  // Projected end-of-week standings with every team's chosen lineup (managed teams: their best lineup,
+  // or a lineup forced with --swap applied is not used here). Printed with --standings.
+  if (flag('--standings')) {
+    const finalDist = new Map(baseDist);
+    for (const r of results) {
+      const w = weekly.get(r.team);
+      const names = [...Object.entries(r.lineup).flatMap(([k, v]) => Array.isArray(v) ? v : [v])];
+      finalDist.set(r.team, distFor(r.team, names.map(n => w.all.find(c => c.name === n)).filter(Boolean)));
+    }
+    const er = expectedRoto(finalDist);
+    const rows = [...finalDist.keys()].map(n => ({ n, e: er.get(n), d: finalDist.get(n), src: managedNames.has(n) ? 'solver (managed)' : weekly.get(n).source, g: (results.find(r => r.team === n) ? null : weekly.get(n).lineup.reduce((a, c) => a + c.games, 0)) }));
+    rows.sort((a, b) => b.e.total - a.e.total);
+    md.push(`## Projected standings, end of week ${days[6]}`, '', 'Expected roto points (normal approximation, so near-ties count as fractions) and expected category totals.', '',
+      '| # | Team | Exp. pts | FG% | FT% | 3PM | PTS | REB | AST | STL | BLK | Lineup |', '|---|---|---|---|---|---|---|---|---|---|---|---|');
+    rows.forEach((r, i) => md.push(`| ${i + 1} | ${r.n}${managedNames.has(r.n) ? ' **(managed)**' : ''} | ${r.e.total.toFixed(1)} | ${r.d.fgPct.mean.toFixed(3)} | ${r.d.ftPct.mean.toFixed(3)} | ${Math.round(r.d.tpm.mean)} | ${Math.round(r.d.pts.mean)} | ${Math.round(r.d.treb.mean)} | ${Math.round(r.d.ast.mean)} | ${Math.round(r.d.stl.mean)} | ${Math.round(r.d.blk.mean)} | ${r.src} |`));
+    md.push('');
+    if (field) {
+      md.push('Other teams\' solved lineups (bench shown):', '');
+      for (const [n, w] of weekly) if (!managedNames.has(n) && w.source === 'solved') md.push(`- **${n}:** ${w.lineup.map(c => `${c.name} (${c.games.toFixed(1)})`).join(', ')}. Bench: ${w.all.filter(c => !w.lineup.includes(c)).map(c => c.name).join(', ') || 'none'}.`);
+      md.push('');
+    }
   }
   if (flag('--json')) console.log(JSON.stringify(results, null, 2));
   else console.log(md.join('\n'));
