@@ -19,7 +19,7 @@
     return { team: p.team || DEFAULTS.team, compare: p.compare == null ? DEFAULTS.compare : p.compare, period: p.period || DEFAULTS.period, metric: p.metric || DEFAULTS.metric, view: p.view || DEFAULTS.view };
   };
   const col = (i) => (dash.colors && dash.colors.length ? dash.colors[i % dash.colors.length] : '#2b7fc4');
-  const trunc = (s, n) => (s.length > n ? s.slice(0, Math.max(1, n - 1)) + '…' : s);
+  const trunc = (s, n) => { const a = Array.from(s); return a.length > n ? a.slice(0, Math.max(1, n - 1)).join('') + '…' : s; };
   const ord = (n) => { const r = Math.round(n); const s = ['th', 'st', 'nd', 'rd']; const v = r % 100; return r + (s[(v - 20) % 10] || s[v] || s[0]); };
   const num = (v, d = 1) => (v == null ? '–' : (Math.round(v * 10 ** d) / 10 ** d).toString());
   const sgn = (v, d = 1) => (v == null ? '–' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(Math.round(v * 10 ** d) / 10 ** d));
@@ -488,6 +488,85 @@
       });
     });
     legend(el, order.slice(0, 4).map((r, i) => ({ color: col(i), label: r.player })).concat([{ color: MUTED, label: 'Everyone else' }]));
+  });
+
+  // ---------- draft value retro
+  const money = (v) => (v < 0 ? '−$' : '$') + Math.abs(Math.round(v));
+  const smoney = (v) => (v > 0 ? '+$' : v < 0 ? '−$' : '$') + Math.abs(Math.round(v));
+  // Horizontal diverging bars around zero. rows: [{key, label, v, hi, color, mark, lines}]
+  function divBars(el, f, rows, aria, opts = {}) {
+    const w = Math.max(280, el.clientWidth), lab = Math.min(opts.labMax || 190, Math.round(w * 0.42)), valW = 46, rowH = opts.rowH || 22, m = { t: 4, b: 20 };
+    const h = m.t + rows.length * rowH + m.b;
+    const svg = mkSvg(el, w, h, aria);
+    const ext = d3.extent(rows.flatMap((r) => [r.v, r.mark == null ? r.v : r.mark, 0]));
+    const x = d3.scaleLinear().domain(ext).nice().range([lab, w - valW]);
+    x.ticks(w < 520 ? 3 : 5).forEach((v) => {
+      svg.append('line').attr('x1', x(v)).attr('x2', x(v)).attr('y1', m.t).attr('y2', h - m.b).attr('stroke', v === 0 ? AXIS : GRID);
+      svg.append('text').attr('x', x(v)).attr('y', h - 6).attr('text-anchor', 'middle').attr('class', 'cv-tick').text(smoney(v));
+    });
+    rows.forEach((r, i) => {
+      const y0 = m.t + i * rowH, g = svg.append('g');
+      g.append('rect').attr('x', 0).attr('y', y0).attr('width', w).attr('height', rowH).attr('fill', 'transparent');
+      g.append('text').attr('x', lab - 8).attr('y', y0 + rowH / 2 + 4).attr('text-anchor', 'end').attr('class', r.hi ? 'cv-lab hi' : 'cv-lab').text(trunc(r.label, Math.floor(lab / (r.hi ? 7.4 : 6.6))));
+      g.append('rect').attr('x', Math.min(x(0), x(r.v))).attr('y', y0 + 4).attr('width', Math.max(1, Math.abs(x(r.v) - x(0)))).attr('height', rowH - 8).attr('rx', 3)
+        .attr('fill', r.color || (r.v >= 0 ? POS : NEG)).attr('fill-opacity', r.hi || opts.allHi ? 0.95 : 0.55);
+      if (r.mark != null) g.append('circle').attr('cx', x(r.mark)).attr('cy', y0 + rowH / 2).attr('r', 4).attr('fill', 'var(--color-bg)').attr('stroke', 'var(--color-fg)').attr('stroke-width', 1.5);
+      g.append('text').attr('x', w - valW + 6).attr('y', y0 + rowH / 2 + 4).attr('class', 'cv-cell').text(r.valText || smoney(r.v));
+      if (r.hi && r.outline) svg.append('rect').attr('x', 0.5).attr('y', y0).attr('width', w - 1).attr('height', rowH).attr('rx', 4).attr('fill', 'none').attr('stroke', r.outline).attr('stroke-width', 1.5).style('pointer-events', 'none');
+      g.on('pointermove', (ev) => f.show(r.lines, ev)).on('pointerleave', f.hide);
+    });
+  }
+
+  dash.draw('draftteams', (el) => {
+    const D = rows('draftTeams'); if (!D) return placeholder(el);
+    const p = P(); const f = frame(el);
+    const S = rows('standings'); const now = S ? new Map(latestOf(S).map((r) => [r.team, r])) : new Map();
+    const R = [...D].sort((a, b) => b.surplusVol - a.surplusVol).map((t) => {
+      const st = now.get(t.team);
+      return {
+        label: t.team, v: t.surplusVol, mark: t.surplus, hi: isHi(t.team, p), outline: teamColor(t.team, p),
+        lines: [t.team, 'Paid ' + money(t.paid) + ', earned ' + money(t.earnedVol) + ' (' + smoney(t.surplusVol) + ')', 'Per game: earned ' + money(t.earned) + ' (' + smoney(t.surplus) + ')',
+          t.best ? 'Best buy: ' + t.best.player + ' ' + money(t.best.paid) + ' → ' + money(t.best.earnedVol) : '', t.worst ? 'Worst buy: ' + t.worst.player + ' ' + money(t.worst.paid) + ' → ' + money(t.worst.earnedVol) : '',
+          st ? 'Now ' + ord(st.rotoRank) + ' in roto (' + num(st.rotoTotal) + ' pts)' : ''].filter(Boolean),
+      };
+    });
+    divBars(el, f, R, 'Bar chart of each team\'s draft surplus: dollars earned so far minus dollars paid');
+    legend(el, [{ color: POS, label: 'Earned more than paid' }, { color: NEG, label: 'Earned less' }]);
+  });
+
+  dash.draw('draftpicks', (el) => {
+    const D = rows('draftPicks'); if (!D) return placeholder(el);
+    const p = P(); const f = frame(el);
+    const T = D.filter((r) => r.team === p.team).sort((a, b) => b.paid - a.paid || b.earnedVol - a.earnedVol);
+    if (!T.length) return placeholder(el);
+    const w = Math.max(280, el.clientWidth), lab = Math.min(150, Math.round(w * 0.36)), valW = 46, rowH = 24, m = { t: 4, b: 20 };
+    const h = m.t + T.length * rowH + m.b;
+    const svg = mkSvg(el, w, h, 'Dumbbell chart of price paid against dollars earned for each pick by ' + p.team);
+    const x = d3.scaleLinear().domain([0, d3.max(T, (r) => Math.max(r.paid, r.earnedVol)) || 1]).nice().range([lab, w - valW]);
+    x.ticks(w < 520 ? 4 : 5).forEach((v) => {
+      svg.append('line').attr('x1', x(v)).attr('x2', x(v)).attr('y1', m.t).attr('y2', h - m.b).attr('stroke', GRID);
+      svg.append('text').attr('x', x(v)).attr('y', h - 6).attr('text-anchor', 'middle').attr('class', 'cv-tick').text('$' + v);
+    });
+    T.forEach((r, i) => {
+      const y = m.t + i * rowH + rowH / 2, d = r.earnedVol - r.paid, cl = d >= 0 ? POS : NEG, g = svg.append('g');
+      g.append('rect').attr('x', 0).attr('y', y - rowH / 2).attr('width', w).attr('height', rowH).attr('fill', 'transparent');
+      g.append('text').attr('x', lab - 8).attr('y', y + 4).attr('text-anchor', 'end').attr('class', 'cv-lab').text(trunc(r.player, Math.floor(lab / 6.4)));
+      g.append('line').attr('x1', x(r.paid)).attr('x2', x(r.earnedVol)).attr('y1', y).attr('y2', y).attr('stroke', cl).attr('stroke-width', 3).attr('stroke-opacity', 0.6);
+      g.append('circle').attr('cx', x(r.paid)).attr('cy', y).attr('r', 4.5).attr('fill', 'var(--color-bg)').attr('stroke', AXIS).attr('stroke-width', 2);
+      g.append('circle').attr('cx', x(r.earnedVol)).attr('cy', y).attr('r', 5).attr('fill', cl).attr('stroke', 'var(--color-bg)').attr('stroke-width', 1.5);
+      g.append('text').attr('x', w - valW + 6).attr('y', y + 4).attr('class', 'cv-cell').text(smoney(d));
+      g.on('pointermove', (ev) => f.show([r.player, 'Paid ' + money(r.paid) + ', earned ' + money(r.earnedVol) + ' (' + smoney(d) + ')', 'Per game: ' + money(r.earned) + ' (' + smoney(r.earned - r.paid) + ')', r.gp + ' games played', r.owner !== r.team ? 'Now with ' + r.owner : 'Still on the roster'], ev)).on('pointerleave', f.hide);
+    });
+    legend(el, [{ color: AXIS, label: 'Price paid (hollow)' }, { color: POS, label: 'Earned, beat price' }, { color: NEG, label: 'Earned, fell short' }]);
+  });
+
+  dash.draw('draftbrackets', (el) => {
+    const D = rows('draftBrackets'); if (!D) return placeholder(el);
+    const f = frame(el);
+    divBars(el, f, D.map((b) => ({
+      label: b.label + ' · ' + b.hits + '/' + b.n + ' paid off', v: b.net,
+      lines: [b.label + ' picks (' + b.n + ')', 'Total paid ' + money(b.paid), 'Net surplus ' + smoney(b.net), b.hits + ' of ' + b.n + ' earned at least their price'],
+    })), 'Bar chart of net draft surplus by price bracket', { labMax: 230, rowH: 26, allHi: true });
   });
 
   // ---------- radar

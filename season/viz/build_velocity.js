@@ -51,9 +51,17 @@ const players = [], projection = [];
 for (const T of L.teams) { const team = norm(T.name);
   for (const p of T.roster) { const s = p.stats || {}, gp = s.gp || 0, o = { team, player: p.name, acquired: p.acquired, gp }; ['fgm', 'fga', 'ftm', 'fta', 'tpm', 'pts', 'treb', 'ast', 'stl', 'blk'].forEach((k) => (o['t_' + k] = Math.round((s[k] || 0) * gp * 10) / 10)); players.push(o); }
   CATS.forEach((c) => projection.push({ team, cat: c, projected: T.projTotals[c], actual: T.realTotals[c] })); }
-const data = { standings, periods, odds, trades, players, projection };
+// Draft value retro: season-to-date value vs draft price (season/value_report.js), credited to the drafting team.
+const { draftRetro } = require(path.join(ROOT, 'season/value_report.js'));
+const retro = draftRetro(L, JSON.parse(fs.readFileSync(path.join(ROOT, 'stats/latest.json'))));
+const pickLite = (r) => r && { player: r.name, paid: r.paid, earnedVol: r.earnedVol };
+const draftTeams = retro.teams.map((t) => ({ team: norm(t.team), paid: t.paid, earnedVol: t.earnedVol, earned: t.earned, surplusVol: t.surplusVol, surplus: t.surplus, best: pickLite(t.best), worst: pickLite(t.worst) }));
+const draftPicks = retro.picks.map((r) => ({ team: norm(r.draftedBy), owner: norm(r.owner), player: r.name, paid: r.paid, earned: r.earned, earnedVol: r.earnedVol, gp: r.gp }));
+const draftBrackets = retro.brackets;
+const data = { standings, periods, odds, trades, players, projection, draftTeams, draftPicks, draftBrackets };
 
-const sub = { ASOF: fmtLong(latest), ASOF_SHORT: fmtShort(latest), FIRST: fmtShort(dates[0]), ODDS_FIRST: odds.length ? fmtShort(odds[0].date) : 'the first run', NSNAPS: String(dates.length), CHECKPOINTS: CK.map(fmtShort).join(', ').replace(/, ([^,]*)$/, ' and $1') };
+const STATS_ASOF = JSON.parse(fs.readFileSync(path.join(ROOT, 'stats/latest.json'))).asOf;
+const sub = { STATS_ASOF: fmtShort(STATS_ASOF), ASOF: fmtLong(latest), ASOF_SHORT: fmtShort(latest), FIRST: fmtShort(dates[0]), ODDS_FIRST: odds.length ? fmtShort(odds[0].date) : 'the first run', NSNAPS: String(dates.length), CHECKPOINTS: CK.map(fmtShort).join(', ').replace(/, ([^,]*)$/, ' and $1') };
 let body = fs.readFileSync(path.join(V, 'template.html'), 'utf8').replace(/\{\{(\w+)\}\}/g, (_, k) => sub[k]);
 const tokens = `
 :root{--color-fg:#1c1f24;--color-fg-muted:#5f6670;--color-bg:#ffffff;--color-panel:#f6f7f9;--color-border-line:#dfe2e7;--cds-text-secondary:#444b55;--cds-chart-muted:#9aa1ab;--cds-chart-grid:#e8eaee;--cds-chart-axis:#a9afb8;--cds-surface-popover:#ffffff;--cds-border:#cfd3d9;--cds-shadow-popover:0 4px 14px rgba(0,0,0,.14);

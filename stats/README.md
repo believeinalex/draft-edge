@@ -12,7 +12,7 @@ The fetcher (`stats/fetch_htb.js`) posts the page's ASP.NET form back with our s
 ## What you get
 - `stats/latest.json` / `stats/snapshots/*.json`: one record per player with the Hashtag rank, rank movement, NBA team, positions, GP, MPG, makes/attempts and percentages, counting stats and the value total (`valueTotal`). Stat columns are **per-game averages**.
 - In `season/league.json`, every rostered player gets a `stats` field (`null` if they haven't played). Each team gets `actualTotals`, `actualRoto`, `actualRank` and `gamesPlayed`.
-- `npm run season` prints season-to-date roto standings next to the projected ones. It also lists managed-team players with no stats yet and the top unrostered players by value, as waiver candidates. `npm run value` prints booms and busts against draft prices.
+- `npm run season` prints season-to-date roto standings next to the projected ones. It also lists managed-team players with no stats yet and the top unrostered players by value, as waiver candidates. `npm run value` prints booms and busts against draft prices, then a draft retro by drafting team (surplus per team and by price bracket, ranking on value × games so missed games count). The same retro feeds the dashboard's "Draft value so far" section.
 
 ## Caveats
 - **Season-to-date roto counts every rostered player's games**, bench and IL included. Yahoo only counts games from active lineup slots, so this approximates the real standings rather than reproducing them.

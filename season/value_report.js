@@ -8,6 +8,9 @@ const { normName } = require('../engine.js');
  * Basketball's season-to-date value total (8-cat, no TO) is worth the k-th highest price paid at the draft, and
  * anyone outside the top 180 (the number drafted) is worth $0. Surplus = earned − paid.
  *
+ * "Volume $" ranks by value total x games played instead, so missed games count
+ * against a player (what matters in roto). It is the lens used for team totals.
+ *
  * Drafted players whose NBA team hasn't played yet are left out. Drafted players
  * whose team has played but who haven't (injured or benched) earn $0.
  *
@@ -21,6 +24,8 @@ function valueReport(league, stats) {
   const prices = league.draft.map(p => p.price).sort((a, b) => b - a);
   const ranked = [...stats.players].sort((a, b) => b.valueTotal - a.valueTotal);
   const earnedByName = new Map(ranked.map((p, i) => [normName(p.name), i < prices.length ? prices[i] : 0]));
+  const byVolume = [...stats.players].sort((a, b) => b.valueTotal * b.gp - a.valueTotal * a.gp);
+  const volumeOf = new Map(byVolume.map((p, i) => [p, i < prices.length ? prices[i] : 0]));
   const teamsPlayed = new Set(stats.players.map(p => p.nbaTeam));
 
   const owners = new Map();
@@ -51,12 +56,35 @@ function valueReport(league, stats) {
       paid,
       earned,
       surplus: earned - paid,
+      earnedVol: statLine ? volumeOf.get(statLine) : 0,
+      gp: statLine ? statLine.gp : 0,
       valueRank: statLine ? statLine.rank : null,
       valueTotal: statLine ? statLine.valueTotal : null,
       line: statLine
     });
   }
   return { rows, waiting, gamesMax: Math.max(...stats.players.map(p => p.gp)) };
+}
+
+// Draft retro by drafting team: every pick is credited to the team that drafted
+// him, even if he was later traded or dropped.
+function draftRetro(league, stats) {
+  const { rows } = valueReport(league, stats);
+  const picks = rows.filter((r) => r.draftedBy).map((r) => ({ ...r, surplusVol: r.earnedVol - r.paid }));
+  const teams = league.teams.map((t) => {
+    const mine = picks.filter((r) => r.draftedBy === t.name).sort((a, b) => b.surplusVol - a.surplusVol);
+    const sum = (k) => mine.reduce((s, r) => s + r[k], 0);
+    return {
+      team: t.name, picks: mine.length, paid: sum('paid'), earned: sum('earned'), earnedVol: sum('earnedVol'),
+      surplus: sum('earned') - sum('paid'), surplusVol: sum('earnedVol') - sum('paid'),
+      best: mine[0] || null, worst: mine[mine.length - 1] || null
+    };
+  }).sort((a, b) => b.surplusVol - a.surplusVol);
+  const brackets = [[50, Infinity, '$50+'], [30, 49, '$30-49'], [15, 29, '$15-29'], [5, 14, '$5-14'], [0, 4, '$1-4']].map(([lo, hi, label]) => {
+    const xs = picks.filter((r) => r.paid >= lo && r.paid <= hi);
+    return { label, n: xs.length, paid: xs.reduce((s, r) => s + r.paid, 0), net: xs.reduce((s, r) => s + r.surplusVol, 0), hits: xs.filter((r) => r.earnedVol >= r.paid).length };
+  });
+  return { picks, teams, brackets };
 }
 
 function fmtLine(p) {
@@ -83,6 +111,15 @@ function main() {
   const draftedRows = rows.filter(r => r.draftedBy);
   show(`Top ${n} booms (drafted players):`, [...draftedRows].sort((a, b) => b.surplus - a.surplus).slice(0, n));
   show(`Top ${n} busts (drafted players):`, [...draftedRows].sort((a, b) => a.surplus - b.surplus).slice(0, n));
+  const { teams, brackets } = draftRetro(league, stats);
+  const sg = (x) => (x >= 0 ? '+' : '') + x;
+  console.log('\nDraft retro by drafting team (volume $ = value x games, rank-matched to draft prices):');
+  console.log('   Team                            Paid  Volume  Surplus  Per-game surplus  Best / worst buy');
+  for (const t of teams) {
+    console.log(`${t.team === league.myTeam ? '*' : (league.managedTeams || []).includes(t.team) ? '+' : ' '}  ${t.team.padEnd(30).slice(0, 30)} ${('$' + t.paid).padStart(5)} ${('$' + t.earnedVol).padStart(7)} ${sg(t.surplusVol).padStart(8)} ${sg(t.surplus).padStart(17)}  ` +
+      `${t.best.name} $${t.best.paid}->$${t.best.earnedVol} / ${t.worst.name} $${t.worst.paid}->$${t.worst.earnedVol}`);
+  }
+  console.log('By price paid: ' + brackets.map((b) => `${b.label} net ${sg(b.net)} (${b.hits}/${b.n} earned their price)`).join('; '));
   const pickups = rows.filter(r => !r.draftedBy).sort((a, b) => b.earned - a.earned);
   if (pickups.length) show('Post-draft pickups:', pickups);
   if (waiting.length) console.log(`\nNot yet played (team hasn't played): ${waiting.join(', ')}`);
@@ -90,4 +127,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { valueReport };
+module.exports = { valueReport, draftRetro };

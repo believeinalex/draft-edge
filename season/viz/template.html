@@ -139,6 +139,18 @@
     </div>
   </section>
 
+  <section class="cv-sec" id="draft-section">
+    <div class="cv-sec-head">
+      <h2 id="draft-h">Draft value so far</h2>
+      <p class="cv-muted">What each team's auction is returning. Season production through {{STATS_ASOF}} is turned into draft dollars by rank: the k-th most valuable player so far (Hashtag 8-cat value × games played, so missed games count) is worth the k-th highest price paid at the draft. Every pick counts for the team that drafted him, even after a trade or drop.</p>
+    </div>
+    <div class="cv-two">
+      <div class="cv-card"><h3 id="draftteams-h">Surplus by team</h3><p class="cv-muted">Dollars earned minus dollars paid. The hollow mark is the per-game version, which ignores missed games.</p><div class="cv-chart" id="draftteams" data-draw="draftteams" data-source="draftTeams standings">—</div></div>
+      <div class="cv-card"><h3 id="draftpicks-h">Picks of the team you follow</h3><p class="cv-muted">Each line runs from the price paid to the dollars earned. Blue beat its price, orange fell short.</p><div class="cv-chart" id="draftpicks" data-draw="draftpicks" data-source="draftPicks">—</div></div>
+    </div>
+    <div class="cv-card"><h3 id="draftbrackets-h">Net surplus by price paid</h3><div class="cv-chart" id="draftbrackets" data-draw="draftbrackets" data-source="draftBrackets">—</div></div>
+  </section>
+
   <details class="cv-note" id="method">
     <summary>How the numbers are built</summary>
     <p class="cv-muted">Standings are the Yahoo snapshots saved in the repo, {{NSNAPS}} of them from {{FIRST}} to {{ASOF_SHORT}}, spaced unevenly. Velocity compares checkpoints: {{CHECKPOINTS}}. Per-game rates use the change in team games played. Gaps and rank charts use all ten snapshots on a true time axis. Projections apply the draft-day player projections to current rosters, so a team that traded heavily is compared with the roster it has now. The page is rebuilt by season/viz/build_velocity.js each time the morning run completes.</p>
