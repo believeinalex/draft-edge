@@ -12,8 +12,8 @@
   "transactionsApplied": 91,
   "asOf": "2026-11-23 16:56",
   "statsAsOf": "2026-12-01",
-  "lineupAsOf": "2026-11-24",
-  "standingsAsOf": "2026-11-30",
+  "lineupAsOf": "2026-11-30",
+  "standingsAsOf": "2026-12-01",
   "injuriesAsOf": "2026-12-01",
   "teams": [
     {
@@ -60,7 +60,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": "10:00 pm @ DEN"
+            "gameToday": null
           }
         },
         {
@@ -97,8 +97,8 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "IL",
-            "status": "O",
+            "slot": "Util",
+            "status": null,
             "gameToday": null
           }
         },
@@ -137,7 +137,7 @@
           "thisWeek": {
             "slot": "PF",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:00 pm vs NYK"
           }
         },
         {
@@ -174,9 +174,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
+            "slot": "Util",
             "status": null,
-            "gameToday": "8:00 pm vs BOS"
+            "gameToday": null
           }
         },
         {
@@ -216,7 +216,7 @@
           "thisWeek": {
             "slot": "IL",
             "status": "O",
-            "gameToday": null
+            "gameToday": "8:00 pm vs NYK"
           }
         },
         {
@@ -252,7 +252,7 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "Util",
+            "slot": "C",
             "status": null,
             "gameToday": null
           }
@@ -292,7 +292,7 @@
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm @ PHI"
           }
         },
         {
@@ -329,7 +329,7 @@
           "thisWeek": {
             "slot": "SF",
             "status": null,
-            "gameToday": null
+            "gameToday": "11:00 pm @ POR"
           }
         },
         {
@@ -369,8 +369,8 @@
             "note": "Knee"
           },
           "thisWeek": {
-            "slot": "Util",
-            "status": null,
+            "slot": "BN",
+            "status": "O",
             "gameToday": null
           }
         },
@@ -406,9 +406,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "Util",
+            "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "10:00 pm vs UTA"
           }
         },
         {
@@ -482,9 +482,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "IL",
+            "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "9:00 pm @ PHX"
           }
         },
         {
@@ -521,7 +521,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:30 pm @ MIA"
           }
         },
         {
@@ -555,11 +555,7 @@
             "rank": 141
           },
           "injury": null,
-          "thisWeek": {
-            "slot": "BN",
-            "status": null,
-            "gameToday": null
-          }
+          "thisWeek": null
         },
         {
           "name": "Yanic Konan Niederhäuser",
@@ -596,9 +592,9 @@
             "note": "Toe"
           },
           "thisWeek": {
-            "slot": "C",
-            "status": null,
-            "gameToday": null
+            "slot": "IL",
+            "status": "Q",
+            "gameToday": "9:00 pm @ PHX"
           }
         }
       ],
@@ -705,36 +701,40 @@
       },
       "actualRank": 2,
       "realTotals": {
-        "fgPct": 0.458,
-        "ftPct": 0.82,
-        "tpm": 352,
-        "pts": 3290,
-        "treb": 878,
-        "ast": 663,
-        "stl": 182,
-        "blk": 111
+        "fgPct": 0.457,
+        "ftPct": 0.822,
+        "tpm": 362,
+        "pts": 3386,
+        "treb": 901,
+        "ast": 688,
+        "stl": 191,
+        "blk": 113
       },
-      "realGp": 163,
-      "yahooRank": 3,
+      "realGp": 168,
+      "yahooRank": 1,
       "realRoto": {
-        "total": 85,
-        "fgPct": 3,
-        "ftPct": 14,
-        "tpm": 14,
+        "total": 88.5,
+        "fgPct": 2.5,
+        "ftPct": 14.5,
+        "tpm": 15,
         "pts": 15,
         "treb": 7,
-        "ast": 11,
-        "stl": 10,
+        "ast": 12,
+        "stl": 11.5,
         "blk": 11
       },
-      "realRank": 3,
+      "realRank": 2,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
-      "pendingIn": [],
-      "pendingOut": []
+      "pendingIn": [
+        "Meleek Thomas"
+      ],
+      "pendingOut": [
+        "Donte DiVincenzo"
+      ]
     },
     {
       "name": "Fishy Achilles",
@@ -780,7 +780,7 @@
           "thisWeek": {
             "slot": "PF",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:30 pm @ HOU"
           }
         },
         {
@@ -818,7 +818,7 @@
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": "8:00 pm @ WAS"
+            "gameToday": null
           }
         },
         {
@@ -856,7 +856,7 @@
           "thisWeek": {
             "slot": "PG",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm vs IND"
           }
         },
         {
@@ -896,7 +896,7 @@
           },
           "thisWeek": {
             "slot": "SF",
-            "status": null,
+            "status": "Q",
             "gameToday": null
           }
         },
@@ -935,9 +935,9 @@
             "note": "Ankle"
           },
           "thisWeek": {
-            "slot": "C",
-            "status": null,
-            "gameToday": null
+            "slot": "BN",
+            "status": "O",
+            "gameToday": "7:00 pm @ PHI"
           }
         },
         {
@@ -972,9 +972,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "Util",
+            "slot": "C",
             "status": null,
-            "gameToday": "8:00 pm @ WAS"
+            "gameToday": null
           }
         },
         {
@@ -1015,7 +1015,7 @@
           "thisWeek": {
             "slot": "IL",
             "status": "O",
-            "gameToday": null
+            "gameToday": "8:00 pm vs NYK"
           }
         },
         {
@@ -1053,7 +1053,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "9:00 pm @ PHX"
           }
         },
         {
@@ -1090,7 +1090,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:00 pm vs NYK"
           }
         },
         {
@@ -1126,9 +1126,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
+            "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm @ CLE"
           }
         },
         {
@@ -1166,7 +1166,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:30 pm @ HOU"
           }
         },
         {
@@ -1242,7 +1242,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm @ PHI"
           }
         },
         {
@@ -1402,31 +1402,31 @@
       },
       "actualRank": 13,
       "realTotals": {
-        "fgPct": 0.459,
-        "ftPct": 0.81,
-        "tpm": 242,
-        "pts": 2430,
-        "treb": 814,
-        "ast": 600,
-        "stl": 160,
+        "fgPct": 0.458,
+        "ftPct": 0.808,
+        "tpm": 244,
+        "pts": 2475,
+        "treb": 822,
+        "ast": 616,
+        "stl": 161,
         "blk": 98
       },
-      "realGp": 163,
-      "yahooRank": 13,
+      "realGp": 166,
+      "yahooRank": 14,
       "realRoto": {
-        "total": 45.5,
-        "fgPct": 4.5,
+        "total": 42,
+        "fgPct": 4,
         "ftPct": 10,
         "tpm": 4,
         "pts": 3,
-        "treb": 2,
+        "treb": 1,
         "ast": 9,
-        "stl": 6.5,
-        "blk": 6.5
+        "stl": 6,
+        "blk": 5
       },
-      "realRank": 13,
+      "realRank": 14,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
@@ -1518,9 +1518,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
+            "slot": "Util",
             "status": null,
-            "gameToday": "8:00 pm vs BOS"
+            "gameToday": null
           }
         },
         {
@@ -1559,9 +1559,9 @@
             "note": "Calf"
           },
           "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
+            "slot": "IL",
+            "status": "Q",
+            "gameToday": "8:00 pm @ CHI"
           }
         },
         {
@@ -1599,7 +1599,7 @@
           "thisWeek": {
             "slot": "PG",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm vs MEM"
           }
         },
         {
@@ -1635,9 +1635,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
+            "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:00 pm vs NYK"
           }
         },
         {
@@ -1677,9 +1677,9 @@
             "note": "Illness"
           },
           "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": "10:00 pm vs DAL"
+            "slot": "BN",
+            "status": "Q",
+            "gameToday": null
           }
         },
         {
@@ -1714,9 +1714,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "IL",
-            "status": "O",
-            "gameToday": null
+            "slot": "Util",
+            "status": null,
+            "gameToday": "10:00 pm @ GSW"
           }
         },
         {
@@ -1754,7 +1754,7 @@
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:30 pm vs TOR"
           }
         },
         {
@@ -1889,7 +1889,7 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "PF",
+            "slot": "Util",
             "status": null,
             "gameToday": null
           }
@@ -1927,9 +1927,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "Util",
+            "slot": "PF",
             "status": null,
-            "gameToday": "7:00 pm vs DET"
+            "gameToday": null
           }
         },
         {
@@ -1964,9 +1964,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "Util",
+            "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "10:00 pm vs UTA"
           }
         }
       ],
@@ -2235,31 +2235,31 @@
       },
       "actualRank": 3,
       "realTotals": {
-        "fgPct": 0.459,
-        "ftPct": 0.805,
-        "tpm": 274,
-        "pts": 2707,
-        "treb": 1002,
-        "ast": 672,
-        "stl": 212,
-        "blk": 139
+        "fgPct": 0.46,
+        "ftPct": 0.803,
+        "tpm": 285,
+        "pts": 2791,
+        "treb": 1016,
+        "ast": 687,
+        "stl": 216,
+        "blk": 140
       },
-      "realGp": 172,
-      "yahooRank": 2,
+      "realGp": 176,
+      "yahooRank": 3,
       "realRoto": {
-        "total": 85.5,
-        "fgPct": 4.5,
+        "total": 85,
+        "fgPct": 5,
         "ftPct": 9,
         "tpm": 9,
-        "pts": 9,
-        "treb": 12,
-        "ast": 12,
+        "pts": 10,
+        "treb": 11.5,
+        "ast": 11,
         "stl": 15,
-        "blk": 15
+        "blk": 14.5
       },
-      "realRank": 2,
+      "realRank": 3,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
@@ -2388,7 +2388,7 @@
           "thisWeek": {
             "slot": "SF",
             "status": null,
-            "gameToday": "7:00 pm vs DET"
+            "gameToday": null
           }
         },
         {
@@ -2425,7 +2425,7 @@
           "thisWeek": {
             "slot": "PG",
             "status": null,
-            "gameToday": null
+            "gameToday": "9:00 pm @ PHX"
           }
         },
         {
@@ -2460,7 +2460,7 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "Util",
+            "slot": "C",
             "status": null,
             "gameToday": null
           }
@@ -2498,9 +2498,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
+            "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:30 pm @ HOU"
           }
         },
         {
@@ -2536,9 +2536,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
+            "slot": "Util",
             "status": null,
-            "gameToday": "7:00 pm vs DET"
+            "gameToday": null
           }
         },
         {
@@ -2575,7 +2575,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "9:00 pm vs LAC"
           }
         },
         {
@@ -2611,7 +2611,7 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
+            "slot": "Util",
             "status": null,
             "gameToday": null
           }
@@ -2652,9 +2652,9 @@
             "note": "Wrist"
           },
           "thisWeek": {
-            "slot": "C",
-            "status": null,
-            "gameToday": "7:00 pm @ ORL"
+            "slot": "BN",
+            "status": "Q",
+            "gameToday": null
           }
         },
         {
@@ -2692,7 +2692,7 @@
           "thisWeek": {
             "slot": "PF",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:30 pm vs ATL"
           }
         },
         {
@@ -2730,9 +2730,9 @@
             "note": "Illness"
           },
           "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
+            "slot": "BN",
+            "status": "Q",
+            "gameToday": "11:00 pm vs MIN"
           }
         },
         {
@@ -2767,9 +2767,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "Util",
+            "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "10:00 pm @ GSW"
           }
         }
       ],
@@ -2901,30 +2901,30 @@
       "actualRank": 1,
       "realTotals": {
         "fgPct": 0.482,
-        "ftPct": 0.814,
-        "tpm": 244,
-        "pts": 2948,
-        "treb": 1003,
-        "ast": 776,
-        "stl": 187,
-        "blk": 108
+        "ftPct": 0.816,
+        "tpm": 247,
+        "pts": 3005,
+        "treb": 1016,
+        "ast": 792,
+        "stl": 189,
+        "blk": 111
       },
-      "realGp": 170,
+      "realGp": 173,
       "yahooRank": 1,
       "realRoto": {
-        "total": 91.5,
+        "total": 88.5,
         "fgPct": 12,
-        "ftPct": 11,
+        "ftPct": 13,
         "tpm": 5,
         "pts": 13,
-        "treb": 13,
-        "ast": 15,
-        "stl": 12.5,
+        "treb": 11.5,
+        "ast": 14,
+        "stl": 10,
         "blk": 10
       },
       "realRank": 1,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
@@ -2977,7 +2977,7 @@
           "thisWeek": {
             "slot": "PF",
             "status": "Q",
-            "gameToday": null
+            "gameToday": "7:30 pm vs ATL"
           }
         },
         {
@@ -3016,8 +3016,8 @@
           },
           "thisWeek": {
             "slot": "PG",
-            "status": null,
-            "gameToday": null
+            "status": "O",
+            "gameToday": "11:00 pm @ POR"
           }
         },
         {
@@ -3055,8 +3055,8 @@
             "note": "Knee"
           },
           "thisWeek": {
-            "slot": "Util",
-            "status": null,
+            "slot": "BN",
+            "status": "O",
             "gameToday": null
           }
         },
@@ -3097,7 +3097,7 @@
           "thisWeek": {
             "slot": "IL",
             "status": "O",
-            "gameToday": "7:00 pm vs DET"
+            "gameToday": null
           }
         },
         {
@@ -3135,7 +3135,7 @@
           "thisWeek": {
             "slot": "C",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm @ CLE"
           }
         },
         {
@@ -3170,9 +3170,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "IL",
-            "status": "O",
-            "gameToday": null
+            "slot": "Util",
+            "status": null,
+            "gameToday": "11:00 pm vs MIN"
           }
         },
         {
@@ -3250,7 +3250,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "10:00 pm @ GSW"
           }
         },
         {
@@ -3290,8 +3290,8 @@
           },
           "thisWeek": {
             "slot": "Util",
-            "status": null,
-            "gameToday": "10:00 pm vs DAL"
+            "status": "Q",
+            "gameToday": null
           }
         },
         {
@@ -3328,7 +3328,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "9:00 pm @ PHX"
           }
         },
         {
@@ -3404,7 +3404,7 @@
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": null
+            "gameToday": "9:00 pm @ PHX"
           }
         },
         {
@@ -3442,7 +3442,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "11:00 pm @ POR"
           }
         },
         {
@@ -3477,11 +3477,7 @@
             "rank": 233
           },
           "injury": null,
-          "thisWeek": {
-            "slot": "BN",
-            "status": null,
-            "gameToday": null
-          }
+          "thisWeek": null
         },
         {
           "name": "CJ McCollum",
@@ -3519,9 +3515,9 @@
             "note": "Calf"
           },
           "thisWeek": {
-            "slot": "BN",
+            "slot": "IL",
             "status": "O",
-            "gameToday": null
+            "gameToday": "7:30 pm @ MIA"
           }
         }
       ],
@@ -3640,35 +3636,37 @@
       },
       "actualRank": 6,
       "realTotals": {
-        "fgPct": 0.485,
-        "ftPct": 0.726,
-        "tpm": 262,
-        "pts": 2520,
-        "treb": 974,
-        "ast": 578,
+        "fgPct": 0.486,
+        "ftPct": 0.728,
+        "tpm": 269,
+        "pts": 2547,
+        "treb": 979,
+        "ast": 582,
         "stl": 161,
         "blk": 124
       },
-      "realGp": 168,
-      "yahooRank": 8,
+      "realGp": 169,
+      "yahooRank": 10,
       "realRoto": {
-        "total": 64,
+        "total": 58,
         "fgPct": 13,
         "ftPct": 1,
-        "tpm": 8,
-        "pts": 6,
+        "tpm": 7,
+        "pts": 4,
         "treb": 10,
-        "ast": 6,
-        "stl": 8,
+        "ast": 5,
+        "stl": 6,
         "blk": 12
       },
-      "realRank": 8,
+      "realRank": 10,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
-      "pendingIn": [],
+      "pendingIn": [
+        "Tyrese Proctor"
+      ],
       "pendingOut": []
     },
     {
@@ -3715,9 +3713,9 @@
             "note": "Knee"
           },
           "thisWeek": {
-            "slot": "PG",
-            "status": "P",
-            "gameToday": "7:00 pm @ ORL"
+            "slot": "IL",
+            "status": "O",
+            "gameToday": null
           }
         },
         {
@@ -3759,7 +3757,7 @@
           "thisWeek": {
             "slot": "IL",
             "status": "O",
-            "gameToday": null
+            "gameToday": "8:30 pm @ HOU"
           }
         },
         {
@@ -3797,7 +3795,7 @@
           "thisWeek": {
             "slot": "SF",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:30 pm @ MIA"
           }
         },
         {
@@ -3909,7 +3907,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:30 pm vs TOR"
           }
         },
         {
@@ -3949,8 +3947,8 @@
             "note": "Ankle"
           },
           "thisWeek": {
-            "slot": "SG",
-            "status": null,
+            "slot": "BN",
+            "status": "Q",
             "gameToday": null
           }
         },
@@ -3985,11 +3983,7 @@
             "rank": 167
           },
           "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
+          "thisWeek": null
         },
         {
           "name": "Zaccharie Risacher",
@@ -4026,7 +4020,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": "10:00 pm @ DEN"
+            "gameToday": null
           }
         },
         {
@@ -4061,11 +4055,7 @@
             "rank": 189
           },
           "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
+          "thisWeek": null
         },
         {
           "name": "Jaxson Hayes",
@@ -4099,9 +4089,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
-            "status": "Q",
-            "gameToday": null
+            "slot": "Util",
+            "status": null,
+            "gameToday": "10:00 pm @ GSW"
           }
         },
         {
@@ -4138,7 +4128,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": null,
-            "gameToday": "10:00 pm @ DEN"
+            "gameToday": null
           }
         },
         {
@@ -4177,8 +4167,8 @@
             "note": "Hip"
           },
           "thisWeek": {
-            "slot": "IL",
-            "status": "O",
+            "slot": "PG",
+            "status": "Q",
             "gameToday": null
           }
         },
@@ -4214,7 +4204,11 @@
             "rank": 196
           },
           "injury": null,
-          "thisWeek": null
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
         }
       ],
       "moveLog": [
@@ -4326,39 +4320,41 @@
       },
       "actualRank": 15,
       "realTotals": {
-        "fgPct": 0.475,
-        "ftPct": 0.763,
-        "tpm": 174,
-        "pts": 2000,
-        "treb": 861,
-        "ast": 537,
-        "stl": 140,
-        "blk": 98
+        "fgPct": 0.472,
+        "ftPct": 0.762,
+        "tpm": 184,
+        "pts": 2071,
+        "treb": 891,
+        "ast": 567,
+        "stl": 151,
+        "blk": 104
       },
-      "realGp": 153,
+      "realGp": 159,
       "yahooRank": 15,
       "realRoto": {
-        "total": 31.5,
-        "fgPct": 9,
+        "total": 34,
+        "fgPct": 8,
         "ftPct": 4,
         "tpm": 1,
         "pts": 1,
         "treb": 6,
-        "ast": 2,
-        "stl": 2,
-        "blk": 6.5
+        "ast": 4,
+        "stl": 3,
+        "blk": 7
       },
       "realRank": 15,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
       "pendingIn": [
-        "De'Andre Hunter"
+        "Isaiah Jackson",
+        "Ziaire Williams"
       ],
       "pendingOut": [
-        "Mitchell Robinson"
+        "Isaiah Joe",
+        "Jordan Poole"
       ]
     },
     {
@@ -4402,9 +4398,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
-            "status": "Q",
-            "gameToday": null
+            "slot": "SF",
+            "status": null,
+            "gameToday": "8:00 pm @ CHI"
           }
         },
         {
@@ -4440,7 +4436,7 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
+            "slot": "C",
             "status": null,
             "gameToday": null
           }
@@ -4482,7 +4478,7 @@
           "thisWeek": {
             "slot": "IL",
             "status": "O",
-            "gameToday": "7:00 pm @ ORL"
+            "gameToday": null
           }
         },
         {
@@ -4520,7 +4516,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:00 pm @ CHI"
           }
         },
         {
@@ -4558,9 +4554,9 @@
             "note": "Ankle"
           },
           "thisWeek": {
-            "slot": "C",
+            "slot": "IL",
             "status": "O",
-            "gameToday": null
+            "gameToday": "7:00 pm @ PHI"
           }
         },
         {
@@ -4598,7 +4594,7 @@
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": "7:00 pm vs DET"
+            "gameToday": null
           }
         },
         {
@@ -4636,7 +4632,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:30 pm @ MIA"
           }
         },
         {
@@ -4674,7 +4670,7 @@
           "thisWeek": {
             "slot": "PG",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:30 pm @ MIA"
           }
         },
         {
@@ -4714,8 +4710,8 @@
           },
           "thisWeek": {
             "slot": "PF",
-            "status": null,
-            "gameToday": "8:00 pm @ WAS"
+            "status": "P",
+            "gameToday": null
           }
         },
         {
@@ -4752,7 +4748,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": "8:00 pm @ WAS"
+            "gameToday": null
           }
         },
         {
@@ -4791,9 +4787,9 @@
             "note": "Knee"
           },
           "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
+            "slot": "BN",
+            "status": "Q",
+            "gameToday": "10:00 pm vs UTA"
           }
         },
         {
@@ -4829,9 +4825,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "SF",
+            "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "9:00 pm vs LAC"
           }
         }
       ],
@@ -4882,31 +4878,31 @@
       },
       "actualRank": 12,
       "realTotals": {
-        "fgPct": 0.436,
-        "ftPct": 0.803,
-        "tpm": 355,
-        "pts": 2542,
-        "treb": 847,
-        "ast": 546,
-        "stl": 205,
-        "blk": 84
+        "fgPct": 0.437,
+        "ftPct": 0.801,
+        "tpm": 360,
+        "pts": 2566,
+        "treb": 852,
+        "ast": 551,
+        "stl": 206,
+        "blk": 85
       },
-      "realGp": 167,
+      "realGp": 169,
       "yahooRank": 12,
       "realRoto": {
-        "total": 56,
+        "total": 50,
         "fgPct": 1,
         "ftPct": 8,
-        "tpm": 15,
-        "pts": 8,
-        "treb": 4,
-        "ast": 3,
+        "tpm": 14,
+        "pts": 5,
+        "treb": 3,
+        "ast": 2,
         "stl": 14,
         "blk": 3
       },
       "realRank": 12,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
@@ -4956,7 +4952,7 @@
           "thisWeek": {
             "slot": "PF",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:00 pm @ CHI"
           }
         },
         {
@@ -4997,7 +4993,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": "O",
-            "gameToday": null
+            "gameToday": "7:00 pm vs IND"
           }
         },
         {
@@ -5038,7 +5034,7 @@
           "thisWeek": {
             "slot": "IL",
             "status": "O",
-            "gameToday": null
+            "gameToday": "10:00 pm @ GSW"
           }
         },
         {
@@ -5079,8 +5075,8 @@
           },
           "thisWeek": {
             "slot": "SF",
-            "status": null,
-            "gameToday": null
+            "status": "Q",
+            "gameToday": "11:00 pm vs MIN"
           }
         },
         {
@@ -5117,7 +5113,7 @@
           "thisWeek": {
             "slot": "PG",
             "status": null,
-            "gameToday": "10:00 pm @ DEN"
+            "gameToday": null
           }
         },
         {
@@ -5154,7 +5150,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "11:00 pm vs MIN"
           }
         },
         {
@@ -5191,7 +5187,7 @@
           "thisWeek": {
             "slot": "C",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm @ CLE"
           }
         },
         {
@@ -5214,7 +5210,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": "O",
-            "gameToday": null
+            "gameToday": "9:00 pm vs LAC"
           }
         },
         {
@@ -5252,7 +5248,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:30 pm vs TOR"
           }
         },
         {
@@ -5290,7 +5286,7 @@
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": null
+            "gameToday": "9:00 pm vs LAC"
           }
         },
         {
@@ -5365,8 +5361,8 @@
           "injury": null,
           "thisWeek": {
             "slot": "Util",
-            "status": "Q",
-            "gameToday": "10:00 pm @ DEN"
+            "status": null,
+            "gameToday": null
           }
         },
         {
@@ -5404,7 +5400,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "9:00 pm @ PHX"
           }
         }
       ],
@@ -5463,19 +5459,19 @@
       },
       "actualRank": 11,
       "realTotals": {
-        "fgPct": 0.496,
-        "ftPct": 0.733,
-        "tpm": 288,
-        "pts": 2529,
-        "treb": 1166,
-        "ast": 503,
-        "stl": 117,
-        "blk": 138
+        "fgPct": 0.494,
+        "ftPct": 0.737,
+        "tpm": 293,
+        "pts": 2579,
+        "treb": 1187,
+        "ast": 515,
+        "stl": 118,
+        "blk": 140
       },
-      "realGp": 159,
+      "realGp": 163,
       "yahooRank": 7,
       "realRoto": {
-        "total": 65,
+        "total": 65.5,
         "fgPct": 15,
         "ftPct": 2,
         "tpm": 10,
@@ -5483,11 +5479,11 @@
         "treb": 15,
         "ast": 1,
         "stl": 1,
-        "blk": 14
+        "blk": 14.5
       },
       "realRank": 7,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
@@ -5538,7 +5534,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:00 pm @ CHI"
           }
         },
         {
@@ -5577,7 +5573,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:30 pm vs TOR"
           }
         },
         {
@@ -5614,7 +5610,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm vs IND"
           }
         },
         {
@@ -5691,7 +5687,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:30 pm vs ATL"
           }
         },
         {
@@ -5730,7 +5726,7 @@
           },
           "thisWeek": {
             "slot": "IL",
-            "status": "Q",
+            "status": "O",
             "gameToday": null
           }
         },
@@ -5768,7 +5764,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": "7:00 pm vs DET"
+            "gameToday": null
           }
         },
         {
@@ -5805,8 +5801,8 @@
           "injury": null,
           "thisWeek": {
             "slot": "IL",
-            "status": "O",
-            "gameToday": "7:00 pm @ ORL"
+            "status": null,
+            "gameToday": null
           }
         },
         {
@@ -5844,7 +5840,7 @@
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm vs IND"
           }
         },
         {
@@ -5882,7 +5878,7 @@
           "thisWeek": {
             "slot": "SF",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:30 pm vs ATL"
           }
         },
         {
@@ -5919,7 +5915,7 @@
           "thisWeek": {
             "slot": "C",
             "status": null,
-            "gameToday": "10:00 pm @ DEN"
+            "gameToday": null
           }
         },
         {
@@ -5958,7 +5954,7 @@
           "thisWeek": {
             "slot": "PF",
             "status": null,
-            "gameToday": "10:00 pm @ DEN"
+            "gameToday": null
           }
         }
       ],
@@ -6131,31 +6127,31 @@
       },
       "actualRank": 5,
       "realTotals": {
-        "fgPct": 0.473,
+        "fgPct": 0.475,
         "ftPct": 0.815,
-        "tpm": 306,
-        "pts": 2980,
-        "treb": 846,
-        "ast": 587,
-        "stl": 162,
+        "tpm": 310,
+        "pts": 3025,
+        "treb": 856,
+        "ast": 596,
+        "stl": 169,
         "blk": 106
       },
-      "realGp": 169,
-      "yahooRank": 4,
+      "realGp": 173,
+      "yahooRank": 5,
       "realRoto": {
-        "total": 74.5,
-        "fgPct": 8,
-        "ftPct": 12.5,
+        "total": 76,
+        "fgPct": 9,
+        "ftPct": 12,
         "tpm": 12,
         "pts": 14,
-        "treb": 3,
+        "treb": 4,
         "ast": 7,
         "stl": 9,
         "blk": 9
       },
-      "realRank": 4,
+      "realRank": 5,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
@@ -6208,7 +6204,7 @@
           "thisWeek": {
             "slot": "IL",
             "status": "O",
-            "gameToday": null
+            "gameToday": "11:00 pm @ POR"
           }
         },
         {
@@ -6244,8 +6240,8 @@
           "injury": null,
           "thisWeek": {
             "slot": "C",
-            "status": "Q",
-            "gameToday": null
+            "status": null,
+            "gameToday": "7:00 pm vs MEM"
           }
         },
         {
@@ -6360,7 +6356,7 @@
           "injury": null,
           "thisWeek": {
             "slot": "PG",
-            "status": "Q",
+            "status": null,
             "gameToday": null
           }
         },
@@ -6437,7 +6433,7 @@
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": null
+            "gameToday": "11:00 pm @ POR"
           }
         },
         {
@@ -6475,7 +6471,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": "7:00 pm @ ORL"
+            "gameToday": null
           }
         },
         {
@@ -6513,7 +6509,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:30 pm vs ATL"
           }
         },
         {
@@ -6549,9 +6545,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
+            "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:30 pm @ MIA"
           }
         },
         {
@@ -6629,8 +6625,8 @@
           },
           "thisWeek": {
             "slot": "Util",
-            "status": null,
-            "gameToday": null
+            "status": "Q",
+            "gameToday": "10:00 pm vs UTA"
           }
         },
         {
@@ -6708,7 +6704,7 @@
           "thisWeek": {
             "slot": "SF",
             "status": null,
-            "gameToday": "10:00 pm vs DAL"
+            "gameToday": null
           }
         },
         {
@@ -6744,9 +6740,9 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "Util",
+            "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "10:00 pm vs UTA"
           }
         }
       ],
@@ -6865,31 +6861,31 @@
       },
       "actualRank": 8,
       "realTotals": {
-        "fgPct": 0.456,
-        "ftPct": 0.815,
-        "tpm": 261,
-        "pts": 2274,
-        "treb": 938,
-        "ast": 551,
-        "stl": 160,
-        "blk": 77
+        "fgPct": 0.457,
+        "ftPct": 0.814,
+        "tpm": 276,
+        "pts": 2380,
+        "treb": 958,
+        "ast": 562,
+        "stl": 164,
+        "blk": 78
       },
-      "realGp": 164,
-      "yahooRank": 14,
+      "realGp": 169,
+      "yahooRank": 13,
       "realRoto": {
-        "total": 44,
-        "fgPct": 2,
-        "ftPct": 12.5,
-        "tpm": 7,
+        "total": 45,
+        "fgPct": 2.5,
+        "ftPct": 11,
+        "tpm": 8,
         "pts": 2,
         "treb": 9,
-        "ast": 4,
-        "stl": 6.5,
-        "blk": 1
+        "ast": 3,
+        "stl": 8,
+        "blk": 1.5
       },
-      "realRank": 14,
+      "realRank": 13,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
@@ -6938,7 +6934,7 @@
           "thisWeek": {
             "slot": "C",
             "status": null,
-            "gameToday": "10:00 pm vs DAL"
+            "gameToday": null
           }
         },
         {
@@ -6976,7 +6972,7 @@
           "thisWeek": {
             "slot": "SF",
             "status": null,
-            "gameToday": "8:00 pm @ WAS"
+            "gameToday": null
           }
         },
         {
@@ -7014,7 +7010,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "11:00 pm vs MIN"
           }
         },
         {
@@ -7051,7 +7047,7 @@
           "thisWeek": {
             "slot": "PG",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:30 pm vs ATL"
           }
         },
         {
@@ -7090,7 +7086,7 @@
           },
           "thisWeek": {
             "slot": "Util",
-            "status": null,
+            "status": "Q",
             "gameToday": null
           }
         },
@@ -7129,7 +7125,7 @@
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": null
+            "gameToday": "11:00 pm vs MIN"
           }
         },
         {
@@ -7153,7 +7149,7 @@
           "thisWeek": {
             "slot": "IL",
             "status": "O",
-            "gameToday": null
+            "gameToday": "10:00 pm vs UTA"
           }
         },
         {
@@ -7193,8 +7189,8 @@
           },
           "thisWeek": {
             "slot": "BN",
-            "status": null,
-            "gameToday": null
+            "status": "Q",
+            "gameToday": "7:30 pm vs ATL"
           }
         },
         {
@@ -7309,7 +7305,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": "O",
-            "gameToday": null
+            "gameToday": "7:00 pm @ PHI"
           }
         },
         {
@@ -7384,7 +7380,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": "7:00 pm @ ORL"
+            "gameToday": null
           }
         }
       ],
@@ -7455,31 +7451,31 @@
       },
       "actualRank": 10,
       "realTotals": {
-        "fgPct": 0.471,
-        "ftPct": 0.828,
-        "tpm": 292,
-        "pts": 2513,
-        "treb": 797,
-        "ast": 767,
-        "stl": 184,
+        "fgPct": 0.469,
+        "ftPct": 0.822,
+        "tpm": 301,
+        "pts": 2596,
+        "treb": 833,
+        "ast": 794,
+        "stl": 192,
         "blk": 78
       },
-      "realGp": 157,
+      "realGp": 162,
       "yahooRank": 6,
       "realRoto": {
-        "total": 66,
+        "total": 72,
         "fgPct": 7,
-        "ftPct": 15,
+        "ftPct": 14.5,
         "tpm": 11,
-        "pts": 5,
-        "treb": 1,
-        "ast": 14,
-        "stl": 11,
-        "blk": 2
+        "pts": 8,
+        "treb": 2,
+        "ast": 15,
+        "stl": 13,
+        "blk": 1.5
       },
       "realRank": 6,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
@@ -7528,7 +7524,7 @@
           "thisWeek": {
             "slot": "PG",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm vs MEM"
           }
         },
         {
@@ -7569,7 +7565,7 @@
           "thisWeek": {
             "slot": "IL",
             "status": "O",
-            "gameToday": null
+            "gameToday": "7:00 pm @ CLE"
           }
         },
         {
@@ -7609,8 +7605,8 @@
           },
           "thisWeek": {
             "slot": "SG",
-            "status": null,
-            "gameToday": null
+            "status": "P",
+            "gameToday": "8:00 pm vs NYK"
           }
         },
         {
@@ -7647,7 +7643,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": "8:00 pm vs BOS"
+            "gameToday": null
           }
         },
         {
@@ -7685,7 +7681,7 @@
           "thisWeek": {
             "slot": "C",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:00 pm vs NYK"
           }
         },
         {
@@ -7724,7 +7720,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:30 pm vs TOR"
           }
         },
         {
@@ -7761,7 +7757,7 @@
           "injury": null,
           "thisWeek": {
             "slot": "BN",
-            "status": "O",
+            "status": null,
             "gameToday": null
           }
         },
@@ -7874,8 +7870,8 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
-            "status": "O",
+            "slot": "SF",
+            "status": null,
             "gameToday": null
           }
         },
@@ -7987,7 +7983,7 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "SF",
+            "slot": "BN",
             "status": null,
             "gameToday": null
           }
@@ -8144,31 +8140,31 @@
       },
       "actualRank": 4,
       "realTotals": {
-        "fgPct": 0.464,
-        "ftPct": 0.798,
-        "tpm": 323,
-        "pts": 2489,
-        "treb": 852,
-        "ast": 692,
-        "stl": 154,
-        "blk": 100
+        "fgPct": 0.466,
+        "ftPct": 0.796,
+        "tpm": 338,
+        "pts": 2574,
+        "treb": 888,
+        "ast": 710,
+        "stl": 159,
+        "blk": 105
       },
-      "realGp": 166,
-      "yahooRank": 9,
+      "realGp": 172,
+      "yahooRank": 8,
       "realRoto": {
-        "total": 60,
+        "total": 62,
         "fgPct": 6,
         "ftPct": 7,
         "tpm": 13,
-        "pts": 4,
+        "pts": 6,
         "treb": 5,
         "ast": 13,
         "stl": 4,
         "blk": 8
       },
-      "realRank": 9,
+      "realRank": 8,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
@@ -8255,7 +8251,7 @@
           "thisWeek": {
             "slot": "SF",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm vs MEM"
           }
         },
         {
@@ -8294,8 +8290,8 @@
           },
           "thisWeek": {
             "slot": "Util",
-            "status": null,
-            "gameToday": "10:00 pm vs DAL"
+            "status": "Q",
+            "gameToday": null
           }
         },
         {
@@ -8332,7 +8328,7 @@
           "thisWeek": {
             "slot": "C",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:30 pm @ MIA"
           }
         },
         {
@@ -8370,7 +8366,7 @@
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm @ PHI"
           }
         },
         {
@@ -8410,8 +8406,8 @@
           },
           "thisWeek": {
             "slot": "PF",
-            "status": null,
-            "gameToday": "10:00 pm vs DAL"
+            "status": "Q",
+            "gameToday": null
           }
         },
         {
@@ -8449,7 +8445,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm @ CLE"
           }
         },
         {
@@ -8491,7 +8487,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": "O",
-            "gameToday": null
+            "gameToday": "8:30 pm @ HOU"
           }
         },
         {
@@ -8567,7 +8563,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": null,
-            "gameToday": "7:00 pm vs DET"
+            "gameToday": null
           }
         },
         {
@@ -8604,8 +8600,8 @@
           "injury": null,
           "thisWeek": {
             "slot": "BN",
-            "status": "Q",
-            "gameToday": null
+            "status": null,
+            "gameToday": "7:00 pm @ CLE"
           }
         },
         {
@@ -8642,7 +8638,7 @@
           "injury": null,
           "thisWeek": {
             "slot": "BN",
-            "status": "O",
+            "status": null,
             "gameToday": null
           }
         }
@@ -8695,30 +8691,30 @@
       "actualRank": 14,
       "realTotals": {
         "fgPct": 0.477,
-        "ftPct": 0.789,
-        "tpm": 259,
-        "pts": 2781,
-        "treb": 912,
-        "ast": 656,
-        "stl": 147,
+        "ftPct": 0.79,
+        "tpm": 261,
+        "pts": 2819,
+        "treb": 925,
+        "ast": 668,
+        "stl": 150,
         "blk": 95
       },
-      "realGp": 154,
-      "yahooRank": 10,
+      "realGp": 156,
+      "yahooRank": 11,
       "realRoto": {
-        "total": 59.5,
-        "fgPct": 11,
-        "ftPct": 5.5,
+        "total": 57,
+        "fgPct": 10,
+        "ftPct": 6,
         "tpm": 6,
-        "pts": 12,
+        "pts": 11,
         "treb": 8,
         "ast": 10,
-        "stl": 3,
+        "stl": 2,
         "blk": 4
       },
-      "realRank": 10,
+      "realRank": 11,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
@@ -8805,7 +8801,7 @@
           "thisWeek": {
             "slot": "PF",
             "status": null,
-            "gameToday": "8:00 pm vs BOS"
+            "gameToday": null
           }
         },
         {
@@ -8846,7 +8842,7 @@
           "thisWeek": {
             "slot": "IL",
             "status": "O",
-            "gameToday": null
+            "gameToday": "10:00 pm @ GSW"
           }
         },
         {
@@ -8884,7 +8880,7 @@
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": null
+            "gameToday": "10:00 pm @ GSW"
           }
         },
         {
@@ -8922,7 +8918,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:30 pm @ HOU"
           }
         },
         {
@@ -8998,7 +8994,7 @@
           },
           "injury": null,
           "thisWeek": {
-            "slot": "Util",
+            "slot": "PG",
             "status": null,
             "gameToday": null
           }
@@ -9038,9 +9034,9 @@
             "note": "Calf"
           },
           "thisWeek": {
-            "slot": "PG",
-            "status": null,
-            "gameToday": null
+            "slot": "Util",
+            "status": "O",
+            "gameToday": "11:00 pm vs MIN"
           }
         },
         {
@@ -9115,7 +9111,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:30 pm @ HOU"
           }
         },
         {
@@ -9153,7 +9149,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "7:00 pm vs IND"
           }
         },
         {
@@ -9192,7 +9188,7 @@
           "thisWeek": {
             "slot": "SF",
             "status": null,
-            "gameToday": "7:00 pm @ ORL"
+            "gameToday": null
           }
         }
       ],
@@ -9353,36 +9349,38 @@
       },
       "actualRank": 7,
       "realTotals": {
-        "fgPct": 0.49,
+        "fgPct": 0.492,
         "ftPct": 0.789,
-        "tpm": 209,
-        "pts": 2754,
-        "treb": 993,
-        "ast": 568,
-        "stl": 187,
-        "blk": 128
+        "tpm": 216,
+        "pts": 2849,
+        "treb": 1037,
+        "ast": 595,
+        "stl": 191,
+        "blk": 134
       },
-      "realGp": 161,
-      "yahooRank": 5,
+      "realGp": 166,
+      "yahooRank": 4,
       "realRoto": {
-        "total": 74,
+        "total": 76.5,
         "fgPct": 14,
-        "ftPct": 5.5,
+        "ftPct": 5,
         "tpm": 2,
-        "pts": 11,
-        "treb": 11,
-        "ast": 5,
-        "stl": 12.5,
+        "pts": 12,
+        "treb": 13,
+        "ast": 6,
+        "stl": 11.5,
         "blk": 13
       },
-      "realRank": 5,
+      "realRank": 4,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
       "pendingIn": [],
-      "pendingOut": []
+      "pendingOut": [
+        "Kevin Porter Jr."
+      ]
     },
     {
       "name": "Full Court Rex",
@@ -9429,7 +9427,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": "O",
-            "gameToday": null
+            "gameToday": "10:00 pm vs UTA"
           }
         },
         {
@@ -9466,7 +9464,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": "8:00 pm vs BOS"
+            "gameToday": null
           }
         },
         {
@@ -9504,7 +9502,7 @@
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": null
+            "gameToday": "9:00 pm vs LAC"
           }
         },
         {
@@ -9542,7 +9540,7 @@
           "thisWeek": {
             "slot": "PF",
             "status": null,
-            "gameToday": null
+            "gameToday": "8:30 pm vs TOR"
           }
         },
         {
@@ -9583,8 +9581,8 @@
           },
           "thisWeek": {
             "slot": "SF",
-            "status": null,
-            "gameToday": null
+            "status": "O",
+            "gameToday": "7:00 pm vs MEM"
           }
         },
         {
@@ -9621,7 +9619,7 @@
           "thisWeek": {
             "slot": "C",
             "status": null,
-            "gameToday": null
+            "gameToday": "11:00 pm @ POR"
           }
         },
         {
@@ -9659,7 +9657,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "10:00 pm @ GSW"
           }
         },
         {
@@ -9772,7 +9770,7 @@
           "thisWeek": {
             "slot": "BN",
             "status": null,
-            "gameToday": null
+            "gameToday": "9:00 pm vs LAC"
           }
         },
         {
@@ -9810,7 +9808,7 @@
           "thisWeek": {
             "slot": "Util",
             "status": null,
-            "gameToday": null
+            "gameToday": "11:00 pm @ POR"
           }
         },
         {
@@ -9913,31 +9911,31 @@
       },
       "actualRank": 9,
       "realTotals": {
-        "fgPct": 0.476,
-        "ftPct": 0.749,
-        "tpm": 233,
-        "pts": 2714,
-        "treb": 1121,
-        "ast": 588,
-        "stl": 158,
-        "blk": 97
+        "fgPct": 0.478,
+        "ftPct": 0.746,
+        "tpm": 238,
+        "pts": 2784,
+        "treb": 1146,
+        "ast": 602,
+        "stl": 161,
+        "blk": 100
       },
-      "realGp": 167,
-      "yahooRank": 11,
+      "realGp": 171,
+      "yahooRank": 9,
       "realRoto": {
-        "total": 58,
-        "fgPct": 10,
+        "total": 60,
+        "fgPct": 11,
         "ftPct": 3,
         "tpm": 3,
-        "pts": 10,
+        "pts": 9,
         "treb": 14,
         "ast": 8,
-        "stl": 5,
-        "blk": 5
+        "stl": 6,
+        "blk": 6
       },
-      "realRank": 11,
+      "realRank": 9,
       "lineup": {
-        "asOf": "2026-11-24",
+        "asOf": "2026-11-30",
         "complete": true,
         "teamNameInferred": false
       },
