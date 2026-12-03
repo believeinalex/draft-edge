@@ -1,6 +1,6 @@
 # Morning editorial — 2026-12-03
 
-Luka picked the right night. Forty-five points, 12 rebounds, 11 assists, 5 steals and 7 threes, his first triple-double of the season (Yahoo), lifted the Lakers past New Orleans. It pushed you to 93 points, 5 clear of Billy and 6 clear of Finn. It also came three days after the Lakers were complaining about how he's being officiated, so the timing was perfect. The rest of your night was mixed. Franz added 26 and 12 but needed 21 shots, Garland went 2-of-9, and Suggs went 1-of-6.
+Luka picked the right night. Forty-five points, 12 rebounds, 11 assists, 5 steals and 7 threes, his first triple-double of the season (Yahoo), lifted the Lakers past New Orleans. It pushed you to 93 points, 5 clear of Billy and 6 clear of Finn. It also came two days after the Lakers were complaining about how he's being officiated, so the timing was perfect. The rest of your night was mixed. Franz added 26 and 12 but needed 21 shots, Garland went 2-of-9, and Suggs went 1-of-6.
 
 Finn had the better night overall: net +25 against projection.
 - **Tristan da Silva:** 23 points on 8-of-9 shooting with 7 threes. That's the waiver add that keeps paying off.
