@@ -2109,6 +2109,80 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-11-30 15:04",
+      "type": "add_drop",
+      "team": "Grilled Teampura",
+      "add": [],
+      "drop": [
+        {
+          "name": "Kyle Kuzma",
+          "nbaTeam": "MIL",
+          "pos": [
+            "SF",
+            "PF"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01 18:01",
+      "type": "add_drop",
+      "team": "vincemvpcarter",
+      "add": [
+        {
+          "name": "Ousmane Dieng",
+          "nbaTeam": "MIL",
+          "pos": [
+            "SF",
+            "PF"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": []
+    },
+    {
+      "date": "2026-12-02 18:52",
+      "type": "add_drop",
+      "team": "Shut Up and Jam Gaiden",
+      "add": [
+        {
+          "name": "Kris Murray",
+          "nbaTeam": "MEM",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": [
+        {
+          "name": "Mo Bamba",
+          "nbaTeam": "UTA",
+          "pos": [
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03 06:58",
+      "type": "add_drop",
+      "team": "Shut Up and Jam Gaiden",
+      "add": [
+        {
+          "name": "Khaman Maluach",
+          "nbaTeam": "PHX",
+          "pos": [
+            "C"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": []
     }
   ]
 }
