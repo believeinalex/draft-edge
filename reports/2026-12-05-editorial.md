@@ -6,7 +6,7 @@ The weekend will decide some tight races:
 - **Steals:** you trail vincemvpcarter by two (203 to 205).
 - **Rebounds:** you lead vincemvpcarter by one (1,089 to 1,088).
 - **Blocks:** you're tied for 9.5 points, two ahead of Grilled Teampura, with Billy well clear at 125.
-- **Finn's FT%:** .4 behind Fishy (.8060 to .8106), with Cole right behind him at .8059.
+- **Finn's FT%:** .0046 behind Fishy (.8060 to .8106), with Cole right behind him at .8059.
 - **Finn's rebounds:** three behind vincemvpcarter (1,085 to 1,088).
 
 The NBA Cup is the story for Monday's lock, because knockout games count as regular-season stats (the Dec 11 final doesn't). From ESPN's bracket:
