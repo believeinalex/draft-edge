@@ -21,6 +21,6 @@ The better news is health:
 
 Since it's Sunday, here's the lineup thinking for tomorrow's lock. Check it with `npm run lineup` tonight or tomorrow morning once the injury reports settle:
 - **You:** Luka has only one game next week (the Lakers aren't in the Cup). Multi-game guards like Garland and Mitchell, both healthy again, matter more than usual. Reed's ankle plus his single game point to the bench.
-- **Finn:** Wembanyama gets a second game thanks to the Spurs' semifinal. Edgecombe has just one, since Philadelphia was knocked out. Charles Bassey, whose Warriors have three games and who was named a frontcourt starter alongside Lendeborg in Golden State's win, looks like the natural swap.
+- **Finn:** Wembanyama gets a second game thanks to the Spurs' semifinal. Edgecombe has just one, since Philadelphia was knocked out. Charles Bassey, whose Warriors have three games and who teamed with Lendeborg to lead Golden State past the Clippers, looks like the natural swap.
 
 Tonight is the last night of the week, and it decides who wins it. Six games for you, four for Finn and five for Billy. Root for assists: one dime is all that separates you and Herb.
