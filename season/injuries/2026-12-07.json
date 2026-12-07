@@ -1,35 +1,15 @@
 {
   "asOf": "2026-12-07",
-  "fetchedAt": "2026-12-07T11:05:44.978Z",
+  "fetchedAt": "2026-12-07T20:29:58.876Z",
   "source": "https://basketball.fantasysports.yahoo.com/nba/injuries",
   "players": [
     {
-      "name": "Giannis Antetokounmpo",
-      "nbaTeam": "MIA",
+      "name": "Marcus Sasser",
+      "nbaTeam": "DAL",
       "pos": [
-        "PF",
-        "C"
+        "PG"
       ],
-      "note": "Toe",
-      "status": "Q"
-    },
-    {
-      "name": "Bennedict Mathurin",
-      "nbaTeam": "NOP",
-      "pos": [
-        "SG",
-        "SF"
-      ],
-      "note": "Foot",
-      "status": "Q"
-    },
-    {
-      "name": "Jaden Akins",
-      "nbaTeam": "NYK",
-      "pos": [
-        "SG"
-      ],
-      "note": "Ankle",
+      "note": "Leg",
       "status": "Q"
     },
     {
@@ -43,68 +23,19 @@
       "status": "Q"
     },
     {
-      "name": "Paul Reed",
-      "nbaTeam": "DET",
+      "name": "Jamal Murray",
+      "nbaTeam": "DEN",
       "pos": [
-        "PF",
-        "C"
+        "PG"
       ],
       "note": "Ankle",
       "status": "Q"
     },
     {
-      "name": "Jaden McDaniels",
-      "nbaTeam": "MIN",
+      "name": "Meleek Thomas",
+      "nbaTeam": "CLE",
       "pos": [
-        "SF"
-      ],
-      "note": "Illness",
-      "status": "Q"
-    },
-    {
-      "name": "Javonte Green",
-      "nbaTeam": "DET",
-      "pos": [
-        "SG",
-        "SF"
-      ],
-      "note": "Groin",
-      "status": "Q"
-    },
-    {
-      "name": "Luguentz Dort",
-      "nbaTeam": "ATL",
-      "pos": [
-        "SG",
-        "SF"
-      ],
-      "note": "Shoulder",
-      "status": "Q"
-    },
-    {
-      "name": "Coby White",
-      "nbaTeam": "CHA",
-      "pos": [
-        "PG",
         "SG"
-      ],
-      "note": "Back",
-      "status": "Q"
-    },
-    {
-      "name": "Julian Reese",
-      "nbaTeam": "NOP",
-      "pos": [
-        "C"
-      ],
-      "note": "Knee",
-      "status": "Q"
-    },
-    {
-      "name": "Deandre Ayton",
-      "nbaTeam": "WAS",
-      "pos": [
-        "C"
       ],
       "note": "Illness",
       "status": "Q"
@@ -120,21 +51,80 @@
       "status": "Q"
     },
     {
-      "name": "Marcus Sasser",
-      "nbaTeam": "DAL",
+      "name": "Deandre Ayton",
+      "nbaTeam": "WAS",
       "pos": [
-        "PG"
+        "C"
       ],
-      "note": "Leg",
+      "note": "Illness",
       "status": "Q"
     },
     {
-      "name": "Meleek Thomas",
-      "nbaTeam": "CLE",
+      "name": "Julian Reese",
+      "nbaTeam": "NOP",
       "pos": [
+        "C"
+      ],
+      "note": "Knee",
+      "status": "Q"
+    },
+    {
+      "name": "Coby White",
+      "nbaTeam": "CHA",
+      "pos": [
+        "PG",
         "SG"
       ],
+      "note": "Back",
+      "status": "Q"
+    },
+    {
+      "name": "Javonte Green",
+      "nbaTeam": "DET",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "note": "Groin",
+      "status": "Q"
+    },
+    {
+      "name": "Jaden McDaniels",
+      "nbaTeam": "MIN",
+      "pos": [
+        "SF"
+      ],
       "note": "Illness",
+      "status": "Q"
+    },
+    {
+      "name": "Paul Reed",
+      "nbaTeam": "DET",
+      "pos": [
+        "PF",
+        "C"
+      ],
+      "note": "Ankle",
+      "status": "Q"
+    },
+    {
+      "name": "Giannis Antetokounmpo",
+      "nbaTeam": "MIA",
+      "pos": [
+        "PF",
+        "C"
+      ],
+      "note": "Toe",
+      "status": "Q"
+    },
+    {
+      "name": "Dalton Knecht",
+      "nbaTeam": "NYK",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "note": "Knee",
       "status": "Q"
     },
     {
@@ -145,36 +135,7 @@
         "SF"
       ],
       "note": "Ankle",
-      "status": "Q"
-    },
-    {
-      "name": "Karlo Matković",
-      "nbaTeam": "NOP",
-      "pos": [
-        "PF",
-        "C"
-      ],
-      "note": "Achilles",
       "status": "P"
-    },
-    {
-      "name": "Egor Dëmin",
-      "nbaTeam": "BKN",
-      "pos": [
-        "PG",
-        "SG"
-      ],
-      "note": "Back",
-      "status": "P"
-    },
-    {
-      "name": "Henri Veesaar",
-      "nbaTeam": "ATL",
-      "pos": [
-        "C"
-      ],
-      "note": "Knee",
-      "status": "OFS"
     },
     {
       "name": "Ben Simmons",
@@ -183,6 +144,15 @@
         "PG"
       ],
       "note": "Achilles",
+      "status": "OFS"
+    },
+    {
+      "name": "Henri Veesaar",
+      "nbaTeam": "ATL",
+      "pos": [
+        "C"
+      ],
+      "note": "Knee",
       "status": "OFS"
     },
     {
@@ -195,40 +165,53 @@
       "status": "OFS"
     },
     {
-      "name": "Mark Williams",
-      "nbaTeam": "PHX",
+      "name": "Donte DiVincenzo",
+      "nbaTeam": "MIN",
       "pos": [
-        "C"
+        "SG",
+        "SF"
       ],
-      "note": "Shoulder",
+      "note": "Achilles",
       "status": "O"
     },
     {
-      "name": "Sergio De Larrea",
-      "nbaTeam": "DAL",
+      "name": "Moritz Wagner",
+      "nbaTeam": "BKN",
       "pos": [
-        "PG"
+        "C"
       ],
       "note": "Knee",
       "status": "O"
     },
     {
-      "name": "Dean Wade",
-      "nbaTeam": "PHI",
+      "name": "Jordan Miller",
+      "nbaTeam": "LAC",
       "pos": [
+        "SG",
+        "SF"
+      ],
+      "note": "Shoulder",
+      "status": "O"
+    },
+    {
+      "name": "Svi Mykhailiuk",
+      "nbaTeam": "UTA",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "note": "Calf",
+      "status": "O"
+    },
+    {
+      "name": "RJ Barrett",
+      "nbaTeam": "TOR",
+      "pos": [
+        "SG",
         "SF",
         "PF"
       ],
       "note": "Hamstring",
-      "status": "O"
-    },
-    {
-      "name": "Tristan Vukcevic",
-      "nbaTeam": "WAS",
-      "pos": [
-        "C"
-      ],
-      "note": "Hip",
       "status": "O"
     },
     {
@@ -251,29 +234,17 @@
       "status": "O"
     },
     {
-      "name": "RJ Barrett",
-      "nbaTeam": "TOR",
+      "name": "Tarik Biberovic",
+      "nbaTeam": "DAL",
       "pos": [
-        "SG",
-        "SF",
-        "PF"
-      ],
-      "note": "Hamstring",
-      "status": "O"
-    },
-    {
-      "name": "Svi Mykhailiuk",
-      "nbaTeam": "UTA",
-      "pos": [
-        "SG",
         "SF"
       ],
-      "note": "Calf",
+      "note": "Heel",
       "status": "O"
     },
     {
-      "name": "Jordan Miller",
-      "nbaTeam": "LAC",
+      "name": "Luguentz Dort",
+      "nbaTeam": "ATL",
       "pos": [
         "SG",
         "SF"
@@ -282,22 +253,22 @@
       "status": "O"
     },
     {
-      "name": "Moritz Wagner",
-      "nbaTeam": "BKN",
+      "name": "Dean Wade",
+      "nbaTeam": "PHI",
       "pos": [
-        "C"
+        "SF",
+        "PF"
       ],
-      "note": "Knee",
+      "note": "Illness",
       "status": "O"
     },
     {
-      "name": "Donte DiVincenzo",
-      "nbaTeam": "MIN",
+      "name": "Tristan Vukcevic",
+      "nbaTeam": "WAS",
       "pos": [
-        "SG",
-        "SF"
+        "C"
       ],
-      "note": "Achilles",
+      "note": "Hip",
       "status": "O"
     },
     {
@@ -311,22 +282,21 @@
       "status": "O"
     },
     {
-      "name": "Tarik Biberovic",
-      "nbaTeam": "DAL",
+      "name": "Jayden Quaintance",
+      "nbaTeam": "SAS",
       "pos": [
-        "SF"
+        "PF"
       ],
-      "note": "Heel",
+      "note": "Knee",
       "status": "O"
     },
     {
-      "name": "Jaylen Clark",
-      "nbaTeam": "MIN",
+      "name": "Sergio De Larrea",
+      "nbaTeam": "DAL",
       "pos": [
-        "SG",
-        "SF"
+        "PG"
       ],
-      "note": "Hamstring",
+      "note": "Knee",
       "status": "O"
     },
     {
@@ -340,22 +310,23 @@
       "status": "O"
     },
     {
-      "name": "Caleb Martin",
-      "nbaTeam": "DAL",
+      "name": "Anthony Edwards",
+      "nbaTeam": "MIN",
       "pos": [
-        "SF",
-        "PF"
+        "PG",
+        "SG"
       ],
-      "note": "Ankle",
+      "note": "Knee",
       "status": "O"
     },
     {
-      "name": "Jayden Quaintance",
-      "nbaTeam": "SAS",
+      "name": "Jaylen Clark",
+      "nbaTeam": "MIN",
       "pos": [
-        "PF"
+        "SG",
+        "SF"
       ],
-      "note": "Knee",
+      "note": "Hamstring",
       "status": "O"
     },
     {
@@ -383,6 +354,16 @@
       "pos": [
         "PF",
         "C"
+      ],
+      "note": "Knee",
+      "status": "O"
+    },
+    {
+      "name": "Gary Payton II",
+      "nbaTeam": "GSW",
+      "pos": [
+        "SG",
+        "SF"
       ],
       "note": "Knee",
       "status": "O"
@@ -446,34 +427,80 @@
       "status": "O"
     },
     {
-      "name": "Jaylen Brown",
-      "nbaTeam": "PHI",
+      "name": "Caleb Martin",
+      "nbaTeam": "DAL",
       "pos": [
-        "SG",
         "SF",
         "PF"
       ],
-      "note": "Hamstring",
+      "note": "Ankle",
       "status": "O"
     },
     {
-      "name": "Mouhamed Gueye",
-      "nbaTeam": "ATL",
+      "name": "Jamir Watkins",
+      "nbaTeam": "WAS",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "note": "Knee",
+      "status": "O"
+    },
+    {
+      "name": "Ben Sheppard",
+      "nbaTeam": "IND",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "note": "Knee",
+      "status": "O"
+    },
+    {
+      "name": "Yanic Konan Niederhäuser",
+      "nbaTeam": "LAC",
+      "pos": [
+        "C"
+      ],
+      "note": "Toe",
+      "status": "O"
+    },
+    {
+      "name": "Johnny Furphy",
+      "nbaTeam": "IND",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "note": "Knee",
+      "status": "O"
+    },
+    {
+      "name": "Scotty Pippen Jr.",
+      "nbaTeam": "MEM",
+      "pos": [
+        "PG"
+      ],
+      "note": "Back",
+      "status": "O"
+    },
+    {
+      "name": "Jaylin Williams",
+      "nbaTeam": "OKC",
       "pos": [
         "PF",
         "C"
       ],
-      "note": "Foot",
+      "note": "Back",
       "status": "O"
     },
     {
-      "name": "Anthony Edwards",
-      "nbaTeam": "MIN",
+      "name": "Mark Williams",
+      "nbaTeam": "PHX",
       "pos": [
-        "PG",
-        "SG"
+        "C"
       ],
-      "note": "Knee",
+      "note": "Shoulder",
       "status": "O"
     },
     {
@@ -483,16 +510,6 @@
         "C"
       ],
       "note": "Ankle",
-      "status": "O"
-    },
-    {
-      "name": "Asa Newell",
-      "nbaTeam": "ATL",
-      "pos": [
-        "PF",
-        "C"
-      ],
-      "note": "Toe",
       "status": "O"
     },
     {
@@ -513,6 +530,16 @@
         "SG"
       ],
       "note": "Knee",
+      "status": "O"
+    },
+    {
+      "name": "Bennedict Mathurin",
+      "nbaTeam": "NOP",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "note": "Foot",
       "status": "O"
     },
     {
@@ -565,40 +592,39 @@
       "status": "O"
     },
     {
-      "name": "Yanic Konan Niederhäuser",
-      "nbaTeam": "LAC",
+      "name": "Kon Knueppel",
+      "nbaTeam": "CHA",
       "pos": [
+        "SG",
+        "SF"
+      ],
+      "note": "Hamstring",
+      "status": "O"
+    },
+    {
+      "name": "LaMelo Ball",
+      "nbaTeam": "MIN",
+      "pos": [
+        "PG"
+      ],
+      "note": "Ankle",
+      "status": "O"
+    },
+    {
+      "name": "Asa Newell",
+      "nbaTeam": "ATL",
+      "pos": [
+        "PF",
         "C"
       ],
       "note": "Toe",
       "status": "O"
     },
     {
-      "name": "Jaylin Williams",
-      "nbaTeam": "OKC",
+      "name": "Nolan Traore",
+      "nbaTeam": "BKN",
       "pos": [
-        "PF",
-        "C"
-      ],
-      "note": "Back",
-      "status": "O"
-    },
-    {
-      "name": "Johnny Furphy",
-      "nbaTeam": "IND",
-      "pos": [
-        "SG",
-        "SF"
-      ],
-      "note": "Knee",
-      "status": "O"
-    },
-    {
-      "name": "Kon Knueppel",
-      "nbaTeam": "CHA",
-      "pos": [
-        "SG",
-        "SF"
+        "PG"
       ],
       "note": "Hamstring",
       "status": "O"
@@ -615,21 +641,12 @@
       "status": "O"
     },
     {
-      "name": "LaMelo Ball",
-      "nbaTeam": "MIN",
+      "name": "Thomas Sorber",
+      "nbaTeam": "OKC",
       "pos": [
-        "PG"
+        "C"
       ],
-      "note": "Ankle",
-      "status": "O"
-    },
-    {
-      "name": "Nolan Traore",
-      "nbaTeam": "BKN",
-      "pos": [
-        "PG"
-      ],
-      "note": "Hamstring",
+      "note": "Knee",
       "status": "O"
     },
     {
@@ -643,6 +660,15 @@
       "status": "O"
     },
     {
+      "name": "Yang Hansen",
+      "nbaTeam": "POR",
+      "pos": [
+        "C"
+      ],
+      "note": "Ankle",
+      "status": "O"
+    },
+    {
       "name": "Cade Cunningham",
       "nbaTeam": "DET",
       "pos": [
@@ -653,40 +679,13 @@
       "status": "O"
     },
     {
-      "name": "Norman Powell",
-      "nbaTeam": "CHI",
+      "name": "Quenton Jackson",
+      "nbaTeam": "IND",
       "pos": [
-        "SG",
-        "SF"
+        "PG",
+        "SG"
       ],
-      "note": "Hamstring",
-      "status": "O"
-    },
-    {
-      "name": "Thomas Sorber",
-      "nbaTeam": "OKC",
-      "pos": [
-        "C"
-      ],
-      "note": "Knee",
-      "status": "O"
-    },
-    {
-      "name": "Yang Hansen",
-      "nbaTeam": "POR",
-      "pos": [
-        "C"
-      ],
-      "note": "Ankle",
-      "status": "O"
-    },
-    {
-      "name": "Scotty Pippen Jr.",
-      "nbaTeam": "MEM",
-      "pos": [
-        "PG"
-      ],
-      "note": "Back",
+      "note": "Foot",
       "status": "O"
     },
     {
@@ -700,11 +699,11 @@
       "status": "O"
     },
     {
-      "name": "Quenton Jackson",
-      "nbaTeam": "IND",
+      "name": "Mouhamed Gueye",
+      "nbaTeam": "ATL",
       "pos": [
-        "PG",
-        "SG"
+        "PF",
+        "C"
       ],
       "note": "Foot",
       "status": "O"
@@ -730,13 +729,24 @@
       "status": "O"
     },
     {
-      "name": "Jamir Watkins",
-      "nbaTeam": "WAS",
+      "name": "Karlo Matković",
+      "nbaTeam": "NOP",
+      "pos": [
+        "PF",
+        "C"
+      ],
+      "note": "Achilles",
+      "status": "O"
+    },
+    {
+      "name": "Jaylen Brown",
+      "nbaTeam": "PHI",
       "pos": [
         "SG",
-        "SF"
+        "SF",
+        "PF"
       ],
-      "note": "Knee",
+      "note": "Hamstring",
       "status": "O"
     },
     {
@@ -751,63 +761,13 @@
       "status": "O"
     },
     {
-      "name": "Ben Sheppard",
-      "nbaTeam": "IND",
+      "name": "Norman Powell",
+      "nbaTeam": "CHI",
       "pos": [
         "SG",
         "SF"
       ],
-      "note": "Knee",
-      "status": "O"
-    },
-    {
-      "name": "CJ McCollum",
-      "nbaTeam": "ATL",
-      "pos": [
-        "PG",
-        "SG"
-      ],
-      "note": "Calf",
-      "status": "O"
-    },
-    {
-      "name": "Kawhi Leonard",
-      "nbaTeam": "TOR",
-      "pos": [
-        "SG",
-        "SF",
-        "PF"
-      ],
-      "note": "Knee",
-      "status": "O"
-    },
-    {
-      "name": "Myles Turner",
-      "nbaTeam": "MIL",
-      "pos": [
-        "C"
-      ],
-      "note": "Knee",
-      "status": "O"
-    },
-    {
-      "name": "Damian Lillard",
-      "nbaTeam": "POR",
-      "pos": [
-        "PG"
-      ],
-      "note": "Calf",
-      "status": "O"
-    },
-    {
-      "name": "Zach LaVine",
-      "nbaTeam": "SAC",
-      "pos": [
-        "PG",
-        "SG",
-        "SF"
-      ],
-      "note": "Knee",
+      "note": "Hamstring",
       "status": "O"
     },
     {
@@ -820,13 +780,33 @@
       "status": "O"
     },
     {
-      "name": "Jerami Grant",
-      "nbaTeam": "MEM",
+      "name": "Tobias Harris",
+      "nbaTeam": "SAS",
+      "pos": [
+        "PF"
+      ],
+      "note": "Calf",
+      "status": "O"
+    },
+    {
+      "name": "Jimmy Butler III",
+      "nbaTeam": "GSW",
       "pos": [
         "SF",
         "PF"
       ],
-      "note": "Calf",
+      "note": "Knee",
+      "status": "O"
+    },
+    {
+      "name": "Kawhi Leonard",
+      "nbaTeam": "TOR",
+      "pos": [
+        "SG",
+        "SF",
+        "PF"
+      ],
+      "note": "Knee",
       "status": "O"
     },
     {
@@ -849,13 +829,40 @@
       "status": "O"
     },
     {
-      "name": "Jimmy Butler III",
-      "nbaTeam": "GSW",
+      "name": "Jerami Grant",
+      "nbaTeam": "MEM",
       "pos": [
         "SF",
         "PF"
       ],
+      "note": "Calf",
+      "status": "O"
+    },
+    {
+      "name": "Myles Turner",
+      "nbaTeam": "MIL",
+      "pos": [
+        "C"
+      ],
       "note": "Knee",
+      "status": "O"
+    },
+    {
+      "name": "Damian Lillard",
+      "nbaTeam": "POR",
+      "pos": [
+        "PG"
+      ],
+      "note": "Calf",
+      "status": "O"
+    },
+    {
+      "name": "Stephen Curry",
+      "nbaTeam": "GSW",
+      "pos": [
+        "PG"
+      ],
+      "note": "Abdomen",
       "status": "O"
     },
     {
@@ -869,21 +876,24 @@
       "status": "O"
     },
     {
-      "name": "Tobias Harris",
-      "nbaTeam": "SAS",
+      "name": "Zach LaVine",
+      "nbaTeam": "SAC",
       "pos": [
-        "PF"
+        "PG",
+        "SG",
+        "SF"
       ],
-      "note": "Calf",
+      "note": "Knee",
       "status": "O"
     },
     {
-      "name": "Stephen Curry",
-      "nbaTeam": "GSW",
+      "name": "CJ McCollum",
+      "nbaTeam": "ATL",
       "pos": [
-        "PG"
+        "PG",
+        "SG"
       ],
-      "note": "Abdomen",
+      "note": "Calf",
       "status": "O"
     }
   ]

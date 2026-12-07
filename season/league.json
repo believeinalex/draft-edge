@@ -6480,7 +6480,7 @@
             "rank": 138
           },
           "injury": {
-            "status": "Q",
+            "status": "P",
             "note": "Ankle"
           },
           "thisWeek": {
@@ -8370,7 +8370,10 @@
             "valueTotal": 10.82,
             "rank": 6
           },
-          "injury": null,
+          "injury": {
+            "status": "Q",
+            "note": "Ankle"
+          },
           "thisWeek": {
             "slot": "Util",
             "status": "Q",
@@ -8716,7 +8719,7 @@
             "rank": 379
           },
           "injury": {
-            "status": "Q",
+            "status": "O",
             "note": "Foot"
           },
           "thisWeek": {
