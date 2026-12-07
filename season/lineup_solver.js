@@ -16,7 +16,7 @@
  *   shooting luck). This is smooth, so near-ties count for half a point instead of flipping whole ranks.
  * - Search: every legal 9-player subset of the roster (a few hundred to a few thousand), exhaustively.
  *
- * Usage: node season/lineup_solver.js [--team Finn] [--week YYYY-MM-DD] [--top 5] [--blend] [--json] [--swap "In:Out" ...] [--field] [--standings] [--bench "Name" ...]
+ * Usage: node season/lineup_solver.js [--team Finn] [--week YYYY-MM-DD] [--top 5] [--blend] [--json] [--swap "In:Out" ...] [--field] [--standings] [--bench "Name" ...] [--proj sheet.csv]
  *   --field: solve every other team's lineup too (max expected roto against the league, two passes) instead of best-nine-by-value.
  *   --standings: print projected end-of-week standings with every team's lineup.
  * Default teams: both managed teams. Default week: the week starting today if today is Monday, else next Monday.
@@ -138,6 +138,24 @@ function main() {
 
   // Projections and availability
   const projBy = new Map(PLAYERS.map(p => [normName(p.name), p]));
+  // --proj file.csv: per-game sheet (Hashtag export format) overrides players.js for the players it lists
+  const projFile = opt('--proj');
+  let projOverrides = 0;
+  if (projFile) {
+    const lines = fs.readFileSync(projFile, 'utf8').split(/\r?\n/).filter(l => l.trim());
+    const split = l => (l.match(/("[^"]*"|[^,]*)(,|$)/g) || []).map(c => c.replace(/,$/, '').replace(/^"|"$/g, '').trim());
+    const head = split(lines[0]);
+    const col = (r, n) => r[head.indexOf(n)];
+    const att = str => { const m = String(str || '').match(/\(([\d.]+)\/([\d.]+)\)/); return m ? [+m[1], +m[2]] : [0, 0]; };
+    const threes = head.find(h => h === '3PTM' || h === '3:00 PM' || h === '3PM');
+    for (const l of lines.slice(1)) {
+      const r = split(l); const name = col(r, 'PLAYER'); if (!name) continue;
+      const [fgm, fga] = att(col(r, 'FG%')), [ftm, fta] = att(col(r, 'FT%'));
+      const k = normName(name);
+      projBy.set(k, Object.assign({}, projBy.get(k) || { name }, { fgm, fga, ftm, fta, tpm: +col(r, threes) || 0, pts: +col(r, 'PTS') || 0, treb: +col(r, 'TREB') || 0, ast: +col(r, 'AST') || 0, stl: +col(r, 'STL') || 0, blk: +col(r, 'BLK') || 0 }));
+      projOverrides++;
+    }
+  }
   const stats = readJson(path.join(ROOT, 'stats', 'latest.json'));
   const statBy = new Map(stats.players.map(p => [normName(p.name), p]));
   const KEYS = ['fgm', 'fga', 'ftm', 'fta', ...COUNT];
@@ -279,7 +297,7 @@ function main() {
 
   const results = [];
   const md = [`# Lineup solver: week of ${weekStart}`, '',
-    `Base totals: ${useEow ? 'end-of-week projection' : 'current totals'} from reports/${repDate}.json (standings base ${rep.base}). Projections: ${blend ? 'players.js blended with season-to-date stats' : 'players.js per-game'} x games x availability. Other teams: ${lineupFile ? `locked lineups from ${path.basename(lineupFile)}` : field ? 'each solved for its own best expected roto lineup (--field)' : 'their best healthy nine'}.`
+    `Base totals: ${useEow ? 'end-of-week projection' : 'current totals'} from reports/${repDate}.json (standings base ${rep.base}). Projections: ${projFile ? `${path.basename(projFile)} (${projOverrides} players; others players.js)` : 'players.js'}${blend ? ' blended with season-to-date stats' : ' per-game'} x games x availability. Other teams: ${lineupFile ? `locked lineups from ${path.basename(lineupFile)}` : field ? 'each solved for its own best expected roto lineup (--field)' : 'their best healthy nine'}.`
     + (missing.length ? ` WARNING: no schedule for ${missing.join(', ')}.` : ''), ''];
   for (const name of managed) {
     const w = weekly.get(name);
