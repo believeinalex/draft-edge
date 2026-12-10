@@ -11,10 +11,10 @@
   "generatedFrom": "season/draft_2026-10-18.txt",
   "transactionsApplied": 102,
   "asOf": "2026-12-03 06:58",
-  "statsAsOf": "2026-12-09",
+  "statsAsOf": "2026-12-10",
   "lineupAsOf": "2026-12-08",
   "standingsAsOf": "2026-12-01",
-  "injuriesAsOf": "2026-12-09",
+  "injuriesAsOf": "2026-12-10",
   "teams": [
     {
       "name": "Fishy Achilles",
@@ -282,10 +282,7 @@
             "valueTotal": 0.38,
             "rank": 127
           },
-          "injury": {
-            "status": "O",
-            "note": "Hamstring"
-          },
+          "injury": null,
           "thisWeek": {
             "slot": "IL",
             "status": "O",
@@ -761,7 +758,7 @@
             "rank": 2
           },
           "injury": {
-            "status": "Q",
+            "status": "O",
             "note": "Calf"
           },
           "thisWeek": {
@@ -1106,7 +1103,7 @@
             "rank": 98
           },
           "injury": {
-            "status": "Q",
+            "status": "O",
             "note": "Ankle"
           },
           "thisWeek": {
@@ -1521,10 +1518,7 @@
             "valueTotal": 6.41,
             "rank": 22
           },
-          "injury": {
-            "status": "Q",
-            "note": "Heel"
-          },
+          "injury": null,
           "thisWeek": {
             "slot": "PG",
             "status": null,
@@ -1757,10 +1751,7 @@
             "valueTotal": 6.28,
             "rank": 23
           },
-          "injury": {
-            "status": "Q",
-            "note": "Illness"
-          },
+          "injury": null,
           "thisWeek": {
             "slot": "SF",
             "status": "Q",
@@ -4449,7 +4440,7 @@
             "rank": 55
           },
           "injury": {
-            "status": "Q",
+            "status": "D",
             "note": "Hamstring"
           },
           "thisWeek": {
@@ -5404,7 +5395,10 @@
             "valueTotal": 0.49,
             "rank": 121
           },
-          "injury": null,
+          "injury": {
+            "status": "Q",
+            "note": "Illness"
+          },
           "thisWeek": {
             "slot": "Util",
             "status": null,
@@ -6431,7 +6425,7 @@
             "rank": 89
           },
           "injury": {
-            "status": "Q",
+            "status": "O",
             "note": "Shoulder"
           },
           "thisWeek": {
@@ -7749,10 +7743,7 @@
             "valueTotal": 2.89,
             "rank": 71
           },
-          "injury": {
-            "status": "O",
-            "note": "Not Injury Related"
-          },
+          "injury": null,
           "thisWeek": {
             "slot": "PG",
             "status": "O",
@@ -8379,10 +8370,7 @@
             "valueTotal": 10.87,
             "rank": 6
           },
-          "injury": {
-            "status": "Q",
-            "note": "Ankle"
-          },
+          "injury": null,
           "thisWeek": {
             "slot": "Util",
             "status": "Q",
@@ -8931,7 +8919,7 @@
             "rank": 116
           },
           "injury": {
-            "status": "Q",
+            "status": "P",
             "note": "Hamstring"
           },
           "thisWeek": {
