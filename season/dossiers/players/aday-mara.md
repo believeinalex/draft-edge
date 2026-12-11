@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: 12-team center option if he keeps starting. Nov 16 (Lloyd): still fine off the bench.
+Dec 11 (Lloyd): 12-team for now. Lloyd: 12-team center option if he keeps starting. Nov 16 (Lloyd): still fine off the bench.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** Off the bench: 10-12, foul issues, poor FT, no defensive stats. [1:01:12]
+- **Analysis:** A 12-team guy for now; not sure it holds. [1:01:20]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

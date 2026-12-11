@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: assists will drop. Nov 16 (Lloyd): out Sunday; the assists Lloyd expected to drop went to Quenton Jackson.
+Dec 11 (Lloyd): droppable in 12s with Haliburton back. Lloyd: assists will drop. Nov 16 (Lloyd): out Sunday; the assists Lloyd expected to drop went to Quenton Jackson.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role, outlook
+- **Stat:** 4 pts, 3 ast in 28 min with Haliburton back; barely top 200 over the last two weeks. [4:28]
+- **Analysis:** Didn't take advantage while Haliburton was out; not worth bothering with in 10-team leagues and "somewhat jackable" in 12s. [4:41]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

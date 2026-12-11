@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: strong; inquire about selling high.
+Dec 11 (Lloyd): buy low; minutes will rise. Lloyd: strong; inquire about selling high.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, injury
+- **Stat:** First game for Phoenix, eased in off the bench: 18 min, 12-2-2, 2 stl, shot well. [1:02:19]
+- **Analysis:** Won't stay a bench player or at these minutes; buy low if anyone is worried. [1:02:28]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: 5 pts on 29% in 22 min; Lloyd says drop is fine since Green's minutes rose. Lloyd: a reluctant hold. Nov 16 (Lloyd): an upgrade from reluctant hold to a pickup.
+Dec 11 (Lloyd): drop. Nov 25: 5 pts on 29% in 22 min; Lloyd says drop is fine since Green's minutes rose. Lloyd: a reluctant hold. Nov 16 (Lloyd): an upgrade from reluctant hold to a pickup.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 27 min, 3 pts, 13% usage. [1:02:37]
+- **Analysis:** "This was your chance"; won't hold the role with Murray in; reasonable to drop. [1:02:45]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

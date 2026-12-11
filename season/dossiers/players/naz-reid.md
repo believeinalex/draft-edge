@@ -2,11 +2,18 @@
 
 ## Current take
 
-Lloyd likes the role; shooting will regress. Nov 16 (Lloyd): expects efficiency to rebound; no change.
+Dec 11 (Lloyd): big volume (30% usage); trade noise only. Lloyd likes the role; shooting will regress. Nov 16 (Lloyd): expects efficiency to rebound; no change.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: trade, usage
+- **Speculation:** Trade rumours: Reid "maybe wants to be out"; then reported that he didn't request a trade. Lloyd: he hasn't seemed happy and the team hasn't been happy with some things. [2:41, 14:11]
+- **Stat:** 36 min, 30% usage, 22-8 with 4 threes, 44% FG (many threes); 60th over the last two weeks. [14:27]
+- **Analysis:** "Nowhere near where you would want him to be", but 60th over two weeks "is not too bad." [14:34]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

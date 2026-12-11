@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: Ingram's second game back was 26 min, 43 usage, 18-5-4 on 32% FG with no defense. Lloyd expects the usage to settle. Lloyd (Nov 7): possible week-4 return.
+Dec 11 (Lloyd): up to 35 minutes. Nov 25: Ingram's second game back was 26 min, 43 usage, 18-5-4 on 32% FG with no defense. Lloyd expects the usage to settle. Lloyd (Nov 7): possible week-4 return.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** Up to 35 min: 18-4-8. [1:18:20]
+- **Analysis:** The 8 assists are eye-opening; a really strong game. [1:18:34]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

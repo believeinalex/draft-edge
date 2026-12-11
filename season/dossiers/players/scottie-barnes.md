@@ -2,11 +2,17 @@
 
 ## Current take
 
-Fine. Nov 16 (Lloyd): back with big volume.
+Dec 11 (Lloyd): sell high only for a top-6 return. Fine. Nov 16 (Lloyd): back with big volume.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: usage, trade
+- **Stat:** 27-6-11, 2 stl, 3 blk on 25 FGA and 32% usage; 64 fantasy points. [46:07]
+- **Analysis:** A sell high, but only for a top-6 player; would trade Barnes plus De'Aaron Fox for Cooper Flagg. Doesn't believe he's top 5 rest of season, maybe top 10. [46:16, 47:03]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

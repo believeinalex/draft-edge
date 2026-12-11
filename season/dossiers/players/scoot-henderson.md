@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: drop.
+Dec 11 (Lloyd): regressing; droppable. Lloyd: drop.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role, shooting
+- **Stat:** 21 min, 9 pts, 3 ast, 30% FG off the bench in a 129-95 loss. [52:06]
+- **Analysis:** His value came with Lillard and Holiday out (both still out) and shooting well above expectation; "very hard to see how Scoot can maintain these numbers." Fine to drop for roster space. [52:13]
 
 ### 2026-11-07 · Locked On Fantasy Basketball (Josh Lloyd): Week 4 preview (Nov 9–15)
 Source: sources/2026-11-07_locked-on-fantasy-basketball.txt

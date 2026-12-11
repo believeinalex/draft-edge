@@ -2,11 +2,18 @@
 
 ## Current take
 
-Nov 25: 12-11-7 with no threes, steals or blocks; Lloyd holds but says it's not that good and game to game unpredictable. Lloyd: a buy-low (Oct 22), a reluctant hold (Nov 5).
+Dec 11 (Lloyd): back; Wilson's return caps him. Nov 25: 12-11-7 with no threes, steals or blocks; Lloyd holds but says it's not that good and game to game unpredictable. Lloyd: a buy-low (Oct 22), a reluctant hold (Nov 5).
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: usage, injury
+- **Reported:** Returned from hamstring tightness and started. [17:44]
+- **Stat:** 32 min, 18-8-4, 26% usage, most shots on the team by a huge margin, poor shooting; 35 fantasy points. [19:06]
+- **Analysis:** When Caleb Wilson returns it will be hard for Giddey and Buzelis to keep their value; up-and-down even with Wilson out. [19:22]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

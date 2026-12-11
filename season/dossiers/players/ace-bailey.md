@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd: hold until the frontcourt is healthy. Nov 16 (Lloyd): hold until the frontcourt is healthy.
+Dec 11 (Lloyd): still a sell high; Markkanen back. Lloyd: hold until the frontcourt is healthy. Nov 16 (Lloyd): hold until the frontcourt is healthy.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: usage, outlook
+- **Analysis:** Takes a hit with Markkanen back; defensive stats continue. The big test is when another player (transcribed "Jiren") returns. Still a bit of a sell high. [1:13:23]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

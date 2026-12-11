@@ -4,11 +4,19 @@
 
 ## Current take
 
-Nov 25: Miller scored 35 on 40 usage (4 threes, 3 stl, 52%, 100% FT; 32nd last two weeks) with Hornets guards out. Lloyd stays steadfast: the role is real, but not a 34% shooter and bad games will come. Out as of Nov 9, alongside Knueppel (4+ weeks) and Schröder (2+ weeks); return timing not given in the episode, so check the injury report. When healthy: high volume, poor efficiency (Lloyd). Season check (HTB through Nov 5): 22.0 pts, 3.0 3PM, 35.9% FG, 92nd. Nov 16 (Lloyd): back from injury and played badly, but he calls it the easiest buy-low there is. Hold; for Finn, don't sell at the bottom. Besperris (Nov 19) makes him the week's top buy low (a hot run is coming; buy for a player ranked about 80). For Finn: hold, don't sell.
+Dec 11 (Lloyd): another bad game (11-5-3, 31% FG; 1-of-6 on twos) and, newly, falling usage: the worrying sign. Lloyd still calls him "under zero circumstance a drop" and can't believe he stays a 35% shooter. Earlier: 35 pts on 40% usage (Nov 25); "the easiest buy low of all time" (Nov 16); Besperris's top buy low (Nov 19). For Finn: hold and don't sell at the bottom; watch usage, which was the case for holding. Kon Knueppel returns in a few weeks, which takes some usage too.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: shooting, usage
+- **Stat:** 32 min, 11-5-3, 31% FG (1-of-6 on twos, 43% from three), 0-of-2 FT; 22 fantasy points. Usage has fallen. [14:48]
+- **Analysis:** "A generational run of absolute crappy shooting." Wonders about the shoulder surgery; can't believe he stays a 35% FG shooter. The falling usage is the new worry. [15:14, 15:38]
+- **Analysis:** "Under zero circumstance is Brandon Miller a drop." [16:13]
+- **Analysis:** Also: dropping Miller to add Danny Wolf would be "ridiculous." [37:24]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

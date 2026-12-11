@@ -4,11 +4,17 @@
 
 ## Current take
 
-The best player in fantasy. Sat the first night of the Lakers' Nov 8–9 back-to-back, so watch for rest days on back-to-backs. Season check (HTB through Nov 5): 1st (38.5 pts, 5.9 3PM). Nov 16 (Lloyd): free-throw percentage may be a real improvement, not a hot streak.
+Dec 11: missed Dec 10 (Lakers lost to Utah) and, per Lloyd, the Lakers don't play again this week; the episode gives no injury detail, so check the injury report before the Monday lock. Otherwise the best player in fantasy. Nov 16 (Lloyd): the FT% may be a real improvement. Watch for rest days on back-to-backs.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: injury, schedule
+- **Reported:** Out for the Lakers' loss to Utah. [1:15:12]
+- **Analysis:** "They don't play again this week", so don't stream Lakers. [1:15:18]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd thought he might be washed (Oct 22) but has seen him play well since; hold. Nov 16 (Lloyd): reverses 'hold'; now a drop.
+Dec 11 (Lloyd): roll with it until Lively returns. Lloyd thought he might be washed (Oct 22) but has seen him play well since; hold. Nov 16 (Lloyd): reverses 'hold'; now a drop.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, shooting
+- **Stat:** 22-9, 2-of-2 from three (hasn't missed a three this season), 3 stl, 4 blk. 112th for the season after a bad first six weeks; dominant over the last two. Playing 30+ minutes. [55:11]
+- **Analysis:** "Roll with it" while the minutes last; the three-point shot "starting to feel a little bit real", but the shooting and stocks will regress. Dereck Lively returns within a month. [55:39, 55:52]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

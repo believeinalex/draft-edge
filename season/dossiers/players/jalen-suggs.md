@@ -4,11 +4,19 @@
 
 ## Current take
 
-Nov 25: a listener floated Anthony Black as a sweetener to dump Suggs' contract for Orlando to start Kevin Porter. Lloyd calls that unknowable and thinks Porter expectations are wild. Lloyd saw his 32 opening-night minutes as a pleasant surprise. Now out (knee); season line 3 GP, 33.4 mpg, 35.7% FG. The note mainly says Orlando will give him starter minutes when he is healthy. Besperris (Nov 19): ramping up in Orlando.
+Dec 11 (Lloyd): 3 pts in 21 foul-limited minutes; now borderline in 12-team category leagues ("I would try to hold, but if you drop him, I don't care") and a drop in shallower formats. Lloyd doesn't expect Kevin Porter Jr. to take his starting job. Earlier: back from the knee and ramping up (Besperris, Nov 19). For Shut Up and Jam: a drop candidate at the next lock if a clearly better add is there. Check `npm run lineup` before cutting.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, outlook
+- **Stat:** 21 min with 5 fouls: 3 pts, 6 reb, no defensive stats, 1-of-4 FG. [23:37]
+- **Analysis:** In shallow leagues you can drop him. 10-team or 12-team points: don't worry about him; 12-team categories: borderline, "I would try to hold", but "if you drop him, I don't care." [23:23, 23:45]
+- **Analysis:** Doesn't think Orlando swaps Suggs and Kevin Porter Jr. after one game. [23:52]
+- **Analysis:** Named among the players you could drop to chase Danny Wolf's hot streak. [37:34]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

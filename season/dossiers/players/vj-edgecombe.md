@@ -4,11 +4,18 @@
 
 ## Current take
 
-Nov 25: Edgecombe benefited from Embiid out and Jaylen Brown leaving (18-6-5, 2 stl, top 40 last two weeks). Lloyd: slight sell-high, but a bump is coming with Brown likely out. Lloyd: about a top-90/100 player doing what he expected (Nov 9: 13-6-3, 3 stl, 3 threes); volume only rises when a teammate is out. Season check (HTB through Nov 5): 33.6 mpg, 12.5 pts, 7.0 reb, 113th. Nov 16 (Lloyd): good but not a breakout even with Embiid out, so the volume ceiling is limited.
+Dec 11 (Lloyd): a quiet 7-point night in 30 minutes, played while sick (per Nick Nurse); his production has dipped over the last two weeks but "he's exceeded my expectations." Nov 25: top 40 over two weeks with Embiid and Jaylen Brown out. Brown is still out, which keeps his volume up. For Finn: hold and keep starting him.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: injury, outlook
+- **Reported:** Allegedly sick (per Nick Nurse), which is why he played only 30 minutes. [30:53]
+- **Stat:** 7 pts and a "triple one". [31:00]
+- **Analysis:** Has been really good though it has dropped a little over the last couple of weeks; "he's exceeded my expectations." [31:00]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

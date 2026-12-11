@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: 5 pts, 4 reb in 13 min; benched role. Lloyd: a speculative add. Nov 16 (Lloyd): speculative add only.
+Dec 11 (Lloyd): not an add. Nov 25: 5 pts, 4 reb in 13 min; benched role. Lloyd: a speculative add. Nov 16 (Lloyd): speculative add only.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 12 min, 4 pts. [1:12:23]
+- **Analysis:** Not an add under Mike Woodson; move on. [1:12:29]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

@@ -4,11 +4,18 @@
 
 ## Current take
 
-Nov 25: Lloyd calls Sharpe a patience win (31 min, 11-14-5, 3 stl, 2 blk; top 50 last two weeks, 82nd season) and sees no one coming for the role; Mo Wagner knee soreness is a further tailwind. Hold. Lloyd flipped back to a hold on Nov 9: after 6-4-6 with 2 stl and 2 blk in 20 minutes, he calls Sharpe "a must-roster guy", pencils him in for 25–27 minutes, thinks the assists are real, and would probably hold through the Nets' 2-game week (though he gets it if you don't). On Nov 7 he'd said to cut now if you were thinking about it. Season check (HTB through Nov 5): 23.1 mpg, 7.1 reb, 2.6 ast, 1.1 blk, 50% FG, 170th. Back-of-roster hold for blocks and FG%; only cut for a clear schedule gain this week.
+Dec 11 (Lloyd): 34 minutes and another odd line (2 pts, 13 reb, 3 stl, 1 blk); "we're still holding him." The risk to watch is the rumoured Randle-for-Sabonis trade, which Lloyd thinks would cut Sharpe's minutes; he calls the rumours unknowable and says not to act on them. Nov 25: a patience win (top 50 over two weeks). Hold for Shut Up and Jam as a blocks, rebounds and steals piece; revisit only if Sabonis actually arrives in Brooklyn.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, trade
+- **Stat:** 34 min (some foul trouble): 2 pts, 13 reb, 3 ast, 3 stl, 1 blk. [39:31]
+- **Analysis:** "The king of just weird games"; "we're still holding him." Thinks Sharpe is more impactful than Sabonis; if the rumoured Randle-for-Sabonis trade happens, Sharpe's minutes would probably go down. [39:39, 39:49]
+- **Analysis:** Noah Clowney is the backup (31 min here); deep leagues only. [40:05]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

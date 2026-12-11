@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd (Nov 7): likely back in week 4 but a drop given the Nets' 2-game week.
+Dec 11 (Lloyd): drop; Poole trade kills him. Lloyd (Nov 7): likely back in week 4 but a drop given the Nets' 2-game week.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role, trade
+- **Stat:** 5 pts, 14% FG; started the second half over Wolf. [40:13]
+- **Analysis:** Has lost his spot; no reason to hold in 10s or 12s and debatable in 14s. The Poole trade "kills" him: "He's cooked." [40:28, 58:25]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

@@ -10,6 +10,12 @@ Nov 25: bench role, 15 min, 7-2; needs an injury to start; Lloyd says only hold 
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 11 pts with steals and blocks (transcribed "Ten"). [1:18:04]
+- **Analysis:** Would roster him in deeper leagues, but he probably needs someone out for big numbers. [1:18:12]
+
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt
 Tags: role

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: Diabate (double-double, 38 min) is a must-roster, still rostered ~66%; a backup big got only 8 min. Lloyd: rosterable, overrated at his current rank. Season check (HTB through Nov 5): 74th. Nov 16 (Lloyd): upgrades from 'rosterable' to 'must player'.
+Dec 11 (Lloyd): Charlotte's preferred center, big minutes. Nov 25: Diabate (double-double, 38 min) is a must-roster, still rostered ~66%; a backup big got only 8 min. Lloyd: rosterable, overrated at his current rank. Season check (HTB through Nov 5): 74th. Nov 16 (Lloyd): upgrades from 'rosterable' to 'must player'.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** 36 min, 15-9, 1 stl, 100% FG. [16:52]
+- **Analysis:** Didn't expect a 36-minute player; "clearly the center this team likes", putting up massive numbers. [16:59]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

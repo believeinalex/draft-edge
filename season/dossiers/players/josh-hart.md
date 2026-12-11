@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: Hart is cooking with Anunoby out (15-7-12, 3 stl, 2 blk; minutes way up) but Lloyd isn't massively into him rest of season. Out (ankle) as of Nov 5. Nov 16 (Lloyd): moved from 'out (ankle)' to an explicit drop candidate. Fits the drop-candidate list for Finn.
+Dec 11 (Lloyd): 11-2-5 in 27 min (foul trouble). He had flagged Hart as a possible sell high after his run with Anunoby out (Nov 25: 15-7-12, 3 stl, 2 blk), and sees the drop-off coming. Anunoby is still out, which keeps the minutes up for now. For Finn: keep starting him while the role lasts; if a trade offer values his recent run, that is the time to sell.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, outlook
+- **Stat:** Only 27 min (foul trouble): 11-2-5, 83% FG. [12:37]
+- **Analysis:** Lloyd had flagged a possible sell high; "some signs that there was going to be some drop off." [12:45]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: Allen is "the absolute definition of mid" (10-5, 2 stl, 71% FG), hovering around 80-100. Knee injury Nov 4; check status. Besperris (Nov 19): a fair price to buy the injured Duren.
+Dec 11 (Lloyd): will tumble with Mobley back. Nov 25: Allen is "the absolute definition of mid" (10-5, 2 stl, 71% FG), hovering around 80-100. Knee injury Nov 4; check status. Besperris (Nov 19): a fair price to buy the injured Duren.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 24 min, 7-4, 1 blk with Mobley back (and a blowout). [42:12]
+- **Analysis:** Lloyd had called him a sell high; "he is going to tumble down the rankings." [42:04, 42:14]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

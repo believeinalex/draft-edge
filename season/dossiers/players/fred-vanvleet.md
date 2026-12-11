@@ -8,6 +8,11 @@ Nov 25: 34 min, 13-6; outproducing Lloyd's expectation. Fine. Nov 16 (Lloyd): ou
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: rotation
+- **Analysis:** His return is behind Amen Thompson's minutes drop, in Lloyd's view. [1:17:38]
+
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt
 Tags: minutes

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: 8-4-1 on 12% usage once Giannis returned; Lloyd says not a 12-team guy. Lloyd: 14-team.
+Dec 11 (Lloyd): not a 12-team roster player. Nov 25: 8-4-1 on 12% usage once Giannis returned; Lloyd says not a 12-team guy. Lloyd: 14-team.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 23 min, 10-1-1, 1 stl, 1 blk, 67% FG, 14% usage. [43:44]
+- **Analysis:** Don't need him in 12-team leagues; Dru Smith's re-emergence may hurt him. [44:02]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

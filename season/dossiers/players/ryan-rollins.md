@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: started, 2 pts, 0 shots made in 19 min; Lloyd is torn, holds in a 12-team but says dropping makes sense. Lloyd (Nov 7): benched behind Herro and Burries and looking terrible; give him one or two more games, maybe a week, then move on. Top-70 upside only if a Bucks guard gets hurt. Nov 16 (Lloyd): hold through the illness.
+Dec 11 (Lloyd): try to hold; minutes collapsed. Nov 25: started, 2 pts, 0 shots made in 19 min; Lloyd is torn, holds in a 12-team but says dropping makes sense. Lloyd (Nov 7): benched behind Herro and Burries and looking terrible; give him one or two more games, maybe a week, then move on. Top-70 upside only if a Bucks guard gets hurt. Nov 16 (Lloyd): hold through the illness.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** 17 min, 4 pts, 29% FG after playing really well. [50:10]
+- **Analysis:** "Try to hold", but understands the frustration; probably droppable in shallow leagues. [50:17, 51:36]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

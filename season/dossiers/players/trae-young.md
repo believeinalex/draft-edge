@@ -4,11 +4,18 @@
 
 ## Current take
 
-Lloyd is content on Oct 22 and Nov 5: big minutes and assists next to Anthony Davis. Season check (HTB through Nov 5): 35.8 mpg, 19.6 pts, 9.5 ast, 40.6% FG, 33rd. Nov 16 (Lloyd): a buy-low, not a worry. Earlier notes were content with his role; this one is about shooting luck, not role. Hold through the regression. Besperris (Nov 19): a build-specific player; trading him for Miller only makes sense as a build fix.
+Dec 11 (Lloyd): 26-12 with 5 threes; usage still modest but better over the last two weeks than earlier, and the blocks and shooting were outliers. Lloyd was content with his role on Oct 22 and Nov 5 (big minutes and assists next to Anthony Davis). Nov 16 he called Trae a buy-low, not a worry: shooting luck, not role. Besperris (Nov 19): a build-specific player. For Finn: hold. A Davis trade (rumoured) is the one thing that could change his role; Lloyd says don't react to rumours.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: usage, shooting
+- **Stat:** 26 pts, 12 ast, 5 threes, 2 blk, shot well, good FT, in a 106-105 win over Indiana. [6:44]
+- **Analysis:** Usage still not very high and may not change, but better over the last couple of weeks than earlier; the blocks and some of the shooting are outliers. [6:53]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: trade

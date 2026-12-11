@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: minutes fell to 25; still top 100 over last two weeks but needs 30+ a night. Lloyd: give it time. Nov 16 (Lloyd): buy low; minutes capped around 20 so far. Besperris (Nov 19): usage is huge in about 22 minutes; the buy-low window has likely closed.
+Dec 11 (Lloyd): looks great; Knueppel returns in a few weeks. Nov 25: minutes fell to 25; still top 100 over last two weeks but needs 30+ a night. Lloyd: give it time. Nov 16 (Lloyd): buy low; minutes capped around 20 so far. Besperris (Nov 19): usage is huge in about 22 minutes; the buy-low window has likely closed.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, outlook
+- **Stat:** 21-5-9, 1 stl, 43% FG. [16:21]
+- **Analysis:** "Looks great at the moment"; people asked if he was a drop during the slow minutes ramp. A "big Coby White situation" until Kon Knueppel returns in a few weeks. [16:31]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

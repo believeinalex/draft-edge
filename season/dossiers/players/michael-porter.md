@@ -2,11 +2,18 @@
 
 ## Current take
 
-Nov 25: 12 pts on 14 shots (11 reb), 29% shooting slump; Lloyd calls him a significant buy low. Strong.
+Dec 11: traded to NOP; Lloyd expects lower usage. Nov 25: 12 pts on 14 shots (11 reb), 29% shooting slump; Lloyd calls him a significant buy low. Strong.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: trade, usage
+- **Stat:** 21-13 before the trade news. [39:20]
+- **Reported:** Traded from Brooklyn to New Orleans with Terance Mann and two firsts and two seconds for Trey Murphy and Jordan Poole. Expiring contract; the Pelicans say he fits long-term. [57:16]
+- **Analysis:** Expects a drop in usage in New Orleans; "no one's adding" him. [58:16, 58:58]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

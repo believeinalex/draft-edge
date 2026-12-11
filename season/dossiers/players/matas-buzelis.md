@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: 34 min, 28% usage, 24 pts on 0 ast/stl/blk/3pm. Top 70 last two weeks; Lloyd would love to sell high before Caleb Wilson returns. Lloyd: hold through the slump.
+Dec 11 (Lloyd): useful, but Wilson's return looms. Nov 25: 34 min, 28% usage, 24 pts on 0 ast/stl/blk/3pm. Top 70 last two weeks; Lloyd would love to sell high before Caleb Wilson returns. Lloyd: hold through the slump.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, usage
+- **Stat:** 26 min, 5 fouls, 10-2-5, 2 blk, 2 threes, 16% usage. [20:51]
+- **Analysis:** The blocks and threes are why you want him, but Caleb Wilson's return "hangs all over this." [21:00]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

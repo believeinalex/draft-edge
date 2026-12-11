@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: 15 pts on 12 usage in 39 min; Lloyd can't see it long term. Lloyd: drop. Nov 16 (Lloyd): out Sunday.
+Dec 11 (Lloyd): ride the streak; it will cool. Nov 25: 15 pts on 12 usage in 39 min; Lloyd can't see it long term. Lloyd: drop. Nov 16 (Lloyd): out Sunday.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, shooting
+- **Stat:** 37 min, 4 reb, 1 ast, 60% FG; another hot streak. [1:10:25]
+- **Analysis:** All bulk scoring with great shooting; will cool off and be terrible, but ride it if you want. [1:10:41]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

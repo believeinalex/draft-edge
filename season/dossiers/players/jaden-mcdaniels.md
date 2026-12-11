@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: McDaniels 32-10-5 on 73% FG and 4 threes (6th last two weeks). Lloyd: sell high now, especially if Ball misses time; only for a top-20 return; maybe top 40 rest of season. Fine.
+Dec 11 (Lloyd): offence falling away without LaMelo. Nov 25: McDaniels 32-10-5 on 73% FG and 4 threes (6th last two weeks). Lloyd: sell high now, especially if Ball misses time; only for a top-20 return; maybe top 40 rest of season. Fine.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: shooting, usage
+- **Stat:** Back in the starting lineup: 7-5-7, 6 stl, 1 blk, 17% usage, 27% FG. [1:08:02, 1:08:18]
+- **Analysis:** Can't hit shots since LaMelo went down; Lloyd had said to sell high then. The defensive stats are great but the offence is falling away. [1:08:10]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

@@ -2,11 +2,18 @@
 
 ## Current take
 
-Lloyd: not top 50. (opening-week single game; season stats are the better guide now) Besperris's Nov 12 buy low has hit (14th over the last week, 59th overall).
+Dec 11 (Lloyd): boring, not great numbers. Lloyd: not top 50. (opening-week single game; season stats are the better guide now) Besperris's Nov 12 buy low has hit (14th over the last week, 59th overall).
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 19-2, 3 threes. [24:49]
+- **Analysis:** "Just boring"; not delivering great numbers. [24:56]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: outlook

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Elite, cooling slightly. Nov 16 (Lloyd): fine.
+Dec 11 (Lloyd): excellent; prefers him to Barnes rest of season. Elite, cooling slightly. Nov 16 (Lloyd): fine.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 25-8-10, 3 stl, great FG and FT. [56:13]
+- **Analysis:** "Continues to be excellent"; Lloyd would take Flagg for Barnes plus Fox, thinking Flagg will be better than Barnes. [47:11, 56:13]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

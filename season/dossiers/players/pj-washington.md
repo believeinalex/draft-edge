@@ -2,11 +2,18 @@
 
 ## Current take
 
-Lloyd: frustrating; droppable (Oct 22). Nov 16 (Lloyd): droppable. Besperris (Nov 19): a chip to buy Zubac.
+Dec 11 (Lloyd): roster for now. Lloyd: frustrating; droppable (Oct 22). Nov 16 (Lloyd): droppable. Besperris (Nov 19): a chip to buy Zubac.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 15-5, 2 stl, 1 blk; on a nice run. [56:42]
+- **Analysis:** Roster for now; good enough for most 12-team leagues, but low confidence it continues. [56:51]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: trade

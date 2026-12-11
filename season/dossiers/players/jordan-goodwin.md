@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd (Nov 15 recap): an intriguing add, but crowded with Gillespie.
+Dec 11 (Lloyd): don't chase. Lloyd (Nov 15 recap): an intriguing add, but crowded with Gillespie.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** 14-8, 2 threes with Murray on low minutes and Gillespie struggling. [1:04:05]
+- **Analysis:** A good player, but the minutes won't always be there; don't get attached. [1:04:13]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

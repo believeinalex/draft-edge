@@ -2,11 +2,19 @@
 
 ## Current take
 
-Lloyd: more usage than expected. Nov 16 (Lloyd): usage dropping with Barnes back; monitor. Out two weeks with a hamstring strain (reported Nov 19).
+Dec 11: back from the hamstring. Lloyd: more usage than expected. Nov 16 (Lloyd): usage dropping with Barnes back; monitor. Out two weeks with a hamstring strain (reported Nov 19).
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: injury, usage
+- **Reported:** Back from his hamstring injury; Toronto kept the other starter in and moved Ja'Kobe Walter to the bench. [45:31]
+- **Stat:** 23 min, 17-3-3, big usage, good FG, bad FT. [45:55]
+- **Analysis:** "Back to normal RJ Barrett stuff." [45:59]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: injury

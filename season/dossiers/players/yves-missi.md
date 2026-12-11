@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: an add when healthy (Oct 22).
+Dec 11 (Lloyd): drop. Lloyd: an add when healthy (Oct 22).
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** 20 min, 7-5, 1 blk. [35:26]
+- **Analysis:** Minutes too low; "can be jacked." [35:26]
 
 ### 2026-11-07 · Locked On Fantasy Basketball (Josh Lloyd): Week 4 preview (Nov 9–15)
 Source: sources/2026-11-07_locked-on-fantasy-basketball.txt

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: 25 min, 17-5-7, 4 stl, 1 blk; Lloyd: can't complain. Lloyd suggested selling high on Oct 22, and he has stayed elite.
+Dec 11 (Lloyd): out at least three weeks (hamstring). Nov 25: 25 min, 17-5-7, 4 stl, 1 blk; Lloyd: can't complain. Lloyd suggested selling high on Oct 22, and he has stayed elite.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out at least three weeks with a hamstring (as transcribed "Milk Jerome"); the usual grade-1 timeline. [1:42]
+- **Analysis:** Cam Spencer is the add; Scotty Pippen Jr. more of a 14-team option. [1:51]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

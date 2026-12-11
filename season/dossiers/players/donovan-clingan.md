@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: struggled against Wemby (fouled out; 21 min, 5 pts, 8 reb). Lloyd: hot streak after a slow start; likely somewhere in the middle.
+Dec 11 (Lloyd): about 79th rest of season. Nov 25: struggled against Wemby (fouled out; 21 min, 5 pts, 8 reb). Lloyd: hot streak after a slow start; likely somewhere in the middle.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 6 pts on 38%, 10 reb, 1 blk, no threes. 79th this season. [53:40]
+- **Analysis:** Never understood round 3-4 prices; 79th is reasonable to expect rest of season. [53:54]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: moved to the bench; 9 pts in 28 min; "dud of the night"; Lloyd says drop in standard formats. Lloyd: drop. Nov 16 (Lloyd): drop call stands.
+Dec 11 (Lloyd): not a must roster. Nov 25: moved to the bench; 9 pts in 28 min; "dud of the night"; Lloyd says drop in standard formats. Lloyd: drop. Nov 16 (Lloyd): drop call stands.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 20 pts on 62% FG but 1 reb, 1 ast, no steals or blocks, 17% usage; 23 fantasy points. [1:00:14]
+- **Analysis:** "This is why he is not good for fantasy"; not a must roster. [1:00:22]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

@@ -2,11 +2,18 @@
 
 ## Current take
 
-Out at least another two weeks (Lloyd, Nov 9). His return cuts Paul Reed's and Duncan Robinson's roles. Besperris (Nov 19): back within about two weeks; buy from a frustrated owner with a mid-round center like Jarrett Allen.
+Dec 11: still out. Out at least another two weeks (Lloyd, Nov 9). His return cuts Paul Reed's and Duncan Robinson's roles. Besperris (Nov 19): back within about two weeks; buy from a frustrated owner with a mid-round center like Jarrett Allen.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Still out (also no Paul Reed). [28:21]
+- **Analysis:** Watch what his return does to Ausar Thompson; Collins loses value when he and Reed play. [27:32, 29:06]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: injury, trade

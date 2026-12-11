@@ -2,11 +2,18 @@
 
 ## Current take
 
-Nov 25: monster game 27-10-6 (steal, three) on 89% FG; back inside top 35. Sat Nov 8 with knee soreness, after a possible rib injury Nov 4. Severity unknown; Raynaud would start if it lingers. Nov 16 (Lloyd): played, fine.
+Dec 11 (Lloyd): 29 min, 5-13; trade rumours (Randle swap, Charlotte), hard to get done. Nov 25: monster game 27-10-6 (steal, three) on 89% FG; back inside top 35. Sat Nov 8 with knee soreness, after a possible rib injury Nov 4. Severity unknown; Raynaud would start if it lingers. Nov 16 (Lloyd): played, fine.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: trade, minutes
+- **Speculation:** Rumoured in a swap for Julius Randle, and separately to Charlotte; Lloyd: "can't be rumored in two different trades and they both can't work." [2:41]
+- **Stat:** 29 min, 5 pts, 13 reb, 22 fantasy points. [1:10:56]
+- **Analysis:** "Actively not a very good player", but puts up good fantasy numbers in big starter minutes; given the acrimony, probably wants a trade, but it will be hard to get done. [1:11:06]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

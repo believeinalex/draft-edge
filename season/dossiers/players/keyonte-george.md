@@ -2,11 +2,17 @@
 
 ## Current take
 
-Hurt Nov 8 and ruled out immediately (injury unspecified); Lloyd is worried. If he misses time, Darryn Peterson and Isaiah Collier benefit. Nov 16 (Lloyd): a poor shooting night.
+Dec 11 (Lloyd): top 20 over two weeks; usage drop coming. Hurt Nov 8 and ruled out immediately (injury unspecified); Lloyd is worried. If he misses time, Darryn Peterson and Isaiah Collier benefit. Nov 16 (Lloyd): a poor shooting night.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: usage
+- **Stat:** 26-13, 2 stl, 4 threes; won the game. Top 20 over the last couple of weeks. [1:14:57]
+- **Analysis:** Expects a drop in usage coming (Markkanen back). [1:15:05]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

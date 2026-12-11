@@ -4,11 +4,17 @@
 
 ## Current take
 
-Out, no games played (foot); Lloyd lists his absence among the reasons Utah is 1–9 (Nov 9). Utah's center minutes go to Jaxson Hayes; his return would also trim Ace Bailey.
+Dec 11 (Lloyd): 8-11-6 with 2 stl on 80%; "I don't think you should [drop him] at all... he's going to be pretty good." Jaxson Hayes keeps producing beside him, which Lloyd calls fluky and expects to die. For Finn: hold.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 8-11-6, 2 stl, 80% FG. [1:14:03]
+- **Analysis:** People keep asking whether to drop Nurkić: "I don't think you should do that at all." Not awesome, "but he's going to be pretty good." [1:14:06]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

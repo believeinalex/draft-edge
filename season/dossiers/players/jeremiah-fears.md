@@ -2,11 +2,18 @@
 
 ## Current take
 
-Lloyd: hold; the role holds even with Murray back.
+Dec 11 (Lloyd): slumping (110th last two weeks) but hold; trade helps his floor. Lloyd: hold; the role holds even with Murray back.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: usage, shooting, trade
+- **Stat:** 24 min, no OT minutes, 4 pts, 17% usage; 110th over the last two weeks; Jalen Green closed over him. [31:51]
+- **Analysis:** Not in danger of losing his starting spot; "pretty sure he'll bounce back", but not a good shooter. The Porter-Murphy trade "helps the floor" of Fears. Dud of the night, but "I am holding Jeremiah Fears." [32:28, 58:37, 1:20:29]
+- **Analysis:** Dropping Fears for Danny Wolf would be ridiculous. [37:17]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

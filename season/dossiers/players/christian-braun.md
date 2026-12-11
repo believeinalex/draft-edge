@@ -4,11 +4,17 @@
 
 ## Current take
 
-Lloyd: a 12-team player for now. Questionable for Mon Nov 9 vs Houston with most of Denver because of the Mexico City travel delay; check before lock. DeRozan's and Spencer Jones's returns could squeeze the wings. Season check (HTB through Nov 5): 35.1 mpg, 14.6 pts, 2.1 stl, 2.0 3PM, 54.9% FG, 59th.
+Dec 11 (Lloyd): has come back to earth (1 stl, 40% FG in a blowout); "more of the guy I ignored in all drafts" than the early-season version, but hold for now. Season check (HTB through Nov 5): 59th on big minutes. For Finn: hold, but he moves toward the fringe if the minutes or steals slip.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 1 stl, 40% FG in the blowout loss. [1:05:42]
+- **Analysis:** "Come back to earth"; "more of the guy that I ignored in all drafts versus the guy that was cooking earlier." Hold for now. [1:05:46]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: better than the bleak start suggested.
+Dec 11 (Lloyd): 12-team roster; Zion handcuff. Lloyd: better than the bleak start suggested.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role, outlook
+- **Stat:** 24 min, 14-5, 2 stl, 1 blk, 70% FG; 80th over the last two weeks. [34:48]
+- **Analysis:** Enough to be a 12-team guy (top 110-120); a Zion injury would make him top 70. [35:03]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

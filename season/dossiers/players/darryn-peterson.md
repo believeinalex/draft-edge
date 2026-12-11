@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: patience until Thanksgiving. Nov 16 (Lloyd): more optimistic than 'patience'; easy top 100.
+Dec 11 (Lloyd): usage concern with Markkanen back. Lloyd: patience until Thanksgiving. Nov 16 (Lloyd): more optimistic than 'patience'; easy top 100.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: usage
+- **Stat:** 6-5 on 25% FG, 3 stl; usage dropped. [1:13:41]
+- **Analysis:** Usage concern may get worse with Markkanen back. [1:13:52]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

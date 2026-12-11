@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: Tre played 20 min (10-4-8) alongside Giddey, a positive sign, but Lloyd still lacks confidence when Giddey plays well. Chicago has one game Fri to Mon. Lloyd (Nov 9): "no reason he's a 12-team league guy. Get that garbage out of here." He didn't start with Powell out and played 14 minutes. Season check (HTB through Nov 5): 18.2 mpg, 10.9 pts, 182nd. A drop for Finn.
+Dec 11 (Lloyd): back to the bench (20 min, 17-3-1, no stocks) with Powell and Giddey back; needs a bad Giddey game to reach 23-24 minutes, and the returns make him easier to drop. Nov 25 had looked better (20 min alongside Giddey); Nov 9 Lloyd said "get that garbage out of here." For Finn: the top drop candidate at the next Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role, minutes
+- **Stat:** Back to the bench with Powell and Giddey returning: 20 min, 17-3-1, no defensive stats, bad FT. [19:46]
+- **Analysis:** Needs a bad Giddey game to get 23-24 minutes; "if you did want to drop Tre Jones", Powell and Giddey returning makes it easier. [20:02]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

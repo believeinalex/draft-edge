@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: now the starter, but the schedule is bad this week. Nov 16 (Lloyd): hold.
+Dec 11 (Lloyd): fading toward droppable. Lloyd: now the starter, but the schedule is bad this week. Nov 16 (Lloyd): hold.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 23 min, 7-2. [1:19:13]
+- **Analysis:** "Very quickly moving to become not a guy you need to hold", though Lloyd would still just about hold. [1:19:04]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

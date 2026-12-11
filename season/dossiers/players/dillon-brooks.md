@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: Lloyd says drop; ejected after a scuffle with Durant. Lloyd: drop in category leagues. Nov 16 (Lloyd): drop call reinforced.
+Dec 11 (Lloyd): not a 12-team player. Nov 25: Lloyd says drop; ejected after a scuffle with Durant. Lloyd: drop in category leagues. Nov 16 (Lloyd): drop call reinforced.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 33 pts, 5-of-6 from three, 65% FG, but 3 reb, 2 ast, no steals or blocks. Not top 150 for the season. [1:02:53]
+- **Analysis:** Random big games; not a 12-team guy; "don't fall for this." [1:03:11]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

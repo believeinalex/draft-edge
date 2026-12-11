@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd (Nov 7): possible week-4 return; cuts into Cardwell, not Sabonis. Nov 16 (Lloyd): not a stash.
+Dec 11 (Lloyd): luxury stash. Lloyd (Nov 7): possible week-4 return; cuts into Cardwell, not Sabonis. Nov 16 (Lloyd): not a stash.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 11-3, 1 stl, shot well. [1:11:32]
+- **Analysis:** A luxury stash only; not good for fantasy unless multiple players are out. [1:11:25]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

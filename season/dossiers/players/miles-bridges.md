@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: Lloyd says Bridges' hot start is gone (25 min, 2 pts, 13% FG; outside top 100 over last two weeks) but holds; he is settling where he should. Lloyd (Nov 5): a "huge sell high", because the steals won't last, but Phoenix's schedule is good if you keep him. Season check (HTB through Nov 5): 32.7 mpg, 17.3 pts, 7.0 reb, 1.5 stl, 2.2 3PM, 41st, far above his 103rd-ranked projection. Shop him for a better-projected player, especially one who helps blocks or rebounds. Nov 16 (Lloyd): the minutes trend is now against him (4 straight games under 29), which strengthens the Nov 5 sell-high call. Shop him rather than wait.
+Dec 11 (Lloyd): barely top 100 now (11 pts, no defensive stats). Lloyd says not a drop, but "this is sort of who he is", a top 110-120 type. The Nov 5 sell-high window (41st then) has closed; Nov 25 he was holding as Bridges settled. Dejounte Murray's arrival in Phoenix adds another shot-taker. For Shut Up and Jam: a back-end piece; fine to move him in a package or for a better fit, but don't expect a premium return.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 11 pts, no defensive stats; now barely top 100. [1:03:28]
+- **Analysis:** Not a drop, but this is who he is: drafted outside the top 110-120 for a reason. [1:03:36]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

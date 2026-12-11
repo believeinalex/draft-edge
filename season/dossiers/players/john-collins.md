@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: drop.
+Dec 11 (Lloyd): hold for now; loses value when Duren and Reed return. Lloyd: drop.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, rotation
+- **Stat:** Only 24 min with Paul Reed and Jalen Duren both out, while every other starter played 30: 18-4, 4 threes, 3 stl, 75% FG; +8 vs +20 to +29 for the other starters. [28:12]
+- **Analysis:** Without the 75% and 3 steals he wouldn't touch 31 fantasy points. Hold for now, but "a clear indication" he won't be worth it when Duren and Reed play; split minutes with Tolu Smith. [28:46, 29:06]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

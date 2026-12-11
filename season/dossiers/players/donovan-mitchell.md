@@ -8,6 +8,12 @@ Nov 25: Donovan: 30-4-4, 4 stl, 2 blk; 30th on the season, 25th last two weeks. 
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 20-5, 2 threes, 56% FG in the blowout. [41:24]
+- **Analysis:** "Nowhere near first round value." [41:31]
+
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt
 Tags: usage

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: Durant's usage didn't stay high (23 usage, 37 FP, 20-10). Lloyd still sees a buy low. Lloyd: fine; wants more shots. Nov 16 (Lloyd): 27th, fine.
+Dec 11 (Lloyd): usage back up; watch if it sticks. Nov 25: Durant's usage didn't stay high (23 usage, 37 FP, 20-10). Lloyd still sees a buy low. Lloyd: fine; wants more shots. Nov 16 (Lloyd): 27th, fine.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: usage
+- **Stat:** 33 pts, 8 ast, 5 threes, 1 stl, 1 blk on 28% usage (had been about 23%); 54 fantasy points. [1:16:48]
+- **Analysis:** "Back to the old Kevin Durant"; unsure it sticks. [1:16:57]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

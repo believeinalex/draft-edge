@@ -4,11 +4,17 @@
 
 ## Current take
 
-Lloyd now (Nov 9) calls him "clearly a must-roster player" with Duren out at least another two weeks, despite a poor 8-10 in 20 foul-plagued minutes on Nov 8. Earlier he went from "droppable" (Oct 22) to "I wouldn't drop him" (Nov 5). Season check (HTB through Nov 5): 27.2 mpg, 12.8 pts, 6.8 reb, 1.3 stl, 58.1% FG, 69th. Hold through Duren's absence; his role shrinks when Duren returns.
+Dec 11: missed the Dec 10 game (with Duren out too); the episode gives no reason or timeline, so check the injury report before the Monday lock. Lloyd sees Collins losing value when Reed and Duren return, which implies Reed keeps a rotation role. Nov 9 (Lloyd): "clearly a must-roster player" while Duren is out. Hold; his role shrinks once Duren is back.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: injury, rotation
+- **Reported:** Out for Detroit at Philadelphia, along with Jalen Duren. [28:21]
+- **Analysis:** Lloyd thinks John Collins won't be worth rostering once Duren and Reed are playing. [29:06]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

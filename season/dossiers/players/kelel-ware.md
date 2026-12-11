@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: 13-14 with 2 blk in 20+ min for the 3rd or 4th straight game; Lloyd: grab if on waivers. Lloyd (Nov 7): looks dreadful, but hold as a handcuff: top-50 if Miles Turner goes down. Nov 16 (Lloyd): hold; a rare good game.
+Dec 11 (Lloyd): stud with bad games mixed in. Nov 25: 13-14 with 2 blk in 20+ min for the 3rd or 4th straight game; Lloyd: grab if on waivers. Lloyd (Nov 7): looks dreadful, but hold as a handcuff: top-50 if Miles Turner goes down. Nov 16 (Lloyd): hold; a rare good game.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, outlook
+- **Stat:** 28 min, 9 pts on 25% FG, 10 reb, 2 blk. [49:14]
+- **Analysis:** A fantasy stud but not a good real-life player yet; coaches agree, so expect bad games mixed in; be sceptical about rest-of-season expectations. [49:20]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

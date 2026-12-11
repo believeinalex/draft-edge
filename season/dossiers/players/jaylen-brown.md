@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: left again with hamstring tightness after one game back; imaging done; Lloyd expects zero of the next four games. Strong. Nov 16 (Lloyd): top-40 pace despite lower usage. Besperris (Nov 19): a trade chip for Miller or Lendeborg.
+Dec 11: still out. Nov 25: left again with hamstring tightness after one game back; imaging done; Lloyd expects zero of the next four games. Strong. Nov 16 (Lloyd): top-40 pace despite lower usage. Besperris (Nov 19): a trade chip for Miller or Lendeborg.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Still out; Barlow's role shrinks when he returns. [30:37]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

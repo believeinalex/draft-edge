@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: Lloyd is lukewarm: 24 pts on 58% FG (3 ast) but little underlying stuff; usage is high but he doesn't do enough elsewhere. Also not a first-tier hold in his eyes. Lloyd (Nov 5) expects him to stay good all season, and Caruso is only at about 20 minutes. Season check (HTB through Nov 5): 27.5 mpg, 17.8 pts, 1.5 stl, 50.5% FG, 58th. That argues against a quick sell-high in the Mitchell open question (Nov 9): sell only for clear value. Nov 16 (Lloyd): back in the starting five and fine, though cooled off from the early hot start.
+Dec 11 (Lloyd): a good 25-3-4 after a slump; his value depends on efficiency in big minutes with OKC players out, and the efficiency had been missing. Nov 25 Lloyd was lukewarm (little beyond scoring); Nov 5 he expected him to stay good all season. Season check (HTB through Nov 5): 58th. Hold; no sell-high yet (see the Mitchell open question, Nov 9).
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: shooting, outlook
+- **Stat:** 25-3-4 after struggling for a bit; same OKC starting group. [1:00:36]
+- **Analysis:** "Needs really good efficiency in big minutes with players out to really be relevant." The players are out; the efficiency hadn't been there but was here. [1:00:44]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

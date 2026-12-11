@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: sell high if you have him; a short-term add otherwise.
+Dec 11 (Lloyd): regressing; droppable. Lloyd: sell high if you have him; a short-term add otherwise.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 30 min, 15 pts, 3 threes, 1 stl, poor shooting on 18 FGA. [27:40]
+- **Analysis:** Falling back to earth; "I don't know that you need to be holding him", though you can while Cade is out. [28:03]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

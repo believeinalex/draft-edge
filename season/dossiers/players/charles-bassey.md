@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: Bassey started again (2nd straight): 22 min, 10-7, 2 blk. Lloyd: keep rostering. _No notes yet._
+Dec 11 (Lloyd): started again with Draymond a late scratch (neck) and put up 14-9; Lloyd doubts lasting 12-team value but says hold while Draymond's status is unclear. Nov 25: keep rostering. For Finn: hold until Draymond's neck update; he becomes a drop candidate once Green is back.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role, injury
+- **Stat:** Started for Draymond Green (late scratch, neck): 14-9, nothing else. [1:06:18]
+- **Analysis:** Doesn't think he can keep 12-team value, but "while we don't know what's happening with Draymond, just hold on to him." [1:06:34]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

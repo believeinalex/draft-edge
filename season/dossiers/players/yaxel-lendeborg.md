@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: 15-8, 3 stl, 1 blk but usage has fallen way off; Curry returning may help. Besperris (Nov 19): buy low after a three-game slump; expects another hot run even before Curry returns.
+Dec 11 (Lloyd): big bounce back. Nov 25: 15-8, 3 stl, 1 blk but usage has fallen way off; Curry returning may help. Besperris (Nov 19): buy low after a three-game slump; expects another hot run even before Curry returns.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 25-9-8, 1 stl, 85% FG; younger guy of the night. [1:06:57, 1:20:14]
+- **Analysis:** "Big big bounce back." [1:06:57]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

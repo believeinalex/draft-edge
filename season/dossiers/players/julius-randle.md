@@ -2,11 +2,18 @@
 
 ## Current take
 
-Nov 25: Randle scored 28 with 2 threes; Lloyd: very good. Strong.
+Dec 11 (Lloyd): top 20 over two weeks; Sabonis swap rumour. Nov 25: Randle scored 28 with 2 threes; Lloyd: very good. Strong.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook, trade
+- **Stat:** 32-6-4, 3 stl, big FG and FT; about 49 fantasy points. Top 20 over the last two weeks. [39:11]
+- **Analysis:** "Very underrated", "really really good for fantasy." [39:11]
+- **Speculation:** Rumoured Randle-for-Sabonis swap; Lloyd thinks it would be dumb and would probably cut Dayron Sharpe's minutes. [2:41, 39:49]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

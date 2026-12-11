@@ -2,11 +2,17 @@
 
 ## Current take
 
-Out as of Nov 4.
+Dec 11 (Lloyd): ramping up, 30% usage games, poor shooting. Out as of Nov 4.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: usage, injury
+- **Stat:** Starting again: 14-2-8, poor shooting, another ~30% usage game as he ramps back from injury. [4:06]
+- **Analysis:** "A marked change" from how he played in previous seasons; keep an eye on it. [4:21]
 
 ### 2026-11-07 · Locked On Fantasy Basketball (Josh Lloyd): Week 4 preview (Nov 9–15)
 Source: sources/2026-11-07_locked-on-fantasy-basketball.txt

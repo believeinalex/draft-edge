@@ -8,6 +8,12 @@ Nov 25: Maxey scored 30 with 6 ast in 37 min; Lloyd calls the game incredibly go
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: shooting
+- **Stat:** 19-4-4, 2 blk, no threes, poor shooting; 33 fantasy points. [31:08]
+- **Analysis:** "Subparish"; not been great for him this season. [31:15]
+
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt
 Tags: usage

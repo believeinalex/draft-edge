@@ -2,11 +2,19 @@
 
 ## Current take
 
-Missed Nov 4; buy-low per Lloyd (Oct 22). Questionable as of Nov 19.
+Dec 11: traded to BKN; Lloyd expects more usage and minutes. Missed Nov 4; buy-low per Lloyd (Oct 22). Questionable as of Nov 19.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: trade, usage
+- **Stat:** 22-5 with 5 threes. [34:16]
+- **Reported:** Traded to Brooklyn with Jordan Poole for Michael Porter Jr., Terance Mann and two firsts plus two seconds (reported during recording). [57:16]
+- **Analysis:** Expects a bump in usage and minutes in Brooklyn; "an absolute banger" for the Nets. [58:16]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: injury

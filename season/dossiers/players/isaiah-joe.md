@@ -2,11 +2,17 @@
 
 ## Current take
 
-_No notes yet._
+Dec 11 (Lloyd): must roster while Cade is out.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role, outlook
+- **Stat:** 31 min, 12-5-8, low usage, poor shooting. Top 25 over the last two weeks. [26:40]
+- **Analysis:** "Clearly a must-roster player" while the opportunity lasts; would rather start Joe than Collins. [26:45, 29:23]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

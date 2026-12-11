@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: hold at about 20 mpg. Nov 16 (Lloyd): borderline 12-team on defensive stats.
+Dec 11 (Lloyd): must roster in 12-team categories. Lloyd: hold at about 20 mpg. Nov 16 (Lloyd): borderline 12-team on defensive stats.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, outlook
+- **Stat:** 28 min, 5 pts, 1 stl, 1 blk, 1 three. [1:02:00]
+- **Analysis:** Encouraging minutes; "an absolute 12-team category must-roster player." [1:02:06]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

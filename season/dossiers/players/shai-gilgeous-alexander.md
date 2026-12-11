@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: Shai 32-3-5, 5/7 FT, 2 blk; 26th. Lloyd: a bit of a buy low but unlikely to land him for a top 20 player. Elite volume. Nov 16 (Lloyd): 22nd; a buy-low. Besperris (Nov 19): a buy low; expects top-5 by January as his twos and free throws recover.
+Dec 11 (Lloyd): first round maybe, not top 7. Nov 25: Shai 32-3-5, 5/7 FT, 2 blk; 26th. Lloyd: a bit of a buy low but unlikely to land him for a top 20 player. Elite volume. Nov 16 (Lloyd): 22nd; a buy-low. Besperris (Nov 19): a buy low; expects top-5 by January as his twos and free throws recover.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: shooting, outlook
+- **Stat:** 25-9, 3 threes, 1 blk, 6/6 FT, 33% FG. [1:00:55]
+- **Analysis:** Efficiency "not coming"; why he isn't top 20 so far. Not top 5-7 rest of season; first round maybe. [1:01:03]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: Lloyd expects Bam's steals to come down but is confident he can be a top 35 player rest of season. Lloyd (Nov 9): "settling in now", top 15 over the last two weeks. Season check (HTB through Nov 5): 18.6 pts, 8.3 reb, 2.1 stl, 53.3% FG, 32nd. Besperris (Nov 19) still calls him a sell high (steals should regress; rebounds and FGA are down): swap for a player ranked about 25.
+Dec 11 (Lloyd): 20-11-6 with a steal and a block next to the returning Giannis; "fantastic numbers." Nov 25: confident he can be top 35 rest of season, steals to come down. Besperris (Nov 19) called him a sell high. Giannis's return didn't dent him in a blowout; watch a normal game before reading anything into it. Hold.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 20-11-6, 1 stl, 1 blk, great percentages in a 139-89 win; Giannis returned alongside him. [43:11]
+- **Analysis:** "Both guys putting up fantastic numbers." [43:20]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

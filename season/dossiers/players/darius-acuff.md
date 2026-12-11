@@ -8,6 +8,12 @@ Nov 25: 37 min, 22-9 but 38% FG, 25% 3P; 100th last two weeks. Lloyd: a percenta
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, shooting
+- **Stat:** Huge minutes, horrible shooting (33% FG), great FT (88%); line transcribed as "29, 8, and 7". [1:12:05]
+- **Analysis:** "We know the drill": known strengths and weaknesses. [1:12:14]
+
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt
 Tags: shooting

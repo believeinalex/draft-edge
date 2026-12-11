@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd is bearish (Oct 22, Nov 5). Nov 16 (Lloyd): more positive than before, but not full faith.
+Dec 11 (Lloyd): not a 12-team player; stash for a Davis injury/trade. Lloyd is bearish (Oct 22, Nov 5). Nov 16 (Lloyd): more positive than before, but not full faith.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role, outlook
+- **Stat:** 29 min, 6-5, 4 blk. [7:54]
+- **Analysis:** Production "absolutely not good enough for 12-team leagues"; only a stash in case Davis is hurt or traded. Drafting him in the 60s "was a little high." [8:08]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

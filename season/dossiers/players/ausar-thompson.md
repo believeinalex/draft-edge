@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: not a disaster.
+Dec 11 (Lloyd): top 35 season; Duren return a question. Lloyd: not a disaster.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 12-11-7, 1 stl, 1 blk; 42 fantasy points. Top 50 over the last two weeks, top 35 for the season. [27:15]
+- **Analysis:** Efficiency way up; watch what Jalen Duren's return does to him. [27:32]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

@@ -2,11 +2,18 @@
 
 ## Current take
 
-Lloyd: sell only for a top-60 player. Nov 16 (Lloyd): regression arrived; not worried. Besperris (Nov 19): fair value for Brandon Miller, light on name power.
+Dec 11 (Lloyd): top 50 rest of season. Lloyd: sell only for a top-60 player. Nov 16 (Lloyd): regression arrived; not worried. Besperris (Nov 19): fair value for Brandon Miller, light on name power.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: defense, outlook
+- **Stat:** 36 min, 17-8, 3 threes, 3 stl, 6 blk. Top 30 over the last two weeks, top 50 for the season. [7:01]
+- **Analysis:** Top 50 rest of season is reasonable; six blocks is an outlier. [7:17]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: trade

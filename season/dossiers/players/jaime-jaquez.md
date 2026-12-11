@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: probably hold.
+Dec 11 (Lloyd): streamer; doesn't buy the minutes. Lloyd: probably hold.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** 32 min (up from 24-25): 20-7-5, 64% FG. [50:27]
+- **Analysis:** "I don't buy it at all"; not a 12-team guy; a streamer whose role changes game to game. [50:32, 51:43]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

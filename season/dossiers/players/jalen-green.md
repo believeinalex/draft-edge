@@ -2,11 +2,18 @@
 
 ## Current take
 
-Nov 25: 35 min, 16-4-5 on 38%; Lloyd doesn't buy it and wouldn't regret dropping him. Lloyd: hold. Nov 16 (Lloyd): reverses 'hold'; now a drop.
+Dec 11 (Lloyd): not a 12-team add; trade helps his floor. Nov 25: 35 min, 16-4-5 on 38%; Lloyd doesn't buy it and wouldn't regret dropping him. Lloyd: hold. Nov 16 (Lloyd): reverses 'hold'; now a drop.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role, trade
+- **Stat:** Off the bench, played crunch time over Fears: 31 min in OT, 12-4-4, 2 threes, 36% FG; played a lot of point guard. [32:45]
+- **Analysis:** "Not adding him" in 12-team leagues. The Porter-Murphy trade helps his floor. [33:00, 58:37]
+- **Analysis:** Collin Gillespie's situation in Phoenix is much worse now than when Green was there. [1:02:45]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

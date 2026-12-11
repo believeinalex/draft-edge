@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd (Nov 9): a stream-level 21–22 minute player; use him only if he starts.
+Dec 11 (Lloyd): must roster. Lloyd (Nov 9): a stream-level 21–22 minute player; use him only if he starts.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 20-1-6, 4 threes, 47% FG, 28% usage. [27:06]
+- **Analysis:** "Another absolute must-roster player." [27:09]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

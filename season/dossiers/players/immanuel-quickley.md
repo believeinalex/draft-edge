@@ -4,11 +4,18 @@
 
 ## Current take
 
-Lloyd is positive on the role on Oct 22 and Nov 5; Toronto is short of creators without Kawhi Leonard. On Nov 9 he flagged Quickley's (and Barnes') status as deciding whether Collin Murray-Boyles keeps starting, so check the injury report before Monday's lineup. Season check (HTB through Nov 5): 31.8 mpg, 17.4 pts, 5.8 ast, 2.6 3PM, 40.9% FG, 0.0 blk, 82nd. Shooting is still the problem (see the Quickley benching open question, Nov 9). Nov 16 (Lloyd): a solid line with Barnes back; no change. Besperris (Nov 19): a reliable 60-75 player without upside; usable as the chip for a buy low like Brandon Miller or Lendeborg.
+Dec 11 (Lloyd): 16-7-11 in 35 minutes with RJ Barrett back; 41st over the last two weeks, "actually really good", though he expects some cooling. Shooting is still the weak spot (40.9% FG through Nov 5). Besperris (Nov 19): a reliable 60-75 player without upside, usable as a trade chip. Hold and start; his value is high enough that he could also be the chip in a buy-low trade.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 35 min, 16-7-11, 3 threes, 42% FG. 41st over the last couple of weeks. [47:30]
+- **Analysis:** "Just continues to be solid... actually really good"; will probably cool off to a degree. [47:38]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: outlook, trade

@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd: drop.
+Dec 11 (Lloyd): likely loses his rotation spot to Poole. Lloyd: drop.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: rotation, trade
+- **Analysis:** Likely the player pushed out of the Nets rotation by Jordan Poole's arrival. [59:06]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

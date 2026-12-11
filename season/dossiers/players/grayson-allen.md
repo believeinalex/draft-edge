@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd (Nov 9): the clear must-grab with Knueppel, Schröder and Miller out. Nov 16 (Lloyd): hold, but the two-game week limits him.
+Dec 11 (Lloyd): back-end 12-team roster. Lloyd (Nov 9): the clear must-grab with Knueppel, Schröder and Miller out. Nov 16 (Lloyd): hold, but the two-game week limits him.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 34 min, 15-2-3. [17:08]
+- **Analysis:** You do want him on a 12-team roster, but as a back-end guy. [17:16]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

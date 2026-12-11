@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: 29 pts, 6 ast, 2 stl, 10/10 FT but 35% FG; top 40 over last two weeks. Recovering after bad FT games.
+Dec 11: out, no timeframe. Nov 25: 29 pts, 6 ast, 2 stl, 10/10 FT but 35% FG; top 40 over last two weeks. Recovering after bad FT games.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Still out; no timeframe. Lloyd: "the Dame thing is getting very annoying." [52:29]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

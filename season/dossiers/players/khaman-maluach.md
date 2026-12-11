@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: 12-6 in 25 min only because Ighodaro fouled out; Lloyd isn't adding unless he starts. Lloyd went from "not panicking" (Oct 22) to "dropping him is probably right" (Nov 5) to "don't love still having him" (Nov 7). Phoenix has 4 games in week 4, with a Mon–Tue back-to-back: if you hold him, let him play both nights, and don't cut mid back-to-back. Season check (HTB through Nov 5): 19.4 mpg, 7.2 pts, 6.0 reb, 1.0 blk, 180th. Oso Ighodaro is taking some of the frontcourt minutes. Nov 16 (Lloyd): another 13-minute game; his drop call stands.
+Dec 11 (Lloyd): 28 minutes (9 reb, 2 stl, 14% FG), and Lloyd has flipped: "If I'm in a category league, I am definitely not dropping" him. A pretty easy 12-team category hold. That reverses his November drop calls (Nov 5 "dropping him is probably right"; Nov 16 drop call stands; Nov 25 only played because Ighodaro fouled out). For Shut Up and Jam: hold, and watch whether the 25+ minutes stick.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, outlook
+- **Stat:** 28 min, 9 reb, 2 stl, no blocks, 14% FG. [1:03:45]
+- **Analysis:** Encouraged by the 28 minutes: "If I'm in a category league, I am definitely not dropping Khaman Maluach." A pretty easy hold in 12-team categories; less appeal in points. [1:03:50]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

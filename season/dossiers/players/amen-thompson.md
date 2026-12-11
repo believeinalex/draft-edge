@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: Amen back to 36 min (18-10-4, 2 blk) but 4/9 FT; 37th over last two weeks; Lloyd thinks he will do more. Lloyd wanted more from him on Oct 22 and was "very worried" by Nov 5: steals, blocks and assists have all fallen from last season. Season check (HTB through Nov 5): 32.6 mpg, 15.4 pts, 6.3 reb, 1.2 stl, 0.2 blk, 109th, against a 34th-ranked projection. Hold rather than sell at the bottom, but he is Finn's biggest underperformer. Nov 16 (Lloyd): a big game, but entirely on VanVleet's absence. Lloyd's worry about his role with VanVleet and Smart healthy stands. Besperris (Nov 19): expects a 40-50 finish; a buy, so Finn shouldn't sell him cheap.
+Dec 11 (Lloyd): only 27 minutes (12-8, 2 stl, 1 ast); "frustrated and confused." The minutes drop (about five fewer than last season, with VanVleet back) is the problem. Nov 25 had been better (36 min, 18-10-4). Besperris (Nov 19) expected a 40-50 finish. For Finn: still his biggest underperformer against projection. Hold rather than sell at the bottom, but stop expecting the draft-day ranking while VanVleet is healthy.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** 27 min, 12-8, 2 stl, 1 ast. [1:17:30]
+- **Analysis:** "I remain frustrated and confused"; the minutes drop (about five fewer than last season) is killing him, and VanVleet's return shouldn't matter that much "but it has." "Very disappointing." [1:17:38]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

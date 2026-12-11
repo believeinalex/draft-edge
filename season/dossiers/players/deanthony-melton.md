@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: Melton 24-4-7 with 8 threes (57% FG, 67% 3P). Lloyd: add while Curry is out, though the shooting is a hot night. Lloyd is bearish. (opening-week single game; season stats are the better guide now)
+Dec 11: late scratch. Nov 25: Melton 24-4-7 with 8 threes (57% FG, 67% 3P). Lloyd: add while Curry is out, though the shooting is a hot night. Lloyd is bearish. (opening-week single game; season stats are the better guide now)
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Late scratch with a random injury; extra minutes went to George Niang, Will Richard and Brandon Williams. Nothing to act on. [1:07:25]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

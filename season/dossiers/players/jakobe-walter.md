@@ -2,11 +2,19 @@
 
 ## Current take
 
-Lloyd: drop. Nov 16 (Lloyd): drop. Besperris (Nov 19): well above streaming level while Kawhi and Barrett are out.
+Dec 11 (Lloyd): drop. Lloyd: drop. Nov 16 (Lloyd): drop. Besperris (Nov 19): well above streaming level while Kawhi and Barrett are out.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: role
+- **Reported:** Moved to the bench for Barrett's return, but still played starter minutes. [45:40, 48:34]
+- **Stat:** 33 min, 5 pts, 14% FG. [48:37]
+- **Analysis:** "You can drop him." [48:34]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: role

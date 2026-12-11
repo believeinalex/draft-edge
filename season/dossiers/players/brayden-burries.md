@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd (Nov 7): now a starter for the rest of the season with minutes upside; a 12-team must-roster after his Nov 6 breakout, though he won't repeat it. Reverses his Nov 5 "droppable." Bucks have 4 games in week 4. Nov 16 (Lloyd): reverses his Nov 7 'must-roster'; now droppable.
+Dec 11 (Lloyd): deep-league stash. Lloyd (Nov 7): now a starter for the rest of the season with minutes upside; a 12-team must-roster after his Nov 6 breakout, though he won't repeat it. Reverses his Nov 5 "droppable." Bucks have 4 games in week 4. Nov 16 (Lloyd): reverses his Nov 7 'must-roster'; now droppable.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** Minutes back up with Rollins's down: 13-8; 27 fantasy points. [51:02]
+- **Analysis:** A longer-term stash for deeper leagues, not a must roster; "up in the air." [51:09, 51:36]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

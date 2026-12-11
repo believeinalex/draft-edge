@@ -4,11 +4,18 @@
 
 ## Current take
 
-Lloyd was unbothered after opening night: the usage was there and foul trouble explained the minutes. Season check (HTB through Nov 5): 35.8 mpg, 20.3 pts, 7.6 ast, but 41.9% FG, 0.0 blk and a 87th-place rank. The role is as good as Lloyd hoped; the efficiency and defensive stats haven't come. Besperris (Nov 19): running the offense as "point Franz" while Banchero is out.
+Dec 11 (Lloyd): cooled a little but still putting up top-20 numbers; he projects Franz as a top 25-30 player rest of season. The early-season worry (Nov 5: 41.9% FG, no blocks) has passed. Besperris (Nov 19): running the offense as "point Franz" with Banchero out. Core piece; no action.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook, shooting
+- **Stat:** 21-4-7, 1 stl, 1 blk; poor shooting, 0-of-5 from three. [23:15]
+- **Analysis:** Cooled off a little, but still putting up top-20 numbers; top 25-30 rest of season. [23:23]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: role

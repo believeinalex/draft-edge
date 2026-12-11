@@ -2,11 +2,18 @@
 
 ## Current take
 
-Lloyd went from "definitely holding" (Oct 22) to drop (Nov 5). Nov 16 (Lloyd): reverses 'drop' to hold for now. Besperris (Nov 19): relevant again while Murray-Boyles is out.
+Dec 11 (Lloyd): fewer minutes than CMB in a blowout. Lloyd went from "definitely holding" (Oct 22) to drop (Nov 5). Nov 16 (Lloyd): reverses 'drop' to hold for now. Besperris (Nov 19): relevant again while Murray-Boyles is out.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** Only 23 min, 10-9; Collin Murray-Boyles played more. [47:45]
+- **Analysis:** "A little frustrating", though a comfortable win. [47:52]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: role

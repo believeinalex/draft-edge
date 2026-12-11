@@ -8,6 +8,12 @@ Lloyd: playing well. Nov 16 (Lloyd): reverses 'playing well'; now a drop.
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 16-11, 0 ast, 1 stl, 0 blk. [1:18:42]
+- **Analysis:** Fine enough; not a must roster. [1:18:49]
+
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt
 Tags: role, minutes

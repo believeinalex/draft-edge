@@ -4,11 +4,18 @@
 
 ## Current take
 
-Lloyd says on Oct 22 and Nov 5 that he is points only; on Nov 9 (25% FG) "you probably still do want to roster him. I just have no faith in him." Season check (HTB through Nov 5): 26.6 mpg, 16.4 pts, 1.8 3PM, 0.1 blk, 51.7% FG, 90th. Rosterable as a scorer, empty elsewhere; Trey Murphy's usage rebound (29 on Nov 8) costs him shots.
+Dec 11 (Lloyd): "not a 12-team league guy": usage and minutes down over the last week or two (11-5, 3 threes, 4 stl in an OT game). Note the trade after the game: Trey Murphy (who was taking his shots) leaves, but Michael Porter Jr. arrives in the same frontcourt; Lloyd didn't say what it does to Bey. Earlier: points-only, "no faith" (Nov 9). For Finn: a drop candidate at the next Monday lock; give it a game or two to see the post-trade role first.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: usage, minutes, trade
+- **Stat:** 32 min (OT), 11-5, 3 threes, 4 stl. Usage down, minutes not great over the last week or two. [34:33]
+- **Analysis:** "I just don't think that Bey is a 12-team league guy." Named among players you could drop to ride Danny Wolf. [34:41, 37:24]
+- **Reported:** After the game, New Orleans traded Trey Murphy (and Jordan Poole) to Brooklyn for Michael Porter Jr. [57:16]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

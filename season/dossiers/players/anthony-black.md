@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: only appears in a listener trade speculation (Black as a sweetener in a Suggs dump). Besperris (Nov 19): sell high before Banchero returns (about two weeks) and Suggs ramps up.
+Dec 11 (Lloyd): 30-minute role gone; droppable. Nov 25: only appears in a listener trade speculation (Black as a sweetener in a Suggs dump). Besperris (Nov 19): sell high before Banchero returns (about two weeks) and Suggs ramps up.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: minutes, role
+- **Stat:** Off the bench, 25 min, 5 pts, 6 ast. [24:07]
+- **Analysis:** His "unfettered access to 30 minutes is gone" (Bitadze starting, da Silva and Porter playing ahead of him at times). Lloyd is much lower on him than most; fine to drop. [24:07, 24:21]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

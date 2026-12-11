@@ -2,11 +2,18 @@
 
 ## Current take
 
-Lloyd: a sell-high (Nov 5) after a healthy start; injury risk remains. Nov 16 (Lloyd): sell high on a top-15/20 return.
+Dec 11 (Lloyd): hold through trade rumours; don't sell for a top-40 player. Lloyd: a sell-high (Nov 5) after a healthy start; injury risk remains. Nov 16 (Lloyd): sell high on a top-15/20 return.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: trade, outlook
+- **Stat:** 15-4, 7 ast, 1 stl, 5 blk, good shooting. [6:20]
+- **Analysis:** Keeps beating per-game expectations. A trade would drop his production somewhat, but not enough to sell for a top-40 player: "you just ride out what's happening." [6:27]
+- **Analysis:** Warns against making fantasy moves on hypothetical trades (no framework, no idea who comes back). [2:50]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

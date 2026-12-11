@@ -2,11 +2,18 @@
 
 ## Current take
 
-Starting for Dallas as of early November. Nov 16 (Lloyd): starting and producing; deep-league only.
+Dec 11 (Lloyd): back and starting, but ignore. Starting for Dallas as of early November. Nov 16 (Lloyd): starting and producing; deep-league only.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
+Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
+Tags: injury, role
+- **Reported:** Returned and went straight into Dallas's starting lineup. [54:31]
+- **Stat:** 16 min, 7 pts. [55:03]
+- **Analysis:** Early-season shooting and steals were fake; "We're not bothering with him." [55:03]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt
