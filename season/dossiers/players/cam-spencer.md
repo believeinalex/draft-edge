@@ -8,6 +8,13 @@ Dec 11 (Lloyd): the Memphis add with Jerome out 3+ weeks. Nov 25: 16 pts, 4 ast,
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: role, trade
+- **Analysis:** Will start with Jerome out. [18:11]
+- **Analysis:** Trading Kel'el Ware for Spencer would be "insane" for the Ware side; Spencer won't be a top-20/30 player. [31:04]
+- **Analysis:** Pat Spencer wouldn't match his numbers in Memphis: a worse shooter and about five years older. [34:18]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: role, injury

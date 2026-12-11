@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): back to the bench (20 min, 17-3-1, no stocks) with Powell and Giddey back; needs a bad Giddey game to reach 23-24 minutes, and the returns make him easier to drop. Nov 25 had looked better (20 min alongside Giddey); Nov 9 Lloyd said "get that garbage out of here." For Finn: the top drop candidate at the next Monday lock.
+Dec 11 mailbag (Lloyd): value disappears with Giddey back. Dec 11 (Lloyd): back to the bench (20 min, 17-3-1, no stocks) with Powell and Giddey back; needs a bad Giddey game to reach 23-24 minutes, and the returns make him easier to drop. Nov 25 had looked better (20 min alongside Giddey); Nov 9 Lloyd said "get that garbage out of here." For Finn: the top drop candidate at the next Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: minutes, outlook
+- **Analysis:** Borderline in 12-team points; with Giddey back today his value disappears. [17:37]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
@@ -34,4 +39,3 @@ Source: sources/2026-10-22_locked-on-fantasy-basketball.txt
 Tags: role
 - **Stat:** 13 pts, 3 ast in 13 minutes (Chicago lost 135-92).
 - **Analysis:** "Way overrated" in Lloyd's view: "He's not a 29% usage player... not a shooter that's going to shoot 63%." Not a must-roster player.
-

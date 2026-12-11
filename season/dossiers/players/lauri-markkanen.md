@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11: back and starting. Lloyd: very good.
+Dec 11 mailbag (Lloyd): expected back from the broken hand today; roughly level with Coward in value. Dec 11: back and starting. Lloyd: very good.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: injury, trade
+- **Analysis:** Questionable off the broken hand; Lloyd expects he plays today, since a fracture is healed or not. [9:03]
+- **Analysis:** Wouldn't trade Cedric Coward for him; they could hover around the same value all season and the shooting hand adds a little risk. [36:44]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

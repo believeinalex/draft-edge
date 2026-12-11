@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): 34 minutes and another odd line (2 pts, 13 reb, 3 stl, 1 blk); "we're still holding him." The risk to watch is the rumoured Randle-for-Sabonis trade, which Lloyd thinks would cut Sharpe's minutes; he calls the rumours unknowable and says not to act on them. Nov 25: a patience win (top 50 over two weeks). Hold for Shut Up and Jam as a blocks, rebounds and steals piece; revisit only if Sabonis actually arrives in Brooklyn.
+Dec 11 mailbag (Lloyd): don't act on the Sabonis rumour; Lloyd rates Sharpe as possibly the better real-life player. Dec 11 (Lloyd): 34 minutes and another odd line (2 pts, 13 reb, 3 stl, 1 blk); "we're still holding him." The risk to watch is the rumoured Randle-for-Sabonis trade, which Lloyd thinks would cut Sharpe's minutes; he calls the rumours unknowable and says not to act on them. Nov 25: a patience win (top 50 over two weeks). Hold for Shut Up and Jam as a blocks, rebounds and steals piece; revisit only if Sabonis actually arrives in Brooklyn.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: trade, outlook
+- **Analysis:** On the Sabonis rumour: Sharpe could be a sell (if people think Sabonis replaces him) or a buy-low; "who knows," and Lloyd wouldn't act. Argues Sharpe may be a more impactful real-life player than Sabonis. [22:19] [22:59]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

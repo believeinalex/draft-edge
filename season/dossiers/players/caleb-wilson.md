@@ -8,6 +8,12 @@ Nov 25: only mentioned as a pending return that would hurt Buzelis. Lloyd: stron
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: usage, outlook
+- **Analysis:** When he was healthy Wilson took "sky-high usage" and Giddey and Buzelis were lost; that's the baseline for his return. [3:53]
+- **Analysis:** Would probably take Wilson over Dejounte Murray in an injured-for-injured trade. [19:28]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: injury, rotation

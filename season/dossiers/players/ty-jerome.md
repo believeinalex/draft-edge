@@ -2,11 +2,20 @@
 
 ## Current take
 
-Dec 11 (Lloyd): out at least three weeks (hamstring). Nov 25: 25 min, 17-5-7, 4 stl, 1 blk; Lloyd: can't complain. Lloyd suggested selling high on Oct 22, and he has stayed elite.
+Dec 11 mailbag (Lloyd): hold through the three weeks, a top-60ish player, and don't sell low; Memphis timelines are unreliable either way. Dec 11 (Lloyd): out at least three weeks (hamstring). Nov 25: 25 min, 17-5-7, 4 stl, 1 blk; Lloyd: can't complain. Lloyd suggested selling high on Oct 22, and he has stayed elite.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: injury, outlook, trade
+- **Analysis:** Don't drop him for a three-week absence: slumping, but "a top 60-ish player, maybe even higher"; compares it to dropping Jaylen Brown for his hamstring. [2:27]
+- **Analysis:** Memphis's medical timelines are "historically one of the worst" (Bane, Jaren Jackson examples), so the three weeks could run long or short. [1:35]
+- **Analysis:** Trading him now is selling low; nobody gives value for zeros unless at a big discount. [15:57]
+- **Analysis:** Would trade Jerome for LaMelo Ball ("if I'm getting LaMelo, it is" a no-brainer). [33:53]
+- **Analysis:** His absence should raise Cedric Coward's usage and lower his efficiency. [37:13]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

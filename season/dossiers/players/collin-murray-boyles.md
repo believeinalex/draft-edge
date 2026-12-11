@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): category-league hold; not top 90. Lloyd: hold (Oct 22); now starting over Poeltl. Nov 16 (Lloyd): hold; Lloyd is convinced he is better than the start. Concussion protocol (Nov 19), not an illness.
+Dec 11 mailbag (Lloyd): droppable in 12-team cats if he's your worst player. Dec 11 (Lloyd): category-league hold; not top 90. Lloyd: hold (Oct 22); now starting over Poeltl. Nov 16 (Lloyd): hold; Lloyd is convinced he is better than the start. Concussion protocol (Nov 19), not an illness.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: outlook
+- **Analysis:** An easy drop in points leagues and borderline in 12-team cats; can't pop off even with Kawhi and RJ out and Poeltl playing well. Droppable if he's your worst player and you have a use for the spot. [30:03]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

@@ -2,11 +2,18 @@
 
 ## Current take
 
-Dec 11 (Lloyd): add; usage real, shooting not. Nov 25: bad game (6-2-1 stl in 23 min, foul trouble); Lloyd said give him 2-3 weeks and hold. Lloyd: his favourite of the rookie guards, though not starting; hold through Thanksgiving despite the Nets' 2-game week 4.
+Dec 11 mailbag (Lloyd): hold; starter at 30 minutes, top-90 upside soon and a top-70 stretch likely around Feb-Mar. Dec 11 (Lloyd): add; usage real, shooting not. Nov 25: bad game (6-2-1 stl in 23 min, foul trouble); Lloyd said give him 2-3 weeks and hold. Lloyd: his favourite of the rookie guards, though not starting; hold through Thanksgiving despite the Nets' 2-game week 4.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: role, outlook
+- **Analysis:** A starting point guard who will play 30 minutes and probably keep improving; wouldn't drop him for Reed Sheppard. [5:55]
+- **Analysis:** Worth dropping a Pelle Larsson type for: "maybe top 90 upside here in a few weeks." [8:20]
+- **Analysis:** Expects a two-week top-70 stretch at some point, "not until February or March," and not sustained for two months. [34:44]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

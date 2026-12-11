@@ -8,6 +8,11 @@ Dec 11 (Lloyd): not a 12-team roster player. Nov 25: 8-4-1 on 12% usage once Gia
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: outlook
+- **Analysis:** Boring; numbers don't spike. If he's your worst player, use the spot for speculation (e.g. Mikel Brown), unless your waivers are dry. [7:59]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: role

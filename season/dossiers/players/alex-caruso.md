@@ -8,6 +8,12 @@ Dec 11 (Lloyd): must roster in 12-team categories. Lloyd: hold at about 20 mpg. 
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: role, outlook
+- **Stat:** About 27 minutes a night as a starter, playing like a top-60 player. [10:53]
+- **Analysis:** Clearly ahead of Claxton; don't make moves based on the Jalen Smith trade talk. [10:21]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: minutes, outlook

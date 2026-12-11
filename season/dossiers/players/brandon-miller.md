@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): another bad game (11-5-3, 31% FG; 1-of-6 on twos) and, newly, falling usage: the worrying sign. Lloyd still calls him "under zero circumstance a drop" and can't believe he stays a 35% shooter. Earlier: 35 pts on 40% usage (Nov 25); "the easiest buy low of all time" (Nov 16); Besperris's top buy low (Nov 19). For Finn: hold and don't sell at the bottom; watch usage, which was the case for holding. Kon Knueppel returns in a few weeks, which takes some usage too.
+Dec 11 mailbag (Lloyd): endorsed acquiring Miller for Jarrett Allen, so his buy-low case still stands. Dec 11 (Lloyd): another bad game (11-5-3, 31% FG; 1-of-6 on twos) and, newly, falling usage: the worrying sign. Lloyd still calls him "under zero circumstance a drop" and can't believe he stays a 35% shooter. Earlier: 35 pts on 40% usage (Nov 25); "the easiest buy low of all time" (Nov 16); Besperris's top buy low (Nov 19). For Finn: hold and don't sell at the bottom; watch usage, which was the case for holding. Kon Knueppel returns in a few weeks, which takes some usage too.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: trade
+- **Analysis:** Likes a listener's trade of Jarrett Allen for Miller; "I may have even suggested something along those lines." [20:41]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
