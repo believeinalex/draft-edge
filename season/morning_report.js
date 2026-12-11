@@ -6,7 +6,7 @@ const { rotoPoints } = require('./build_season.js');
 const { buildTradeWatch, tradeWatchMarkdown, moveWatchesFor, moveWatchMarkdown, loadWatches } = require('./trade_watch.js');
 const { fetchSchedule, movesLeft, simulateSeason, seasonOddsMarkdown } = require('./season_sim.js');
 const { applyFocus } = require('./focus.js');
-const { fetchDay, addDays } = require('./boxscores.js');
+const { fetchDay, addDays, countsForStats } = require('./boxscores.js');
 // Opening night of the NBA season; box scores from here to a base standings date give each team's season shot attempts
 const SEASON_START = '2026-10-20';
 
@@ -141,6 +141,7 @@ async function tonightsSchedule(dateIso) {
   const teams = new Set();
   for (const e of (await res.json()).events || []) {
     if (e.status && e.status.type && e.status.type.state === 'post') continue; // already final
+    if (!countsForStats(e)) continue; // NBA Cup championship: doesn't count toward stats
     for (const c of e.competitions[0].competitors) teams.add(c.team.abbreviation);
   }
   return teams;

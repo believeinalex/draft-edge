@@ -31,6 +31,7 @@ const SK = ['fgm', 'fga', 'ftm', 'fta', ...COUNT];
 const CV = { pts: 0.30, treb: 0.40, ast: 0.50, tpm: 0.65, stl: 0.75, blk: 0.85 };
 const ABBR = { WSH: 'WAS', SA: 'SAS', NO: 'NOP', NY: 'NYK', GS: 'GSW', UTAH: 'UTA', PHX: 'PHO' };
 const canon = t => ABBR[t] || t;
+const { countsForStats } = require('./boxscores.js');
 const CACHE_FILE = path.join(__dirname, 'schedule_cache.json');
 const DAY = 864e5;
 const isoPlus = (iso, d) => new Date(new Date(iso + 'T12:00:00Z').getTime() + d * DAY).toISOString().slice(0, 10);
@@ -47,7 +48,7 @@ async function fetchSchedule(startIso, days = 160, cacheFile = CACHE_FILE) {
       try {
         const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=${d.replace(/-/g, '')}`);
         if (!r.ok) throw new Error(r.status);
-        return ((await r.json()).events || []).filter(e => !(e.status && e.status.type && e.status.type.state === 'post')).map(e => e.competitions[0].competitors.map(c => c.team.abbreviation));
+        return ((await r.json()).events || []).filter(countsForStats).filter(e => !(e.status && e.status.type && e.status.type.state === 'post')).map(e => e.competitions[0].competitors.map(c => c.team.abbreviation));
       } catch (e) { if (a === 2) return null; }
     }
   };

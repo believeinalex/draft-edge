@@ -450,3 +450,13 @@ test('lineup solver: positions, normal CDF and expected roto points', () => {
   assert.ok(Math.abs(r.get('A').total - 24) < 1e-6, 'a clear leader gets 3 points in all 8 categories');
   assert.ok(Math.abs(r.get('B').total - 12) < 1e-4, 'two tied teams split: 1.5 each per category');
 });
+
+test('countsForStats excludes only the NBA Cup championship game', () => {
+  const { countsForStats } = require('../season/boxscores.js');
+  const ev = (abbr, headline) => ({ competitions: [{ type: { abbreviation: abbr }, notes: headline ? [{ type: 'event', headline }] : [] }] });
+  assert.strictEqual(countsForStats(ev('CC', 'NBA Cup Championship')), false);
+  assert.strictEqual(countsForStats(ev('STD', 'NBA Cup Championship')), false);
+  assert.strictEqual(countsForStats(ev('STD', 'NBA Cup - Semifinals')), true);
+  assert.strictEqual(countsForStats(ev('STD')), true);
+  assert.strictEqual(countsForStats({}), true);
+});

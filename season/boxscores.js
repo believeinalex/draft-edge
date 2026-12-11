@@ -48,13 +48,21 @@ function parseSummary(summary) {
   return out;
 }
 
+// The NBA Cup championship game doesn't count toward season stats (NBA, Yahoo); ESPN tags it as
+// competition type 'CC' with the note "NBA Cup Championship". Every other game counts.
+function countsForStats(e) {
+  const c = (e && e.competitions && e.competitions[0]) || {};
+  if (c.type && c.type.abbreviation === 'CC') return false;
+  return !(c.notes || []).some(n => /cup championship|cup final\b/i.test(n.headline || ''));
+}
+
 // Lines for every finished game on dateIso (ET). Returns { complete, players } where complete is
 // false if any game that day isn't final yet (so the result isn't cached).
 async function fetchDay(dateIso, { cache = true } = {}) {
   const file = path.join(DIR, `${dateIso}.json`);
   if (cache && fs.existsSync(file)) return JSON.parse(fs.readFileSync(file, 'utf8'));
   const board = await getJson(`${API}/scoreboard?dates=${dateIso.replace(/-/g, '')}`);
-  const events = board.events || [];
+  const events = (board.events || []).filter(countsForStats);
   const players = [];
   let complete = true;
   for (const e of events) {
@@ -85,4 +93,4 @@ async function linesBetween(fromIso, toIso, opts) {
   return { lines, days };
 }
 
-module.exports = { parseSummary, fetchDay, linesBetween, addDays };
+module.exports = { parseSummary, fetchDay, linesBetween, addDays, countsForStats };
