@@ -1,4 +1,4 @@
-// Auto-generated from Draft Edge updated PLAYERS dataset (458-player pool)
+// Auto-generated from Draft Edge empirical draft sample (458-player pool)
 const DRAFT_EDGE_PLAYERS = [
   {
     "rk": 1,
@@ -11773,4 +11773,4 @@ const DRAFT_EDGE_PLAYERS = [
   }
 ];
 
-if(typeof module !== 'undefined'){ module.exports = DRAFT_EDGE_PLAYERS; }
+if (typeof module !== 'undefined') { module.exports = DRAFT_EDGE_PLAYERS; }

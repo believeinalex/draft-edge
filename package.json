@@ -15,9 +15,10 @@
     "viz": "node season/viz/build_velocity.js",
     "report": "NODE_USE_ENV_PROXY=1 node --no-warnings season/morning_report.js",
     "news": "NODE_USE_ENV_PROXY=1 node --no-warnings season/fetch_news.js",
-    "morning": "npm run -s fetch-stats && npm run -s injuries && (npm run -s news || echo \"news digest failed; the report uses the previous one\") && npm run -s report && (npm run -s viz || echo \"dashboard build failed; docs/ unchanged\")",
+    "morning": "npm run -s fetch-stats && npm run -s injuries && (npm run -s news || echo \"news digest failed; the report uses the previous one\") && npm run -s report && ([ -f season/player_ages.json ] || npm run -s ages || echo \"age fetch failed; the dashboard's age chart stays empty\") && (npm run -s viz || echo \"dashboard build failed; docs/ unchanged\")",
     "dossiers": "node season/dossiers.js",
-    "lineup": "node season/lineup_solver.js"
+    "lineup": "node season/lineup_solver.js",
+    "ages": "NODE_USE_ENV_PROXY=1 node --no-warnings season/fetch_ages.js"
   },
   "keywords": [
     "fantasy-basketball",

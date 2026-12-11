@@ -502,7 +502,7 @@
     const x = d3.scaleLinear().domain(ext).nice().range([lab, w - valW]);
     x.ticks(w < 520 ? 3 : 5).forEach((v) => {
       svg.append('line').attr('x1', x(v)).attr('x2', x(v)).attr('y1', m.t).attr('y2', h - m.b).attr('stroke', v === 0 ? AXIS : GRID);
-      svg.append('text').attr('x', x(v)).attr('y', h - 6).attr('text-anchor', 'middle').attr('class', 'cv-tick').text(smoney(v));
+      svg.append('text').attr('x', x(v)).attr('y', h - 6).attr('text-anchor', 'middle').attr('class', 'cv-tick').text((opts.tick || smoney)(v));
     });
     rows.forEach((r, i) => {
       const y0 = m.t + i * rowH, g = svg.append('g');
@@ -560,13 +560,28 @@
     legend(el, [{ color: AXIS, label: 'Price paid (hollow)' }, { color: POS, label: 'Earned, beat price' }, { color: NEG, label: 'Earned, fell short' }]);
   });
 
+  // Groups of picks (price brackets, age groups) as dollars earned per $1 paid. The bar runs from
+  // 100% (broke even); raw net dollars would let a cheap group's many small misses vanish behind one hit.
+  const rpct = (v) => Math.round(v) + '%';
+  function groupBars(el, D, what, aria) {
+    const f = frame(el);
+    divBars(el, f, D.filter((b) => b.n).map((b) => ({
+      label: b.label + ' · ' + b.hits + '/' + b.n + ' paid off', v: (b.rate - 1) * 100, valText: rpct(b.rate * 100),
+      lines: [b.label + ' (' + b.n + ' picks' + (what ? ', ' + what : '') + ')', 'Paid ' + money(b.paid) + ', earned ' + money(b.earned) + ': ' + rpct(b.rate * 100) + ' of price',
+        'Net ' + smoney(b.net) + ' (' + smoney(b.perPick) + ' per pick)', b.hits + ' of ' + b.n + ' earned their price; ' + b.zeros + ' earned $0',
+        'Median pick earned ' + money(b.medianEarned), b.best ? 'Best pick: ' + b.best.name + ' ' + money(b.best.paid) + ' → ' + money(b.best.earnedVol) : '',
+        b.best ? 'Net without him: ' + smoney(b.netWithoutBest) : ''].filter(Boolean),
+    })), aria, { labMax: 230, rowH: 26, allHi: true, tick: (v) => rpct(v + 100) });
+  }
+
   dash.draw('draftbrackets', (el) => {
     const D = rows('draftBrackets'); if (!D) return placeholder(el);
-    const f = frame(el);
-    divBars(el, f, D.map((b) => ({
-      label: b.label + ' · ' + b.hits + '/' + b.n + ' paid off', v: b.net,
-      lines: [b.label + ' picks (' + b.n + ')', 'Total paid ' + money(b.paid), 'Net surplus ' + smoney(b.net), b.hits + ' of ' + b.n + ' earned at least their price'],
-    })), 'Bar chart of net draft surplus by price bracket', { labMax: 230, rowH: 26, allHi: true });
+    groupBars(el, D, '', 'Bar chart of dollars earned per dollar paid, by price bracket');
+  });
+
+  dash.draw('draftages', (el) => {
+    const D = rows('draftAges'); if (!D) { placeholder(el); el.textContent = 'No birthdates loaded yet (npm run ages).'; return; }
+    groupBars(el, D, 'age on Feb 1, 2027', 'Bar chart of dollars earned per dollar paid, by player age');
   });
 
   // ---------- radar
