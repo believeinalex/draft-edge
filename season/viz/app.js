@@ -30,6 +30,15 @@
   const isHi = (t, p) => t === p.team || (t && t === p.compare);
   const valFmt = (c, v) => (v == null ? '–' : c === 'fgPct' || c === 'ftPct' ? (v * 100).toFixed(1) + '%' : String(Math.round(v)));
 
+  // Touch: a tap shows the tooltip and keeps it up (no hover to end it); dragging sideways scrubs line
+  // charts; tapping elsewhere dismisses it. Every chart's handlers listen for pointermove/pointerleave,
+  // so a tap is replayed as a pointermove and the touch's own pointerleave (fired on lift) is swallowed.
+  let touchTip = null; // { el, target } of the tooltip a tap left open
+  function clearTouchTip() {
+    const t = touchTip; touchTip = null;
+    if (t && t.target.isConnected) t.target.dispatchEvent(new PointerEvent('pointerleave', { bubbles: true }));
+  }
+  document.addEventListener('pointerdown', (e) => { if (touchTip && !touchTip.el.contains(e.target)) clearTouchTip(); }, true);
   function frame(el) {
     el.classList.add('cv-frame');
     el.replaceChildren();
@@ -37,15 +46,33 @@
     tip.className = 'cv-tip';
     tip.hidden = true;
     el.appendChild(tip);
+    if (!el.dataset.touchTips) {
+      el.dataset.touchTips = '1';
+      el.addEventListener('pointerleave', (e) => { if (e.pointerType === 'touch') e.stopPropagation(); }, true);
+      el.addEventListener('pointerdown', (e) => {
+        if (e.pointerType !== 'touch') return;
+        if (touchTip && touchTip.target !== e.target) clearTouchTip();
+        touchTip = { el, target: e.target };
+        e.target.dispatchEvent(new PointerEvent('pointermove', { bubbles: true, clientX: e.clientX, clientY: e.clientY, pointerType: 'touch' }));
+      });
+    }
     return {
       show(lines, ev) {
         tip.replaceChildren(...lines.map((l, i) => { const d = document.createElement('div'); if (i === 0) d.className = 'cv-tip-h'; d.textContent = l; return d; }));
         tip.hidden = false;
         const r = el.getBoundingClientRect();
-        let x = ev.clientX - r.left + 14, y = ev.clientY - r.top + 14;
         const tw = tip.offsetWidth, th = tip.offsetHeight;
-        if (x + tw > el.clientWidth) x = Math.max(0, ev.clientX - r.left - tw - 14);
-        if (y + th > el.clientHeight) y = Math.max(0, ev.clientY - r.top - th - 14);
+        let x, y;
+        if (ev.pointerType === 'touch') {
+          // Above the finger, centred on it, so the finger doesn't cover it.
+          x = Math.min(Math.max(0, ev.clientX - r.left - tw / 2), Math.max(0, el.clientWidth - tw));
+          y = ev.clientY - r.top - th - 28;
+          if (y < 0) y = ev.clientY - r.top + 28;
+        } else {
+          x = ev.clientX - r.left + 14; y = ev.clientY - r.top + 14;
+          if (x + tw > el.clientWidth) x = Math.max(0, ev.clientX - r.left - tw - 14);
+          if (y + th > el.clientHeight) y = Math.max(0, ev.clientY - r.top - th - 14);
+        }
         tip.style.left = x + 'px';
         tip.style.top = y + 'px';
       },
@@ -571,7 +598,7 @@
   function groupBars(el, D, what, aria) {
     const f = frame(el);
     divBars(el, f, D.filter((b) => b.n).map((b) => ({
-      label: b.label + ' · ' + b.hits + '/' + b.n + ' paid off', v: (b.rate - 1) * 100, valText: rpct(b.rate * 100),
+      label: b.label + ' · ' + b.hits + '/' + b.n + (el.clientWidth < 560 ? '' : ' paid off'), v: (b.rate - 1) * 100, valText: rpct(b.rate * 100),
       lines: [b.label + ' (' + b.n + ' picks' + (what ? ', ' + what : '') + ')', 'Paid ' + money(b.paid) + ', earned ' + money(b.earned) + ': ' + rpct(b.rate * 100) + ' of price',
         'Net ' + smoney(b.net) + ' (' + smoney(b.perPick) + ' per pick)', b.hits + ' of ' + b.n + ' earned their price; ' + b.zeros + ' earned $0',
         'Median pick earned ' + money(b.medianEarned), b.best ? 'Best pick: ' + b.best.name + ' ' + money(b.best.paid) + ' → ' + money(b.best.earnedVol) : '',
