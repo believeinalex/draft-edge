@@ -8,6 +8,11 @@ Dec 11 (Lloyd): very good lately; no threes. Lloyd: a roughly 150th-ranked playe
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: trade
+- **Speculation:** A listener asked about Dybantsa after an Anthony Davis trade; Lloyd hadn't heard of one and said it depends entirely on who AD is traded for. [23:22]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: outlook

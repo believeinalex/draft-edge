@@ -8,6 +8,12 @@ Dec 11 (Lloyd): useful, but Wilson's return looms. Nov 25: 34 min, 28% usage, 24
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: usage, trade
+- **Analysis:** Buzelis "was lost" with Wilson's high usage; expect similar when Wilson returns. [4:00]
+- **Analysis:** Playing okay but expects him to get worse; would sell for any top-70ish player. [26:07]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: minutes, usage

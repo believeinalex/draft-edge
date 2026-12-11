@@ -14,6 +14,11 @@ Tags: defense, shooting, role, trade
 - **Stat:** 90% FT (career 79-82%) and 1.7 steals (never above 1.3 in a season); usage, points, threes, rebounds and FG% down; minutes the same. [46:18][46:47][47:01]
 - **Analysis:** Sell high: at 1.1 steals he would be about 90th instead of top 45. Spurs injuries (Harper, Keldon Johnson) keep him starting with about 10 shots, buying time. Aim for 50-60 range players. [47:56][48:44][49:13]
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: minutes, outlook
+- **Analysis:** Keldon Johnson's injury helps marginally, maybe 1-2 minutes; a borderline guy on a hot streak. [4:44]
+
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt
 Tags: minutes

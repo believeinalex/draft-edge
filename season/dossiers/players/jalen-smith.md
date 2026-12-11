@@ -8,6 +8,11 @@ Dec 11 (Lloyd): hold; watch the split with Claxton. Nov 25: still out with illne
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: trade
+- **Speculation:** A listener cited a potential Jalen Smith trade; Lloyd says not to act on it. [10:21]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: minutes, rotation

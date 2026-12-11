@@ -15,6 +15,13 @@ Tags: role, injury, trade, shooting
 - **Stat:** 72nd while shooting about 52/50/94. [25:10][25:39]
 - **Analysis:** Sell high: 3P% should fall to mid-40s and FG% too, but he is about to start a run with Jerome out. Aim higher than a top-70 return: Dylan Harper, Markkanen, Okongwu, Porter Jr., Herro, Jarrett Allen, Bane. Maybe let him run one or two games then sell. [25:48][26:27][49:42]
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: role, trade
+- **Analysis:** Will start with Jerome out. [18:11]
+- **Analysis:** Trading Kel'el Ware for Spencer would be "insane" for the Ware side; Spencer won't be a top-20/30 player. [31:04]
+- **Analysis:** Pat Spencer wouldn't match his numbers in Memphis: a worse shooter and about five years older. [34:18]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: role, injury

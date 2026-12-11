@@ -2,7 +2,7 @@
 
 ## Current take
 
-Dec 11 (Lloyd): stud with bad games mixed in. Nov 25: 13-14 with 2 blk in 20+ min for the 3rd or 4th straight game; Lloyd: grab if on waivers. Lloyd (Nov 7): looks dreadful, but hold as a handcuff: top-50 if Miles Turner goes down. Nov 16 (Lloyd): hold; a rare good game.
+Dec 11 mailbag (Lloyd): could be top 20-30 during Turner's ~six-week absence. Dec 11 (Lloyd): stud with bad games mixed in. Nov 25: 13-14 with 2 blk in 20+ min for the 3rd or 4th straight game; Lloyd: grab if on waivers. Lloyd (Nov 7): looks dreadful, but hold as a handcuff: top-50 if Miles Turner goes down. Nov 16 (Lloyd): hold; a rare good game.
 
 ## Notes
 
@@ -12,6 +12,11 @@ Dec 11 (Lloyd): stud with bad games mixed in. Nov 25: 13-14 with 2 blk in 20+ mi
 Source: sources/2026-12-11_old-man-squad.txt
 Tags: trade
 - **Analysis:** Still stands by last week's sell high: during this six-week run, sell for a reliable top 35-40, third-round type, not an Edgecombe. [52:29][52:42]
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: role, outlook
+- **Analysis:** With Myles Turner out about six weeks, Ware "could be a top 30, top 20 player"; trading him for Cam Spencer would be insane. [31:20]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

@@ -13,6 +13,12 @@ Source: sources/2026-12-11_old-man-squad.txt
 Tags: injury
 - **Reported:** Turned an ankle in the NBA Cup semifinal; questionable for the Cup final. Besperris: he heals very quickly. [47:28]
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: outlook
+- **Stat:** Ranked 76th so far versus Brunson's 68th (Lloyd's numbers). [26:41]
+- **Analysis:** Projects Harper and Brunson about the same rest of season in 9-cat; close. [26:58]
+
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt
 Tags: injury

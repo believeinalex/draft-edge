@@ -4,7 +4,7 @@
 
 ## Current take
 
-Dec 11 (Lloyd): out at least two more weeks. Lloyd (Nov 9): 14th for the season, below where drafted; free throws remain a concern.
+Dec 11 mailbag (Lloyd): out at least two more weeks; hard to see as top 15 now. Dec 11 (Lloyd): out at least two more weeks. Lloyd (Nov 9): 14th for the season, below where drafted; free throws remain a concern.
 
 ## Notes
 
@@ -14,6 +14,13 @@ Dec 11 (Lloyd): out at least two more weeks. Lloyd (Nov 9): 14th for the season,
 Source: sources/2026-12-11_old-man-squad.txt
 Tags: injury
 - **Reported:** Ruled out for two more weeks (news while recording). [4:02]
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: injury, outlook
+- **Reported:** Read live on air: Cunningham to miss at least two more weeks, after about two and a half already. [15:28]
+- **Analysis:** Daniss Jenkins and Isaiah Joe keep their value; Duncan Robinson keeps a little. [15:44]
+- **Analysis:** Rest-of-season value lower than before; "hard-pressed to view him as a top 15 player now." Lloyd never had him top seven preseason. [27:16]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
@@ -26,4 +33,3 @@ Source: sources/2026-11-09_locked-on-fantasy-basketball.txt
 Tags: outlook
 - **Stat:** 8 assists, 2 steals, rough otherwise. 14th for the season (Lloyd had him 8th or 9th; faded him at 5). [18:35]
 - **Analysis:** Free throws continue to be a concern.
-

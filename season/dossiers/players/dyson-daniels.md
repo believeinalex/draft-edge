@@ -8,6 +8,12 @@ Lloyd: a buy-low target (Nov 5) after a strong start. Nov 16 (Lloyd): a solid bu
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: outlook
+- **Stat:** Last three games: 15 pts, 9 reb, 4 ast, 1.7 stl, 61% FG, 71% FT. [32:39]
+- **Analysis:** Not playing badly; neither a buy low nor a sell high. [32:50]
+
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt
 Tags: minutes

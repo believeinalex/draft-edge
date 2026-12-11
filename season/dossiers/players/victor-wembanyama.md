@@ -4,11 +4,16 @@
 
 ## Current take
 
-Nov 25: Wemby returned (Spurs lost at Portland) with Fox and Harper still out; Lloyd's line was big but not his best (free throws frustrating). Elite. Season check (HTB through Nov 5): 2nd (29.0 pts, 12.4 reb, 4.5 blk). Nov 16 (Lloyd): another monster line.
+Dec 11 mailbag (Lloyd): dismissed a listener's worry that he's hurt. Nov 25: Wemby returned (Spurs lost at Portland) with Fox and Harper still out; Lloyd's line was big but not his best (free throws frustrating). Elite. Season check (HTB through Nov 5): 2nd (29.0 pts, 12.4 reb, 4.5 blk). Nov 16 (Lloyd): another monster line.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: injury, outlook
+- **Analysis:** Asked whether Wemby is hurt given low rebounds and stocks: "No... I don't think that at all." [17:09]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

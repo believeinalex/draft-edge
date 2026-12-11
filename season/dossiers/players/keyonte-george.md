@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): top 20 over two weeks; usage drop coming. Hurt Nov 8 and ruled out immediately (injury unspecified); Lloyd is worried. If he misses time, Darryn Peterson and Isaiah Collier benefit. Nov 16 (Lloyd): a poor shooting night.
+Dec 11 mailbag (Lloyd): a sell high, not a buy low. Dec 11 (Lloyd): top 20 over two weeks; usage drop coming. Hurt Nov 8 and ruled out immediately (injury unspecified); Lloyd is worried. If he misses time, Darryn Peterson and Isaiah Collier benefit. Nov 16 (Lloyd): a poor shooting night.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: trade, outlook
+- **Analysis:** Not a buy-low; he was on Lloyd's sell-high show. "He is a sell high." [19:13]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

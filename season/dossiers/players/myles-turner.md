@@ -8,6 +8,11 @@ Nov 25: 3 pts, 6 reb, 2 blk; Lloyd still thinks he's a 12-team hold. A rough sta
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: injury
+- **Reported:** Lloyd says Turner is out for about six weeks, which boosts Kel'el Ware. [31:20]
+
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt
 Tags: outlook

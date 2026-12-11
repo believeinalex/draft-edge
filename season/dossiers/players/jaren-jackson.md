@@ -8,6 +8,12 @@ Out as of Nov 4.
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: injury
+- **Analysis:** Cited as an example of Memphis's bad timelines: listed out nine weeks, back in about a week (as transcribed "Jiren Jackson"). [2:03]
+- **Analysis:** Named among the Utah absences ("Larry is out, Jiren is out, Josh Green is out") behind Sensabaugh's 30 minutes. [25:32]
+
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt
 Tags: injury

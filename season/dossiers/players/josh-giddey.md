@@ -8,6 +8,12 @@ Dec 11 (Lloyd): back; Wilson's return caps him. Nov 25: 12-11-7 with no threes, 
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: usage
+- **Analysis:** Giddey "was lost" with Wilson's high usage; expect similar when Wilson returns. [3:53]
+- **Reported:** Back today after missing one game with hamstring soreness, which erases Tre Jones's value. [17:45]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: usage, injury

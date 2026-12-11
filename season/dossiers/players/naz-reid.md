@@ -14,6 +14,11 @@ Tags: trade, shooting
 - **Speculation:** In trade rumours; reportedly interested in Miami or Los Angeles; Besperris doesn't see how that happens. [22:30]
 - **Analysis:** Still a buy low (left off the list only because covered before); won't shoot 38% forever. [22:46]
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: trade
+- **Speculation:** Lloyd heard a rumour of Sabonis being traded for Naz Reid, offered as an example of unreliable trade talk. [24:17]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: trade, usage

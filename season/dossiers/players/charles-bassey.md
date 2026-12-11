@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): started again with Draymond a late scratch (neck) and put up 14-9; Lloyd doubts lasting 12-team value but says hold while Draymond's status is unclear. Nov 25: keep rostering. For Finn: hold until Draymond's neck update; he becomes a drop candidate once Green is back.
+Dec 11 mailbag (Lloyd, if "Bass" is Bassey): holding him slightly in 12-team leagues. Dec 11 (Lloyd): started again with Draymond a late scratch (neck) and put up 14-9; Lloyd doubts lasting 12-team value but says hold while Draymond's status is unclear. Nov 25: keep rostering. For Finn: hold until Draymond's neck update; he becomes a drop candidate once Green is back.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: role, outlook
+- **Analysis:** Asked whether to hold "Bass" in a 16-team league: "At the moment, I'm holding him slightly in a 12 team league." (Transcribed "Bass"; most likely Bassey given the previous episode's Draymond-driven start, but not certain.) [20:51]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

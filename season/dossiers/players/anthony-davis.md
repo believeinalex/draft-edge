@@ -13,6 +13,11 @@ Source: sources/2026-12-11_old-man-squad.txt
 Tags: trade
 - **Speculation:** On the trade block. [16:29]
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: trade
+- **Speculation:** A listener asked about an Anthony Davis trade; Lloyd wasn't aware of one. [23:33]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: trade, outlook

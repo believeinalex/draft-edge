@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): sell high only for a top-6 return. Fine. Nov 16 (Lloyd): back with big volume.
+Dec 11 mailbag (Lloyd): sell-high candidate while RJ and Kawhi are out, but only for a top-six player. Dec 11 (Lloyd): sell high only for a top-6 return. Fine. Nov 16 (Lloyd): back with big volume.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: outlook, trade
+- **Analysis:** Unbelievable numbers that screams sell high, enabled by RJ Barrett and Kawhi Leonard being out and won't stick. Lloyd's price: a top-six player back, else keep him. [27:56]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

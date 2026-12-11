@@ -8,6 +8,11 @@ Lloyd: stream only (Oct 22, Nov 5). Nov 16 (Lloyd): stream only; very over-roste
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: minutes, outlook
+- **Analysis:** Already ~22 bench minutes; Keldon Johnson's injury adds maybe 1-2 since they share bench time. A streamable-level player. [4:36]
+
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt
 Tags: role, minutes

@@ -8,6 +8,11 @@ Dec 11 (Lloyd): boring, not great numbers. Lloyd: not top 50. (opening-week sing
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
+Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
+Tags: injury
+- **Analysis:** Cited as an example of Memphis's bad timelines: a reported grade-3 ankle sprain that saw him back in about three weeks. [1:53]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: outlook
@@ -25,4 +30,3 @@ Source: sources/2026-10-22_locked-on-fantasy-basketball.txt
 Tags: outlook
 - **Stat:** 18-5-2, 3 threes, 3 stl, poor shooting.
 - **Analysis:** With Paolo and Franz there, not enough to justify a top-50 ranking.
-
