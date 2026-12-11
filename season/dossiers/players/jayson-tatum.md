@@ -10,6 +10,11 @@ Lloyd (Nov 9): 8th overall this season. Nov 16 (Lloyd): a 30-minute blowout nigh
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: outlook
+- **Analysis:** Last week's buy low is coming around quicker than Naz Reid and Derrick White; 18th now. [5:09][53:11]
+
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt
 Tags: minutes, injury

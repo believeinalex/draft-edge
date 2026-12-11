@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): a quiet 7-point night in 30 minutes, played while sick (per Nick Nurse); his production has dipped over the last two weeks but "he's exceeded my expectations." Nov 25: top 40 over two weeks with Embiid and Jaylen Brown out. Brown is still out, which keeps his volume up. For Finn: hold and keep starting him.
+Dec 11 (Besperris): small sell high; expects top 50 with Jaylen Brown back; Besperris calls it close to even money, so no urgency for Finn. Dec 11 (Lloyd): a quiet 7-point night in 30 minutes, played while sick (per Nick Nurse); his production has dipped over the last two weeks but "he's exceeded my expectations." Nov 25: top 40 over two weeks with Embiid and Jaylen Brown out. Brown is still out, which keeps his volume up. For Finn: hold and keep starting him.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: usage, trade
+- **Stat:** 34th; usage way down but FG% up 2 points, steals up 0.2, rebounds and assists up, turnovers down. [33:04][33:17]
+- **Analysis:** Sell high, small margin: incremental gains may not stick and Jaylen Brown's return probably hurts a little. Expects a top-50 range, roughly replicating last year. Would swap for Coward, Trey Murphy, Paul George, Duren, Cam Boozer, OG Anunoby (when healthy), maybe Bane; or Mobley, Harden, Harper, Markkanen. [33:33][34:28][34:44][35:19]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

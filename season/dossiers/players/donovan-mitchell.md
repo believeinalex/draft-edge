@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: Donovan: 30-4-4, 4 stl, 2 blk; 30th on the season, 25th last two weeks. Strong.
+Dec 11 (Besperris): small buy low on FT% recovery (79.8% now). Nov 25: Donovan: 30-4-4, 4 stl, 2 blk; 30th on the season, 25th last two weeks. Strong.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: trade, shooting
+- **Stat:** 23rd; FT% at 79.8. [5:50]
+- **Analysis:** Small buy low: expects FT% back to 82-84%; one point of FT% moves him to about 19th-20th, two or three to 16th-18th ("four to six slots of value"). Targets to give: Bam Adebayo might get it done; Clingan, Dyson Daniels, McDaniels probably not; Sengun an interesting swap; a way off the injured Cade. Wouldn't swap Maxey for him. [5:58][6:38][7:02]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

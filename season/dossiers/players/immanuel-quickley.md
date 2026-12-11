@@ -10,6 +10,11 @@ Dec 11 (Lloyd): 16-7-11 in 35 minutes with RJ Barrett back; 41st over the last t
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: trade
+- **Analysis:** Would rather have Derrick White than Quickley; Quickley probably won't be had for Braun because "people love assists." [12:11][39:40]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: outlook

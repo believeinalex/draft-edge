@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): big volume (30% usage); trade noise only. Lloyd likes the role; shooting will regress. Nov 16 (Lloyd): expects efficiency to rebound; no change.
+Dec 11 (Besperris): still a buy low; trade rumours (Miami/LA) noted. Dec 11 (Lloyd): big volume (30% usage); trade noise only. Lloyd likes the role; shooting will regress. Nov 16 (Lloyd): expects efficiency to rebound; no change.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: trade, shooting
+- **Speculation:** In trade rumours; reportedly interested in Miami or Los Angeles; Besperris doesn't see how that happens. [22:30]
+- **Analysis:** Still a buy low (left off the list only because covered before); won't shoot 38% forever. [22:46]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): offence falling away without LaMelo. Nov 25: McDaniels 32-10-5 on 73% FG and 4 threes (6th last two weeks). Lloyd: sell high now, especially if Ball misses time; only for a top-20 return; maybe top 40 rest of season. Fine.
+Dec 11 (Besperris): sell high for about a round of value. Dec 11 (Lloyd): offence falling away without LaMelo. Nov 25: McDaniels 32-10-5 on 73% FG and 4 threes (6th last two weeks). Lloyd: sell high now, especially if Ball misses time; only for a top-20 return; maybe top 40 rest of season. Fine.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: trade, outlook
+- **Analysis:** Sell high (not a fade): when Edwards and LaMelo Ball return he is a third/fourth-rounder (about 36th-45th), not mid-second round. Target guys he'd rather have long term: Durant (unlikely), Duren, Paul George, Reaves, Trey Murphy, Ausar Thompson, Booker, Kyrie, Franz, Zion, Kessler, Adebayo. [28:14][29:48][30:05]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

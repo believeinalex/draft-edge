@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): 20-11-6 with a steal and a block next to the returning Giannis; "fantastic numbers." Nov 25: confident he can be top 35 rest of season, steals to come down. Besperris (Nov 19) called him a sell high. Giannis's return didn't dent him in a blowout; watch a normal game before reading anything into it. Hold.
+Dec 11 (Besperris): sell high again (as Nov 19); usage down with Giannis, slide into the 30s expected. Conflict: Lloyd still likes him (top 35 ROS). For Shut Up and Jam: worth shopping only at even money (e.g. Donovan Mitchell, Kessler) and only if the return fits the categories; no rush. Dec 11 (Lloyd): 20-11-6 with a steal and a block next to the returning Giannis; "fantastic numbers." Nov 25: confident he can be top 35 rest of season, steals to come down. Besperris (Nov 19) called him a sell high. Giannis's return didn't dent him in a blowout; watch a normal game before reading anything into it. Hold.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: usage, shooting, trade
+- **Stat:** Top-18 for about five weeks, then top 100 for a couple of weeks; last six games FT%, FG% and steals all lower. [30:52][31:08]
+- **Analysis:** Sell high: usage, rebounds and shots are down with Giannis; scoring held up by free-throw volume, so a further FT% dip hurts. Gradual slide into the 30s, not a crash. Go even money: Donovan Mitchell, Kessler, Clingan; would rather have Franz, Zion, Kyrie, Booker, Reaves, probably Ausar, Durant; prefers Bam over Trey Murphy, Edgecombe, Coward, Braun, Embiid; Paul George and Duren close calls. [31:38][32:09][32:23][32:45]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

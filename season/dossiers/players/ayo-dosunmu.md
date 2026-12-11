@@ -4,11 +4,18 @@
 
 ## Current take
 
-Lloyd: hold through the 2-game week; don't start in weekly leagues.
+Dec 11 (Besperris): sell high before Edwards returns (month or more away). Lloyd: hold through the 2-game week; don't start in weekly leagues.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: minutes, trade, injury
+- **Stat:** 54th but slumping (a Blazers game and two Clippers games). Early-season minutes with Edwards: 29, 27, 23, 26. [42:47][44:00]
+- **Reported:** Anthony Edwards still out another month to month and a half. [43:20]
+- **Analysis:** Sell high (and a buy low on the slump): biggest beneficiary of Ant's absence; maybe not better than top 100 when healthy, could end up outside it. Try for a 50-80 player, Derrick White, Garland, Lendeborg, Darryn Peterson, a stashed Caleb Wilson, Keyonte George. [43:36][44:15][45:22]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): big buy low. Fine. Nov 16 (Lloyd): sat the back-to-back.
+Dec 11 (Besperris): buy low; minutes managed and cold shooting, but already beating his ADP. Dec 11 (Lloyd): big buy low. Fine. Nov 16 (Lloyd): sat the back-to-back.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: minutes, shooting, trade
+- **Analysis:** Minutes are being held in check so he doesn't play 34-35 a night; he has been cold lately (value down 20-30% over two weeks) but is 28th against a Yahoo pre-rank of 41. Buy low: "Kyrie's got something left in the tank." Try Zion, Franz, Kessler, Adebayo, Clingan or LeBron for him. [7:34][8:37][9:00]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

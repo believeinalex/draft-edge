@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): 22-1-7 on 60% with one turnover alongside Ingram, and Lloyd still calls him "a bit of a buy low": the Ingram-overlap worry (Nov 25 usage dip) looks overdone. He had called the earlier slump an overreaction (Nov 9) and a strong buy low (Nov 5). For Shut Up and Jam: hold; don't sell low.
+Dec 11 (Besperris): buy low at 137th; turnovers (4/g) are the main fix. Dec 11 (Lloyd): 22-1-7 on 60% with one turnover alongside Ingram, and Lloyd still calls him "a bit of a buy low": the Ingram-overlap worry (Nov 25 usage dip) looks overdone. He had called the earlier slump an overreaction (Nov 9) and a strong buy low (Nov 5). For Shut Up and Jam: hold; don't sell low.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: turnovers, defense, trade
+- **Stat:** 137th; usage about the same as two seasons ago in Cleveland when he was 45th in 9-cat; the differences are about 0.6 more steals then and 2.5 turnovers vs 4 now. [18:12][18:34]
+- **Analysis:** Two categories from top 50. Expects turnovers to come down to about 3 (top 90 or better); fixing steals too would make him top 60. Banks on one of the two. Give someone ranked 80-90: Wendell Carter, Ace Bailey, Randle, Keyonte George, Ingram, Hartenstein, Podziemski, Anthony Black, Poeltl, Daniss Jenkins, Buzelis, Ja Morant, Jeremiah Fears; not Darryn Peterson. [18:50][19:35][19:52]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

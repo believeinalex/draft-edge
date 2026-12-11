@@ -2,11 +2,18 @@
 
 ## Current take
 
-Dec 11 (Lloyd): the Memphis add with Jerome out 3+ weeks. Nov 25: 16 pts, 4 ast, 2 threes on 70% in 24 min; Lloyd holds. Lloyd: add for assists.
+Dec 11 (Besperris): sell high, but maybe after a game or two of the Jerome-less run. Dec 11 (Lloyd): the Memphis add with Jerome out 3+ weeks. Nov 25: 16 pts, 4 ast, 2 threes on 70% in 24 min; Lloyd holds. Lloyd: add for assists.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: role, injury, trade, shooting
+- **Reported:** Ty Jerome out two to three weeks with a strained hamstring; Cam Boozer also out. [24:49][25:18]
+- **Stat:** 72nd while shooting about 52/50/94. [25:10][25:39]
+- **Analysis:** Sell high: 3P% should fall to mid-40s and FG% too, but he is about to start a run with Jerome out. Aim higher than a top-70 return: Dylan Harper, Markkanen, Okongwu, Porter Jr., Herro, Jarrett Allen, Bane. Maybe let him run one or two games then sell. [25:48][26:27][49:42]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): has come back to earth (1 stl, 40% FG in a blowout); "more of the guy I ignored in all drafts" than the early-season version, but hold for now. Season check (HTB through Nov 5): 59th on big minutes. For Finn: hold, but he moves toward the fringe if the minutes or steals slip.
+Dec 11 (Besperris): sell high; steals eroding, expects a bigger fall than Edgecombe or Coward. Both hosts now see him cooling; for Finn, he is the likeliest sell candidate of the two Besperris names. Both hosts now see him cooling; for Finn, he is the likeliest sell candidate of the two Besperris names. Dec 11 (Lloyd): has come back to earth (1 stl, 40% FG in a blowout); "more of the guy I ignored in all drafts" than the early-season version, but hold for now. Season check (HTB through Nov 5): 59th on big minutes. For Finn: hold, but he moves toward the fringe if the minutes or steals slip.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: defense, trade
+- **Stat:** 36th; 1.8 steals per game over 20 games, but one steal in the last three and one in each of the three before. [37:35][39:12]
+- **Analysis:** The one in this tier he thinks "still falls pretty far": quiet erosion of steals. Sell for a 50-65 guy without a big name: Diabate, Davion Mitchell, Jalen Smith, Kyshawn George, Okongwu, Alexander-Walker, Sharpe, maybe Herro or Jarrett Allen; Quickley probably won't work. [37:51][38:45][39:24][39:40]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

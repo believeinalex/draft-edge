@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): first round maybe, not top 7. Nov 25: Shai 32-3-5, 5/7 FT, 2 blk; 26th. Lloyd: a bit of a buy low but unlikely to land him for a top 20 player. Elite volume. Nov 16 (Lloyd): 22nd; a buy-low. Besperris (Nov 19): a buy low; expects top-5 by January as his twos and free throws recover.
+Dec 11 (Besperris): buy low again; expects top 6 or better as one of FG%, FT% or steals recovers. Dec 11 (Lloyd): first round maybe, not top 7. Nov 25: Shai 32-3-5, 5/7 FT, 2 blk; 26th. Lloyd: a bit of a buy low but unlikely to land him for a top 20 player. Elite volume. Nov 16 (Lloyd): 22nd; a buy-low. Besperris (Nov 19): a buy low; expects top-5 by January as his twos and free throws recover.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: trade, shooting, outlook
+- **Stat:** 12th-13th on the board; past seasons ran about 5 points higher in FG%, 4-5 points higher in FT% and half a steal or more higher. [2:41][2:58]
+- **Analysis:** Buy low: if one of the three comes back he is about 10th, two gets him to 7th-8th, all three puts him top 3-4 with Wembanyama, Jokic and Doncic. Try to turn a 5-20 pick (Barnes, Haliburton, Murray, Davis, even Tatum at 18th) into him. [3:15][4:45][5:09]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

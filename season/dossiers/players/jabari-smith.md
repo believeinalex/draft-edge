@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: 13-4, 2 threes, 2 blk; 141st last two weeks, 88th season; Lloyd expects further drop. Lloyd: expected regression came. Nov 16 (Lloyd): regression arrived, as predicted. Besperris (Nov 19): still a sell high for a top-60 return; 197th over the last week.
+Dec 11 (Besperris): still a sell high; percentages should slide him into the 60s. Nov 25: 13-4, 2 threes, 2 blk; 141st last two weeks, 88th season; Lloyd expects further drop. Lloyd: expected regression came. Nov 16 (Lloyd): regression arrived, as predicted. Besperris (Nov 19): still a sell high for a top-60 return; 197th over the last week.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: shooting, trade
+- **Stat:** 40th in 9-cat; scoring same as last year on higher efficiency with fewer shots and about 2.5 fewer minutes. [40:08][40:56]
+- **Analysis:** Sell high: expects slow shooting weeks dropping him into the 60s. Same tier as Braun: Porter Jr., Sharpe, Kyshawn George, Jarrett Allen, Bane, Diabate, Alexander-Walker. [41:30][42:15]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

@@ -8,6 +8,11 @@ Nov 25: still out for San Antonio. Lloyd is bullish. Nov 16 (Lloyd): well above 
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: injury
+- **Reported:** Turned an ankle in the NBA Cup semifinal; questionable for the Cup final. Besperris: he heals very quickly. [47:28]
+
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt
 Tags: injury

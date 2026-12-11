@@ -8,6 +8,11 @@ Dec 11 (Lloyd): stud with bad games mixed in. Nov 25: 13-14 with 2 blk in 20+ mi
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
 
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: trade
+- **Analysis:** Still stands by last week's sell high: during this six-week run, sell for a reliable top 35-40, third-round type, not an Edgecombe. [52:29][52:42]
+
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
 Tags: minutes, outlook

@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): usage back up; watch if it sticks. Nov 25: Durant's usage didn't stay high (23 usage, 37 FP, 20-10). Lloyd still sees a buy low. Lloyd: fine; wants more shots. Nov 16 (Lloyd): 27th, fine.
+Dec 11 (Besperris): small buy low; usage (13 FGA) should rise when Houston hits adversity. Dec 11 (Lloyd): usage back up; watch if it sticks. Nov 25: Durant's usage didn't stay high (23 usage, 37 FP, 20-10). Lloyd still sees a buy low. Lloyd: fine; wants more shots. Nov 16 (Lloyd): 27th, fine.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: usage, trade
+- **Analysis:** Usage way down: Houston is healthy, VanVleet gets everyone involved, so fewer late-clock bailouts; 13 shots a game vs 16-19 before. Expects adversity or an injury to push it back up. Buy low for someone half to two-thirds of a round ahead (Paul George, Reaves, Trey Murphy, Ausar Thompson); would take KD over LeBron, Booker, Kyrie, Zion, Franz, Kessler, Adebayo, Dyson Daniels, McDaniels. [9:21][10:09][10:38][10:58]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

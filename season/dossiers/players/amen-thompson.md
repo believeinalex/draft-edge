@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): only 27 minutes (12-8, 2 stl, 1 ast); "frustrated and confused." The minutes drop (about five fewer than last season, with VanVleet back) is the problem. Nov 25 had been better (36 min, 18-10-4). Besperris (Nov 19) expected a 40-50 finish. For Finn: still his biggest underperformer against projection. Hold rather than sell at the bottom, but stop expecting the draft-day ranking while VanVleet is healthy.
+Dec 11 (Besperris): doesn't expect him to reach the top 30; listed as an 80-90 range player. Dec 11 (Lloyd): only 27 minutes (12-8, 2 stl, 1 ast); "frustrated and confused." The minutes drop (about five fewer than last season, with VanVleet back) is the problem. Nov 25 had been better (36 min, 18-10-4). Besperris (Nov 19) expected a 40-50 finish. For Finn: still his biggest underperformer against projection. Hold rather than sell at the bottom, but stop expecting the draft-day ranking while VanVleet is healthy.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: role, trade
+- **Analysis:** No longer the point guard with VanVleet in. "A buy low, but also a sell" because people still believe he gets into the 30s, which Besperris "very much" does not. Listed as an 80-90 range piece to trade for Garland. [10:01][20:08]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Improving after a slow start. Nov 16 (Lloyd): solid. Besperris (Nov 19): try to turn him into Brandon Miller even though it is a sell low.
+Dec 11 (Besperris): still a buy low, smaller margin; now low 80s. Improving after a slow start. Nov 16 (Lloyd): solid. Besperris (Nov 19): try to turn him into Brandon Miller even though it is a sell low.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: trade, outlook
+- **Analysis:** Margin smaller; up into the low 80s after sitting just outside the top 100. Cup final may bring some dead legs. Flip someone ranked 65th or later who is stuck there: Quickley, Siakam, Jaylen Brown, Randle, Ingram; Ayo Dosunmu and Jalen Smith probably won't get it done. [11:33][12:04][13:05]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: trade

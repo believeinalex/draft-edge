@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): big bounce back. Nov 25: 15-8, 3 stl, 1 blk but usage has fallen way off; Curry returning may help. Besperris (Nov 19): buy low after a three-game slump; expects another hot run even before Curry returns.
+Dec 11 (Besperris): buy low; rookie wall, expects top 75 eventually. Dec 11 (Lloyd): big bounce back. Nov 25: 15-8, 3 stl, 1 blk but usage has fallen way off; Curry returning may help. Besperris (Nov 19): buy low after a three-game slump; expects another hot run even before Curry returns.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: usage, trade, outlook
+- **Stat:** 113th; 156th over the last five games, mainly bad percentages and turnovers; rebounds down from 12-13 to 8-9. [13:32][15:01]
+- **Analysis:** Rookie wall plus the loss of the Curry effect; something (Christmas break) should snap him out. Expects a top-75 finish. Still costly because of buzz: try Podziemski, Hartenstein, Ingram, or Randle in 9-cat; "be modest." [14:13][15:09][16:07]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

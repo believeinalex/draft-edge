@@ -2,11 +2,18 @@
 
 ## Current take
 
-Dec 11 (Lloyd): not a 12-team player; stash for a Davis injury/trade. Lloyd is bearish (Oct 22, Nov 5). Nov 16 (Lloyd): more positive than before, but not full faith.
+Dec 11 (Besperris): buy low as an Anthony Davis trade play; pay only fringe pieces. Dec 11 (Lloyd): not a 12-team player; stash for a Davis injury/trade. Lloyd is bearish (Oct 22, Nov 5). Nov 16 (Lloyd): more positive than before, but not full faith.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: minutes, trade
+- **Stat:** About 24 minutes a game over the last couple of weeks with no blocks; 29 minutes vs Miami but did nothing with them. [16:37][17:01]
+- **Speculation:** Anthony Davis is on the trade block; if he moves, Sarr "rocket boosts forward." New coach hasn't changed much. [16:29]
+- **Analysis:** Buy low at a low-water mark, but only with "doesn't matter" pieces: PJ Washington, Toumani Camara, Klay Thompson, Oubre, Tari Eason, Hachimura, Derik Queen, Peyton Watson. [17:20][17:52]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

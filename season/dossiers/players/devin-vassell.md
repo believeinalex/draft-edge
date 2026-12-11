@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: not 12-team. Nov 16 (Lloyd): drop in 10-team leagues.
+Dec 11 (Besperris): sell high; steals and FT% unsustainable. Lloyd: not 12-team. Nov 16 (Lloyd): drop in 10-team leagues.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
+Source: sources/2026-12-11_old-man-squad.txt
+Tags: defense, shooting, role, trade
+- **Stat:** 90% FT (career 79-82%) and 1.7 steals (never above 1.3 in a season); usage, points, threes, rebounds and FG% down; minutes the same. [46:18][46:47][47:01]
+- **Analysis:** Sell high: at 1.1 steals he would be about 90th instead of top 45. Spurs injuries (Harper, Keldon Johnson) keep him starting with about 10 shots, buying time. Aim for 50-60 range players. [47:56][48:44][49:13]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt
