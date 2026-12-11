@@ -59,7 +59,8 @@ const draftTeams = retro.teams.map((t) => ({ team: norm(t.team), paid: t.paid, e
 const draftPicks = retro.picks.map((r) => ({ team: norm(r.draftedBy), owner: norm(r.owner), player: r.name, paid: r.paid, earned: r.earned, earnedVol: r.earnedVol, gp: r.gp }));
 const draftBrackets = retro.brackets;
 const draftAges = retro.ageGroups ? retro.ageGroups.map((g) => ({ ...g })) : null;
-const data = { standings, periods, odds, trades, players, projection, draftTeams, draftPicks, draftBrackets, draftAges };
+const draftYears = retro.yearGroups ? retro.yearGroups.map((g) => ({ ...g })) : null;
+const data = { standings, periods, odds, trades, players, projection, draftTeams, draftPicks, draftBrackets, draftAges, draftYears };
 
 const STATS_ASOF = JSON.parse(fs.readFileSync(path.join(ROOT, 'stats/latest.json'))).asOf;
 const sub = { STATS_ASOF: fmtShort(STATS_ASOF), ASOF: fmtLong(latest), ASOF_SHORT: fmtShort(latest), FIRST: fmtShort(dates[0]), ODDS_FIRST: odds.length ? fmtShort(odds[0].date) : 'the first run', NSNAPS: String(dates.length), CHECKPOINTS: CK.map(fmtShort).join(', ').replace(/, ([^,]*)$/, ' and $1') };

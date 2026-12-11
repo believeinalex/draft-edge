@@ -87,11 +87,10 @@ function groupStats(label, xs) {
 }
 
 const SEASON_AGE_DATE = '2027-02-01';
-function loadAges() {
+function loadBio() {
   const f = path.join(__dirname, 'player_ages.json');
   if (!fs.existsSync(f)) return null;
-  const { players } = JSON.parse(fs.readFileSync(f, 'utf8'));
-  return Object.fromEntries(Object.entries(players).map(([k, v]) => [k, v.dob]));
+  return JSON.parse(fs.readFileSync(f, 'utf8')).players;
 }
 function ageOn(dob, onIso) {
   if (!dob) return null;
@@ -115,16 +114,25 @@ function draftRetro(league, stats) {
   }).sort((a, b) => b.surplusVol - a.surplusVol);
   const brackets = [[50, Infinity, '$50+'], [30, 49, '$30-49'], [15, 29, '$15-29'], [5, 14, '$5-14'], [0, 4, '$1-4']]
     .map(([lo, hi, label]) => groupStats(label, picks.filter((r) => r.paid >= lo && r.paid <= hi)));
-  // Age groups need season/player_ages.json (npm run ages); age is NBA season age, on Feb 1, 2027.
-  const ages = loadAges();
-  let ageGroups = null;
-  if (ages) {
-    for (const r of picks) r.age = ageOn(ages[normName(r.name)], SEASON_AGE_DATE);
-    ageGroups = [[0, 23, '23 and under'], [24, 29, '24-29'], [30, Infinity, '30+']]
-      .map(([lo, hi, label]) => groupStats(label, picks.filter((r) => r.age != null && r.age >= lo && r.age <= hi)));
-    ageGroups.missing = picks.filter((r) => r.age == null).map((r) => r.name);
+  // Age and year-in-NBA groups need season/player_ages.json (npm run ages). Age is NBA season age,
+  // on Feb 1, 2027. Year in NBA is ESPN's experience count, where 0 means a rookie (year 1).
+  const bio = loadBio();
+  let ageGroups = null, yearGroups = null;
+  if (bio) {
+    for (const r of picks) {
+      const b = bio[normName(r.name)] || {};
+      r.age = ageOn(b.dob, SEASON_AGE_DATE);
+      r.nbaYear = b.exp == null ? null : Math.max(1, b.exp);
+    }
+    const groups = (key, defs) => {
+      const gs = defs.map(([lo, hi, label]) => groupStats(label, picks.filter((r) => r[key] != null && r[key] >= lo && r[key] <= hi)));
+      gs.missing = picks.filter((r) => r[key] == null).map((r) => r.name);
+      return gs;
+    };
+    ageGroups = groups('age', [[0, 23, '23 and under'], [24, 29, '24-29'], [30, Infinity, '30+']]);
+    yearGroups = groups('nbaYear', [[1, 1, 'Rookies'], [2, 3, 'Years 2-3'], [4, 6, 'Years 4-6'], [7, 9, 'Years 7-9'], [10, Infinity, 'Year 10+']]);
   }
-  return { picks, teams, brackets, ageGroups };
+  return { picks, teams, brackets, ageGroups, yearGroups };
 }
 
 function fmtLine(p) {
@@ -165,11 +173,13 @@ function main() {
     console.log('   Group            Picks   Paid  Earned  Per $1   Net  Per pick  Paid off  Earned $0  Median  Net w/o best pick');
     for (const g of gs) console.log(`   ${g.label.padEnd(16)} ${String(g.n).padStart(5)} ${('$' + g.paid).padStart(6)} ${('$' + g.earned).padStart(7)} ${pct(g.rate).padStart(7)} ${sg(g.net).padStart(5)} ${sg(+g.perPick.toFixed(1)).padStart(9)} ${(g.hits + '/' + g.n).padStart(9)} ${String(g.zeros).padStart(10)} ${('$' + g.medianEarned).padStart(7)}  ${sg(g.netWithoutBest)}${g.best ? ` (best: ${g.best.name} $${g.best.paid}->$${g.best.earnedVol})` : ''}`);
   };
-  const { ageGroups } = draftRetro(league, stats);
+  const { ageGroups, yearGroups } = draftRetro(league, stats);
   groupTable('By price paid (volume $):', brackets);
   if (ageGroups) {
     groupTable(`By age on ${SEASON_AGE_DATE}:`, ageGroups);
     if (ageGroups.missing.length) console.log(`No birthdate: ${ageGroups.missing.join(', ')}`);
+    groupTable('By year in the NBA (rookies = year 1):', yearGroups);
+    if (yearGroups.missing.length) console.log(`No NBA experience: ${yearGroups.missing.join(', ')}`);
   } else console.log('\nBy age: no season/player_ages.json yet (npm run ages).');
   const pickups = rows.filter(r => !r.draftedBy).sort((a, b) => b.earned - a.earned);
   if (pickups.length) show('Post-draft pickups:', pickups);

@@ -8,7 +8,7 @@
   const AXIS = 'var(--cds-chart-axis)';
   const NEG = '#d4622b';
   const POS = '#2b7fc4';
-  const DEFAULTS = { team: 'Shut Up and Jam Gaiden', compare: 'Finn will turn Bert into bacon', period: '2026-11-17', metric: 'topThird', view: 'rank' };
+  const DEFAULTS = { team: 'Shut Up and Jam Gaiden', compare: 'Finn will turn Bert into bacon', period: '2026-11-17', metric: 'topThird', view: 'rank', cohort: 'years' };
 
   const rows = (id) => {
     const g = dash.data(id);
@@ -16,7 +16,7 @@
   };
   const P = () => {
     const p = dash.params() || {};
-    return { team: p.team || DEFAULTS.team, compare: p.compare == null ? DEFAULTS.compare : p.compare, period: p.period || DEFAULTS.period, metric: p.metric || DEFAULTS.metric, view: p.view || DEFAULTS.view };
+    return { team: p.team || DEFAULTS.team, compare: p.compare == null ? DEFAULTS.compare : p.compare, period: p.period || DEFAULTS.period, metric: p.metric || DEFAULTS.metric, view: p.view || DEFAULTS.view, cohort: p.cohort || DEFAULTS.cohort };
   };
   const col = (i) => (dash.colors && dash.colors.length ? dash.colors[i % dash.colors.length] : '#2b7fc4');
   const trunc = (s, n) => { const a = Array.from(s); return a.length > n ? a.slice(0, Math.max(1, n - 1)).join('') + '…' : s; };
@@ -110,6 +110,11 @@
   dash.draw('metric', (sel) => {
     optionsFor(sel, [['topThird', 'Top five finish'], ['top3', 'Top three finish'], ['first', 'First place']], P().metric);
     sel.onchange = () => dash.setParams({ metric: sel.value });
+  });
+
+  dash.draw('cohort', (sel) => {
+    optionsFor(sel, [['years', 'Year in the NBA'], ['age', 'Age']], P().cohort);
+    sel.onchange = () => dash.setParams({ cohort: sel.value });
   });
 
   dash.draw('view', (sel) => {
@@ -580,8 +585,10 @@
   });
 
   dash.draw('draftages', (el) => {
-    const D = rows('draftAges'); if (!D) { placeholder(el); el.textContent = 'No birthdates loaded yet (npm run ages).'; return; }
-    groupBars(el, D, 'age on Feb 1, 2027', 'Bar chart of dollars earned per dollar paid, by player age');
+    const byYears = P().cohort !== 'age';
+    const D = rows(byYears ? 'draftYears' : 'draftAges'); if (!D) { placeholder(el); el.textContent = 'No player bios loaded yet (npm run ages).'; return; }
+    groupBars(el, D, byYears ? 'year in the NBA, rookies = year 1' : 'age on Feb 1, 2027',
+      'Bar chart of dollars earned per dollar paid, by ' + (byYears ? 'year in the NBA' : 'player age'));
   });
 
   // ---------- radar

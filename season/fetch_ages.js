@@ -3,9 +3,11 @@ const path = require('path');
 const { normName } = require('../engine.js');
 
 /**
- * Birthdates for every NBA player from ESPN team rosters, saved to season/player_ages.json as
- * { asOf, source, players: { "<normalized name>": { name, dob } } }. Used by the draft retro's
- * age groups (season/value_report.js). Existing entries are kept, so a player who has since been
+ * Birthdates and NBA experience for every NBA player from ESPN team rosters, saved to
+ * season/player_ages.json as { asOf, source, players: { "<normalized name>": { name, dob, exp } } }.
+ * exp is ESPN's experience.years: the player's season number in the NBA this season, except that
+ * ESPN shows rookies as 0 (in 2026-27 every drafted 2026 rookie had 0 and nobody had 1).
+ * Used by the draft retro's age and year-in-NBA groups (season/value_report.js). Existing entries are kept, so a player who has since been
  * waived keeps his birthdate. Run once a season, or again if drafted players show up as missing.
  *
  * Usage: npm run ages
@@ -38,7 +40,8 @@ async function main() {
     const athletes = (roster.athletes || []).flatMap(a => (a.items ? a.items : [a]));
     for (const a of athletes) {
       if (!a.displayName || !a.dateOfBirth) continue;
-      players[normName(a.displayName)] = { name: a.displayName, dob: a.dateOfBirth.slice(0, 10) };
+      const exp = a.experience && Number.isFinite(a.experience.years) ? a.experience.years : null;
+      players[normName(a.displayName)] = { name: a.displayName, dob: a.dateOfBirth.slice(0, 10), exp };
       found++;
     }
   }
@@ -46,7 +49,7 @@ async function main() {
   fs.writeFileSync(OUT, JSON.stringify({ asOf: new Date().toISOString().slice(0, 10), source: 'ESPN team rosters', players: sorted }, null, 2) + '\n');
   const league = require(path.join(__dirname, 'league.json'));
   const missing = league.draft.filter(d => !sorted[normName(d.name)]).map(d => d.name);
-  console.log(`Saved ${Object.keys(sorted).length} birthdates (${found} from ${teams.length} rosters) to season/player_ages.json.`);
+  console.log(`Saved ${Object.keys(sorted).length} birthdates and NBA experience (${found} from ${teams.length} rosters) to season/player_ages.json.`);
   if (missing.length) console.log(`Drafted players with no birthdate (left out of the age groups): ${missing.join(', ')}`);
 }
 
