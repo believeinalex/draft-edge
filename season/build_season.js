@@ -250,7 +250,8 @@ function attachLineups(teams, snapshot) {
     const fullName = name => {
       const m = name.match(/^([A-Za-z])\.\s+(.+)$/);
       if (!m) return name;
-      const hit = t.roster.find(r => {
+      // also check players moved off since the lineup was saved (a just-dropped starter)
+      const hit = [...t.roster, ...(t.moveLog || [])].find(r => {
         const n = normName(r.name);
         return n.startsWith(m[1].toLowerCase()) && n.endsWith(' ' + normName(m[2]));
       });

@@ -2183,6 +2183,128 @@
         }
       ],
       "drop": []
+    },
+    {
+      "date": "2026-12-05 19:48",
+      "type": "add_drop",
+      "team": "Finn will turn Bert into bacon",
+      "add": [],
+      "drop": [
+        {
+          "name": "Sandro Mamukelashvili",
+          "nbaTeam": "LAL",
+          "pos": [
+            "PF",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07 07:28",
+      "type": "add_drop",
+      "team": "Fishy Achilles",
+      "add": [],
+      "drop": [
+        {
+          "name": "Ja'Kobe Walter",
+          "nbaTeam": "TOR",
+          "pos": [
+            "PG",
+            "SG"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07 10:53",
+      "type": "add_drop",
+      "team": "Herb's Astonishing Team",
+      "add": [],
+      "drop": [
+        {
+          "name": "Scotty Pippen Jr.",
+          "nbaTeam": "MEM",
+          "pos": [
+            "PG"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07 10:55",
+      "type": "add_drop",
+      "team": "Herb's Astonishing Team",
+      "add": [
+        {
+          "name": "Buddy Hield",
+          "nbaTeam": "CHI",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": []
+    },
+    {
+      "date": "2026-12-13 09:00",
+      "type": "add_drop",
+      "team": "Super Maru",
+      "add": [],
+      "drop": [
+        {
+          "name": "Nolan Traore",
+          "nbaTeam": "BKN",
+          "pos": [
+            "PG"
+          ],
+          "status": "O"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13 09:14",
+      "type": "add_drop",
+      "team": "Super Maru",
+      "add": [
+        {
+          "name": "Kelly Oubre Jr.",
+          "nbaTeam": "IND",
+          "pos": [
+            "SF",
+            "PF"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": []
+    },
+    {
+      "date": "2026-12-14 13:53",
+      "type": "add_drop",
+      "team": "Billy Hoyle's Boy-les",
+      "add": [
+        {
+          "name": "Danny Wolf",
+          "nbaTeam": "BKN",
+          "pos": [
+            "PF",
+            "C"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": [
+        {
+          "name": "Yanic Konan Niederhäuser",
+          "nbaTeam": "LAC",
+          "pos": [
+            "C"
+          ]
+        }
+      ]
     }
   ]
 }
