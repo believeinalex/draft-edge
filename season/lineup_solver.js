@@ -21,7 +21,7 @@
  *   it values long chases (a 3PM deficit) that a one-week race can't close. Both scores are always shown.
  * - Search: every legal 9-player subset of the roster (a few hundred to a few thousand), exhaustively.
  *
- * Usage: node season/lineup_solver.js [--team Finn] [--week YYYY-MM-DD] [--top 5] [--blend] [--json] [--swap "In:Out" ...] [--field] [--standings] [--bench "Name" ...] [--proj sheet.csv] [--objective roto|sgp]
+ * Usage: node season/lineup_solver.js [--team Finn] [--week YYYY-MM-DD] [--top 5] [--blend] [--json] [--swap "In:Out" ...] [--field] [--standings] [--bench "Name" ...] [--proj sheet.csv] [--objective roto|sgp] [--play "Name" ...]
  *   --field: solve every other team's lineup too (max expected roto against the league, two passes) instead of best-nine-by-value.
  *   --standings: print projected end-of-week standings with every team's lineup.
  * Default teams: both managed teams. Default week: the week starting today if today is Monday, else next Monday.
@@ -205,10 +205,13 @@ function main() {
   const injFile = datedFiles(path.join(__dirname, 'injuries')).pop();
   const injBy = new Map(injFile ? readJson(injFile).players.map(p => [normName(p.name), p.status]) : []);
   const newsFile = datedFiles(path.join(__dirname, 'news')).pop();
-  const retBy = new Map();
-  if (newsFile) for (const i of readJson(newsFile).injuries || []) if (i.returnDate) retBy.set(normName(i.name), i.returnDate.slice(0, 10));
+  // ESPN's placeholder dates (on or before the digest's day) are dropped: those players stay out
+  const retBy = newsFile ? require('./fetch_news.js').returnDates(readJson(newsFile), normName) : new Map();
+  // --play "Name" (repeatable): count an out player as back (0.7 of each game) when you know he's returning
+  const playing = args.map((a, i) => a === '--play' ? args[i + 1] : null).filter(Boolean).map(x => x.toLowerCase());
   const weight = (name, d) => {
     const k = normName(name);
+    if (playing.some(p => name.toLowerCase().includes(p)) && (PLAY_WEIGHT[injBy.get(k)] ?? 1) === 0) return 0.7;
     const w = PLAY_WEIGHT[injBy.get(k)] ?? 1;
     return w === 0 && retBy.has(k) && d >= retBy.get(k) ? 0.7 : w;
   };
@@ -375,7 +378,8 @@ function main() {
     const line = c => `${c.rate.pts.toFixed(1)}p ${c.rate.treb.toFixed(1)}r ${c.rate.ast.toFixed(1)}a ${c.rate.stl.toFixed(1)}s ${c.rate.blk.toFixed(1)}b ${c.rate.tpm.toFixed(1)} 3s`;
     for (const sl of SLOTS) if (slots[sl]) md.push(`| ${sl} | ${slots[sl].name} | ${slots[sl].games.toFixed(1)}${slots[sl].games < slots[sl].sched ? ` of ${slots[sl].sched}` : ''} | ${line(slots[sl])} |`);
     for (const c of slots.Util) md.push(`| Util | ${c.name} | ${c.games.toFixed(1)}${c.games < c.sched ? ` of ${c.sched}` : ''} | ${line(c)} |`);
-    md.push('', `Bench: ${bench.map(c => `${c.name} (${c.games.toFixed(1)}${c.games < c.sched ? ` of ${c.sched}` : ''} g)`).join(', ') || 'none'}.`, '');
+    const why = c => { const k = normName(c.name), st = injBy.get(k); return c.benchedByUser ? ', --bench' : st && PLAY_WEIGHT[st] === 0 ? `, ${st}${retBy.has(k) ? ` until ${retBy.get(k)}` : ', no return date'}` : ''; };
+    md.push('', `Bench: ${bench.map(c => `${c.name} (${c.games.toFixed(1)}${c.games < c.sched ? ` of ${c.sched}` : ''} g${why(c)})`).join(', ') || 'none'}.`, '');
     md.push(`Expected category points: ${CATS.map(c => `${c} ${best.cats[c].toFixed(1)}`).join(', ')}.`, '');
     md.push(`SGP gained this week: ${CATS.map(c => `${c} ${fmtSgp(best.sgpCats[c])}`).join(', ')}.`, '');
     // Swap table: best single change for each bench player (by the chosen objective)

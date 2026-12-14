@@ -216,4 +216,18 @@ if (require.main === module) {
   });
 }
 
-module.exports = { canonTeam, parseInjuries, parseArticles, diffInjuries, brief };
+/**
+ * Expected-return dates worth believing: normalised name -> YYYY-MM-DD. ESPN fills in the digest's own
+ * day (or an earlier one) when there is no timeline, so a date on or before the digest date is dropped:
+ * the player stays out until a later digest gives a real date or his status clears.
+ */
+function returnDates(news, normName) {
+  const out = new Map();
+  for (const i of (news && news.injuries) || []) {
+    const d = i.returnDate && i.returnDate.slice(0, 10);
+    if (d && !(news.asOf && d <= news.asOf)) out.set(normName(i.name), d);
+  }
+  return out;
+}
+
+module.exports = { returnDates, canonTeam, parseInjuries, parseArticles, diffInjuries, brief };

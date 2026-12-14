@@ -384,7 +384,7 @@ async function main() {
     const retDate = new Map();
     if (newsFiles.length) {
       const nj = readJson(newsFiles[newsFiles.length - 1]);
-      for (const i of nj.injuries || []) if (i.returnDate) retDate.set(normName(i.name), i.returnDate.slice(0, 10));
+      for (const [k, d] of require('./fetch_news.js').returnDates(nj, normName)) retDate.set(k, d);
       if (nj.asOf < today) warn.push(`Expected-return dates come from the ${nj.asOf} news digest.`);
     }
     // Share of a game expected on day d: injury weight, but an out player counts at 0.7 from his ESPN return date
@@ -513,8 +513,7 @@ async function main() {
     try {
       const { schedule, source } = await fetchSchedule(today);
       const news = datedFiles(path.join(__dirname, 'news'));
-      const returns = new Map();
-      if (news.length) for (const i of readJson(news[news.length - 1]).injuries || []) if (i.returnDate) returns.set(normName(i.name), i.returnDate.slice(0, 10));
+      const returns = news.length ? require('./fetch_news.js').returnDates(readJson(news[news.length - 1]), normName) : new Map();
       const left = movesLeft(league, readJson(path.join(__dirname, 'transactions.json')).transactions);
       const res = simulateSeason({
         N: simN, today, schedule, players: PLAYERS, stats: cur.players, score,

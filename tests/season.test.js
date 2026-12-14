@@ -465,6 +465,15 @@ test('lineup solver: SGP denominators and gains', () => {
   assert.ok(Math.abs(g.tpm - 2) < 1e-9 && Math.abs(g.fgPct - 2) < 1e-6 && Math.abs(g.total - 16) < 1e-6);
 });
 
+test('returnDates drops ESPN placeholder dates on or before the digest day', () => {
+  const { returnDates } = require('../season/fetch_news.js');
+  const id = x => x.toLowerCase();
+  const r = returnDates({ asOf: '2026-12-14', injuries: [
+    { name: 'Paul Reed', returnDate: '2026-12-14' }, { name: 'Old', returnDate: '2026-12-10T00:00Z' },
+    { name: 'Luka Doncic', returnDate: '2026-12-16' }, { name: 'None', returnDate: null }] }, id);
+  assert.deepEqual([...r], [['luka doncic', '2026-12-16']]);
+});
+
 test('countsForStats excludes only the NBA Cup championship game', () => {
   const { countsForStats } = require('../season/boxscores.js');
   const ev = (abbr, headline) => ({ competitions: [{ type: { abbreviation: abbr }, notes: headline ? [{ type: 'event', headline }] : [] }] });
