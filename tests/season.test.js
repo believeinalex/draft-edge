@@ -451,6 +451,20 @@ test('lineup solver: positions, normal CDF and expected roto points', () => {
   assert.ok(Math.abs(r.get('B').total - 12) < 1e-4, 'two tied teams split: 1.5 each per category');
 });
 
+test('lineup solver: SGP denominators and gains', () => {
+  const { sgpDenominators, sgpGain } = require('../season/lineup_solver.js');
+  const C = ['fgPct', 'ftPct', 'tpm', 'pts', 'treb', 'ast', 'stl', 'blk'];
+  // 15 teams evenly spaced 10 apart (pcts 0.002 apart), plus outliers at the ends that are ignored
+  const teams = [...Array(15).keys()].map(i => Object.fromEntries(C.map(c => [c, c.endsWith('Pct') ? 0.45 + 0.002 * i : 100 + 10 * i])));
+  teams[14] = Object.fromEntries(C.map(c => [c, c.endsWith('Pct') ? 0.9 : 1000]));
+  const d = sgpDenominators(teams);
+  assert.ok(Math.abs(d.tpm - 10) < 1e-9 && Math.abs(d.fgPct - 0.002) < 1e-9);
+  const dist = Object.fromEntries(C.map(c => [c, { mean: c.endsWith('Pct') ? 0.454 : 120, sd: 1 }]));
+  const base = Object.fromEntries(C.map(c => [c, c.endsWith('Pct') ? 0.45 : 100]));
+  const g = sgpGain(dist, base, d);
+  assert.ok(Math.abs(g.tpm - 2) < 1e-9 && Math.abs(g.fgPct - 2) < 1e-6 && Math.abs(g.total - 16) < 1e-6);
+});
+
 test('countsForStats excludes only the NBA Cup championship game', () => {
   const { countsForStats } = require('../season/boxscores.js');
   const ev = (abbr, headline) => ({ competitions: [{ type: { abbreviation: abbr }, notes: headline ? [{ type: 'event', headline }] : [] }] });

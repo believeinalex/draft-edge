@@ -14,9 +14,14 @@
  * - Objective: expected roto points = sum over categories of 1 + sum over rivals P(beat rival), using a
  *   normal approximation of each team's week-end total (game-to-game variance, injury uncertainty and
  *   shooting luck). This is smooth, so near-ties count for half a point instead of flipping whole ranks.
+ * - Alternative objective (--objective sgp): standings gain points. Each category's "one place" amount
+ *   is the slope of the league's totals against rank (middle 13 teams, so outliers don't stretch it);
+ *   a lineup scores its expected gain in every category divided by that amount (for FG% and FT%, the
+ *   change in the team's percentage, so attempts weigh in). Linear, so it ignores where rivals sit:
+ *   it values long chases (a 3PM deficit) that a one-week race can't close. Both scores are always shown.
  * - Search: every legal 9-player subset of the roster (a few hundred to a few thousand), exhaustively.
  *
- * Usage: node season/lineup_solver.js [--team Finn] [--week YYYY-MM-DD] [--top 5] [--blend] [--json] [--swap "In:Out" ...] [--field] [--standings] [--bench "Name" ...] [--proj sheet.csv]
+ * Usage: node season/lineup_solver.js [--team Finn] [--week YYYY-MM-DD] [--top 5] [--blend] [--json] [--swap "In:Out" ...] [--field] [--standings] [--bench "Name" ...] [--proj sheet.csv] [--objective roto|sgp]
  *   --field: solve every other team's lineup too (max expected roto against the league, two passes) instead of best-nine-by-value.
  *   --standings: print projected end-of-week standings with every team's lineup.
  * Default teams: both managed teams. Default week: the week starting today if today is Monday, else next Monday.
@@ -113,6 +118,34 @@ function expectedRoto(dist) {
   return out;
 }
 
+/**
+ * Standings gain points denominators: how much of each category moves a team one place, from the
+ * least-squares slope of the sorted totals against rank, leaving out the top and bottom team.
+ * totals: array of {cat: value}. Returns {cat: amount per place} (positive).
+ */
+function sgpDenominators(totals) {
+  const out = {};
+  for (const c of CATS) {
+    const v = totals.map(t => t[c]).filter(x => Number.isFinite(x)).sort((a, b) => b - a);
+    const xs = v.length > 4 ? v.slice(1, -1) : v;
+    const m = xs.length, xb = (m - 1) / 2, yb = xs.reduce((a, b) => a + b, 0) / (m || 1);
+    let sxy = 0, sxx = 0;
+    xs.forEach((y, i) => { sxy += (i - xb) * (y - yb); sxx += (i - xb) ** 2; });
+    out[c] = Math.max(-sxy / (sxx || 1), 1e-9);
+  }
+  return out;
+}
+
+/** SGP gained by a lineup: {total, cat...} from its weekly distribution vs the team's base totals. */
+function sgpGain(dist, baseTotals, denom) {
+  const out = { total: 0 };
+  for (const c of CATS) {
+    out[c] = (dist[c].mean - baseTotals[c]) / denom[c];
+    out.total += out[c];
+  }
+  return out;
+}
+
 function main() {
   const args = process.argv.slice(2);
   const opt = k => { const i = args.indexOf(k); return i === -1 ? null : args[i + 1]; };
@@ -123,6 +156,8 @@ function main() {
   const days = [...Array(7).keys()].map(i => addDays(weekStart, i));
   const topN = parseInt(opt('--top') || '5', 10);
   const blend = flag('--blend');
+  const objective = (opt('--objective') || 'roto').toLowerCase();
+  if (!['roto', 'sgp'].includes(objective)) throw new Error('--objective must be roto or sgp');
 
   // Schedule
   const sched = readJson(path.join(__dirname, 'schedule_cache.json')).days || {};
@@ -208,6 +243,8 @@ function main() {
   // Base totals and attempt estimates for every team
   const teamByName = new Map(league.teams.map(t => [t.name, t]));
   const base = new Map();
+  const baseTotals = new Map(rep.teams.map(t => [t.name, useEow ? t.eow : t.now]));
+  const denom = sgpDenominators([...baseTotals.values()]);
   for (const t of rep.teams) {
     const tot = useEow ? t.eow : t.now;
     const gp = t.gpNow + (useEow ? (t.gamesEow || 0) : 0);
@@ -298,7 +335,9 @@ function main() {
   const results = [];
   const md = [`# Lineup solver: week of ${weekStart}`, '',
     `Base totals: ${useEow ? 'end-of-week projection' : 'current totals'} from reports/${repDate}.json (standings base ${rep.base}). Projections: ${projFile ? `${path.basename(projFile)} (${projOverrides} players; others players.js)` : 'players.js'}${blend ? ' blended with season-to-date stats' : ' per-game'} x games x availability. Other teams: ${lineupFile ? `locked lineups from ${path.basename(lineupFile)}` : field ? 'each solved for its own best expected roto lineup (--field)' : 'their best healthy nine'}.`
-    + (missing.length ? ` WARNING: no schedule for ${missing.join(', ')}.` : ''), ''];
+    + (missing.length ? ` WARNING: no schedule for ${missing.join(', ')}.` : ''), '',
+    `Objective: ${objective === 'sgp' ? 'standings gain points (SGP: places gained in each category, summed; ignores where rivals sit, so long chases count)' : 'expected roto points at the end of this week (tight races count most)'}; both scores are shown. One place is worth ${CATS.map(c => `${c} ${c.endsWith('Pct') ? denom[c].toFixed(4) : denom[c].toFixed(1)}`).join(', ')}.`, ''];
+  const fmtSgp = x => `${x >= 0 ? '+' : ''}${x.toFixed(2)}`;
   for (const name of managed) {
     const w = weekly.get(name);
     const pool = w.all.filter(c => c.games > 0);
@@ -309,34 +348,47 @@ function main() {
       const dist = new Map(baseDist);
       dist.set(name, distFor(name, s));
       const r = expectedRoto(dist).get(name);
-      scored.push({ lineup: s, exp: r.total, cats: r });
+      const g = sgpGain(dist.get(name), baseTotals.get(name), denom);
+      scored.push({ lineup: s, exp: r.total, cats: r, sgp: g.total, sgpCats: g });
     }
-    scored.sort((a, b) => b.exp - a.exp);
+    const key = x => objective === 'sgp' ? x.sgp : x.exp;
+    scored.sort((a, b) => key(b) - key(a));
     const best = scored[0];
+    const bestRoto = scored.reduce((a, x) => x.exp > a.exp ? x : a, scored[0]);
+    const bestSgp = scored.reduce((a, x) => x.sgp > a.sgp ? x : a, scored[0]);
     const byValue = bestByValue(w.all);
     const dv = new Map(baseDist); dv.set(name, distFor(name, byValue));
     const valueExp = expectedRoto(dv).get(name);
     const slots = assignSlots(best.lineup);
     const bench = w.all.filter(c => !best.lineup.includes(c));
     md.push(`## ${name}`, '');
-    md.push(`**Best lineup: ${best.exp.toFixed(1)} expected roto points** at the end of the week (${scored.length} legal lineups checked; best-nine-by-projected-value lineup: ${valueExp.total.toFixed(1)}).`, '');
+    const valueSgp = sgpGain(dv.get(name), baseTotals.get(name), denom).total;
+    md.push(objective === 'sgp'
+      ? `**Best lineup: ${fmtSgp(best.sgp)} SGP** this week (${best.exp.toFixed(1)} expected roto points at week's end; ${scored.length} legal lineups checked; best-nine-by-projected-value lineup: ${fmtSgp(valueSgp)} SGP, ${valueExp.total.toFixed(1)} roto).`
+      : `**Best lineup: ${best.exp.toFixed(1)} expected roto points** at the end of the week (${fmtSgp(best.sgp)} SGP; ${scored.length} legal lineups checked; best-nine-by-projected-value lineup: ${valueExp.total.toFixed(1)}, ${fmtSgp(valueSgp)} SGP).`, '');
+    const other = objective === 'sgp' ? bestRoto : bestSgp;
+    if (other !== best) {
+      const diff = (x, y) => [...x.lineup.filter(c => !y.lineup.includes(c))].map(c => c.name).join(', ');
+      md.push(`The two objectives disagree: the best lineup by ${objective === 'sgp' ? 'expected roto points' : 'SGP'} plays ${diff(other, best)} instead of ${diff(best, other)} (${other.exp.toFixed(1)} roto, ${fmtSgp(other.sgp)} SGP).`, '');
+    } else md.push('Both objectives pick this lineup.', '');
     md.push('| Slot | Player | Games | Per game (proj) |', '|---|---|---|---|');
     const line = c => `${c.rate.pts.toFixed(1)}p ${c.rate.treb.toFixed(1)}r ${c.rate.ast.toFixed(1)}a ${c.rate.stl.toFixed(1)}s ${c.rate.blk.toFixed(1)}b ${c.rate.tpm.toFixed(1)} 3s`;
     for (const sl of SLOTS) if (slots[sl]) md.push(`| ${sl} | ${slots[sl].name} | ${slots[sl].games.toFixed(1)}${slots[sl].games < slots[sl].sched ? ` of ${slots[sl].sched}` : ''} | ${line(slots[sl])} |`);
     for (const c of slots.Util) md.push(`| Util | ${c.name} | ${c.games.toFixed(1)}${c.games < c.sched ? ` of ${c.sched}` : ''} | ${line(c)} |`);
     md.push('', `Bench: ${bench.map(c => `${c.name} (${c.games.toFixed(1)}${c.games < c.sched ? ` of ${c.sched}` : ''} g)`).join(', ') || 'none'}.`, '');
     md.push(`Expected category points: ${CATS.map(c => `${c} ${best.cats[c].toFixed(1)}`).join(', ')}.`, '');
-    // Swap table: best single change for each bench player
-    md.push('| Swap in (bench) | For | Change |', '|---|---|---|');
+    md.push(`SGP gained this week: ${CATS.map(c => `${c} ${fmtSgp(best.sgpCats[c])}`).join(', ')}.`, '');
+    // Swap table: best single change for each bench player (by the chosen objective)
+    md.push('| Swap in (bench) | For | Change (roto) | Change (SGP) |', '|---|---|---|---|');
     for (const b of bench.filter(c => c.games > 0)) {
       let bestSwap = null;
       for (const out of best.lineup) {
         const s = best.lineup.filter(c => c !== out).concat([b]);
         if (!feasible(s.map(c => c.pos))) continue;
         const hit = scored.find(x => x.lineup.length === s.length && s.every(c => x.lineup.includes(c)));
-        if (hit && (!bestSwap || hit.exp > bestSwap.exp)) bestSwap = { out, exp: hit.exp };
+        if (hit && (!bestSwap || key(hit) > key(bestSwap))) bestSwap = { out, exp: hit.exp, sgp: hit.sgp };
       }
-      if (bestSwap) md.push(`| ${b.name} | ${bestSwap.out.name} | ${(bestSwap.exp - best.exp).toFixed(2)} |`);
+      if (bestSwap) md.push(`| ${b.name} | ${bestSwap.out.name} | ${(bestSwap.exp - best.exp).toFixed(2)} | ${fmtSgp(bestSwap.sgp - best.sgp)} |`);
     }
     // Requested swaps: --swap "In Player:Out Player" (repeatable)
     const swaps = args.map((a, i) => a === '--swap' ? args[i + 1] : null).filter(Boolean);
@@ -348,11 +400,11 @@ function main() {
       if (best.lineup.includes(inP)) { md.push(`Swap ${inP.name} in for ${outP.name}: ${inP.name} is already in the best lineup.`); continue; }
       const s = best.lineup.filter(c => c !== outP).concat([inP]);
       const hit = scored.find(x => s.every(c => x.lineup.includes(c)));
-      md.push(hit ? `Swap ${inP.name} in for ${outP.name}: ${hit.exp.toFixed(1)} expected (${(hit.exp - best.exp).toFixed(2)}); categories ${CATS.map(c => `${c} ${(hit.cats[c] - best.cats[c] >= 0 ? '+' : '')}${(hit.cats[c] - best.cats[c]).toFixed(2)}`).join(', ')}.`
+      md.push(hit ? `Swap ${inP.name} in for ${outP.name}: ${hit.exp.toFixed(1)} expected (${(hit.exp - best.exp).toFixed(2)}), SGP ${fmtSgp(hit.sgp - best.sgp)}; categories ${CATS.map(c => `${c} ${(hit.cats[c] - best.cats[c] >= 0 ? '+' : '')}${(hit.cats[c] - best.cats[c]).toFixed(2)}`).join(', ')}.`
         : `Swap ${inP.name} in for ${outP.name}: not a legal lineup (positions).`);
     }
-    md.push('', `Next best lineups: ${scored.slice(1, topN).map(x => `${x.exp.toFixed(1)} (bench ${w.all.filter(c => !x.lineup.includes(c) && c.games > 0).map(c => c.name.split(' ').slice(-1)[0]).join(', ')})`).join('; ')}.`, '');
-    results.push({ team: name, week: weekStart, expected: best.exp, cats: best.cats, lineup: Object.fromEntries([...SLOTS.filter(s => slots[s]).map(s => [s, slots[s].name]), ['Util', slots.Util.map(c => c.name)]]), bench: bench.map(c => c.name), byValueExpected: valueExp.total });
+    md.push('', `Next best lineups: ${scored.slice(1, topN).map(x => `${objective === 'sgp' ? fmtSgp(x.sgp) + ' SGP' : x.exp.toFixed(1)} (bench ${w.all.filter(c => !x.lineup.includes(c) && c.games > 0).map(c => c.name.replace(/ (Jr\.?|Sr\.?|II|III|IV)$/, '').split(' ').slice(-1)[0]).join(', ')})`).join('; ')}.`, '');
+    results.push({ team: name, week: weekStart, objective, expected: best.exp, cats: best.cats, sgp: best.sgp, sgpCats: best.sgpCats, sgpPerPlace: denom, lineup: Object.fromEntries([...SLOTS.filter(s => slots[s]).map(s => [s, slots[s].name]), ['Util', slots.Util.map(c => c.name)]]), bench: bench.map(c => c.name), byValueExpected: valueExp.total });
   }
   // Projected end-of-week standings with every team's chosen lineup (managed teams: their best lineup,
   // or a lineup forced with --swap applied is not used here). Printed with --standings.
@@ -383,4 +435,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { phi, feasible, assignSlots, expectedRoto, combos };
+module.exports = { phi, feasible, assignSlots, expectedRoto, combos, sgpDenominators, sgpGain };
