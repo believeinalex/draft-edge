@@ -26,4 +26,8 @@ Questions to revisit on a set date. `npm run report` copies every unchecked item
 
 ## 2026-12-14
 
-- [ ] **Da Silva after Banchero's return.** Banchero (high-ankle sprain) hadn't played as of Nov 29. Once he is back, did da Silva keep his starting minutes and threes (13 in 3 games in week 6), or should Finn move on?
+- [x] **Da Silva after Banchero's return.** Banchero (high-ankle sprain) hadn't played as of Nov 29. Once he is back, did da Silva keep his starting minutes and threes (13 in 3 games in week 6), or should Finn move on? **Answered 12-14:** can't judge yet. Banchero still hasn't played (ESPN: week-to-week while he ramps up), and Franz's ankle sprain (ESPN expects him back about Dec 28) keeps da Silva's role safe for now. He had 5 threes on Saturday. Re-asked under 2026-12-28.
+
+## 2026-12-28
+
+- [ ] **Da Silva once Banchero and Franz are back.** As of Dec 14 Banchero (high-ankle sprain) hadn't played and Franz (left ankle sprain, ESPN: back about Dec 28) was out. Once either returns, did da Silva keep his starting minutes and threes, or should Finn move on?
