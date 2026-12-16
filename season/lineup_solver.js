@@ -152,7 +152,7 @@ function main() {
       const r = split(l); const name = col(r, 'PLAYER'); if (!name) continue;
       const [fgm, fga] = att(col(r, 'FG%')), [ftm, fta] = att(col(r, 'FT%'));
       const k = normName(name);
-      projBy.set(k, Object.assign({}, projBy.get(k) || { name }, { fgm, fga, ftm, fta, tpm: +col(r, threes) || 0, pts: +col(r, 'PTS') || 0, treb: +col(r, 'TREB') || 0, ast: +col(r, 'AST') || 0, stl: +col(r, 'STL') || 0, blk: +col(r, 'BLK') || 0 }));
+      projBy.set(k, Object.assign({}, projBy.get(k) || { name }, { fgm, fga, ftm, fta, tpm: +col(r, threes) || 0, pts: +col(r, 'PTS') || 0, treb: +(col(r, 'TREB') ?? col(r, 'REB')) || 0, ast: +col(r, 'AST') || 0, stl: +col(r, 'STL') || 0, blk: +col(r, 'BLK') || 0 }));
       projOverrides++;
     }
   }
