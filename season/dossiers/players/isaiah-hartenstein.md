@@ -2,11 +2,16 @@
 
 ## Current take
 
-Same as usual. Nov 16 (Lloyd): a blowout night.
+Dec 17: still out. Same as usual. Nov 16 (Lloyd): a blowout night.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** OKC was once again without him. [58:13]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

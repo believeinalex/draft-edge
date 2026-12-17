@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): 11-2-5 in 27 min (foul trouble). He had flagged Hart as a possible sell high after his run with Anunoby out (Nov 25: 15-7-12, 3 stl, 2 blk), and sees the drop-off coming. Anunoby is still out, which keeps the minutes up for now. For Finn: keep starting him while the role lasts; if a trade offer values his recent run, that is the time to sell.
+Dec 17 (Lloyd): an 18-point game on fluky shooting. Dec 11 (Lloyd): a possible sell high after his run with Anunoby out; Anunoby was back (20-10) on Dec 16. For Finn: if an offer values his recent run, sell.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: shooting
+- **Stat:** 18-4 with 5 threes on 75% shooting; expected FG 37%, expected points 8. [47:41]
+- **Analysis:** "I'd say there's a little bit of flukiness involved in this game." [47:58]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

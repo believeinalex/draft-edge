@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): 16-7-11 in 35 minutes with RJ Barrett back; 41st over the last two weeks, "actually really good", though he expects some cooling. Shooting is still the weak spot (40.9% FG through Nov 5). Besperris (Nov 19): a reliable 60-75 player without upside, usable as a trade chip. Hold and start; his value is high enough that he could also be the chip in a buy-low trade.
+Dec 17 (Lloyd): a bad 9-5-6 on 33%; the shooting is the problem. Dec 11 (Lloyd): 41st over two weeks and "actually really good." Besperris (Nov 19): a reliable 60-75 player. For Shut Up and Jam: hold and start; the FG% drag is the known cost.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: shooting
+- **Stat:** 9-5-6 on 33% shooting. [46:26]
+- **Analysis:** He'd been playing much better, especially assists, but "the shooting is in the dunny at the moment. He needs to be much better than that." [46:32]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

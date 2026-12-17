@@ -2,11 +2,18 @@
 
 ## Current take
 
-Lloyd: playing well. Nov 16 (Lloyd): reverses 'playing well'; now a drop.
+Dec 17 (Lloyd): traded to Denver; may start there eventually but not a 12-team player. Lloyd: playing well. Nov 16 (Lloyd): reverses 'playing well'; now a drop.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: trade
+- **Stat:** 6-6 in 19 minutes before the trade. [3:44]
+- **Reported:** Traded to Denver with Derrick Jones Jr. and Kris Dunn for Aaron Gordon, Zeke Nnaji and picks. [24:30]
+- **Analysis:** Not a long-term 12-team guy. Lloyd can see Denver eventually starting Jones and Hachimura, but probably not immediately. [25:17]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

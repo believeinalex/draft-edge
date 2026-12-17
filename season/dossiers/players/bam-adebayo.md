@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Besperris): sell high again (as Nov 19); usage down with Giannis, slide into the 30s expected. Conflict: Lloyd still likes him (top 35 ROS). For Shut Up and Jam: worth shopping only at even money (e.g. Donovan Mitchell, Kessler) and only if the return fits the categories; no rush. Dec 11 (Lloyd): 20-11-6 with a steal and a block next to the returning Giannis; "fantastic numbers." Nov 25: confident he can be top 35 rest of season, steals to come down. Besperris (Nov 19) called him a sell high. Giannis's return didn't dent him in a blowout; watch a normal game before reading anything into it. Hold.
+Dec 17 (Lloyd): back-to-back 30-point games and more steals; Lloyd now wonders if the steals are real. Conflict: Besperris (Dec 11) said sell high; Lloyd (Nov 25) has him top 35 rest of season. For Shut Up and Jam: hold; shop only at even money for a category fit.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** A second straight 30-point game in 38 minutes, 5 reb, 2 stl. [51:42]
+- **Analysis:** "Maybe the steals is just a thing for him now. Maybe he's just a steals guy. Could be cuz it's happened all year." [51:50]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

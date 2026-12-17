@@ -2,11 +2,19 @@
 
 ## Current take
 
-Lloyd went from a hold (Oct 22) to drop (Nov 5). Nov 16 (Lloyd): a free-throw-driven line; still not a 12-team player.
+Dec 17 (Lloyd): the Hachimura/Jones/Dunn trade opens a starting spot that could go to Wagler or Max Strus; Lloyd "doesn't mind" a flyer but expects you'll "probably be disappointed." He has yet to play 30 minutes in a game. Earlier: Lloyd called him a free-throw-driven line and not a 12-team player unless he reaches 30 minutes (Nov 16, Dec 11). For Shut Up and Jam: a speculative add; keep him only if the minutes jump to 30+ after the trade. He hurts FG%.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: trade, role, minutes
+- **Stat:** 26 min, 14-3 in the loss to Charlotte (before the trade). [3:00]
+- **Analysis:** Before the trade: no need to grab him preemptively; he hasn't hit 30 minutes in a game yet, and Lloyd wasn't sure he's good or high-usage enough as a rookie guard to matter. He thought Garland would have to be the one traded to open minutes. [3:08]
+- **Reported:** Mid-show trade: the Clippers sent Derrick Jones Jr., Kris Dunn and Rui Hachimura to Denver for Aaron Gordon, Zeke Nnaji, Cleveland's unprotected first (from the Peyton Watson deal) and a second. [24:30]
+- **Analysis:** Gordon fills Hachimura's spot; the Jones spot could go to Max Strus or Wagler. Maybe the Clippers start Wagler and Garland together to see if they can play together. "If you wanted to take a flyer on Wagler, I think you'll probably be disappointed, but I don't mind it." Adds named: "Maybe Strus. Maybe Wagler on a whim." [27:24-29:06]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

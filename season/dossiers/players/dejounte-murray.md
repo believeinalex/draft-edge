@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): buy low; minutes will rise. Lloyd: strong; inquire about selling high.
+Dec 17 (Lloyd): low usage as a starter; a buy low with worry. Dec 11 (Lloyd): buy low; minutes will rise. Lloyd: strong; inquire about selling high.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: usage
+- **Stat:** Started with Collin Gillespie out: 25 min, 7 pts on 33%, 4 reb, 1 ast, 17 usage. [6:34]
+- **Analysis:** "A mega buy low, but I'm a little worried"; Jordan Goodwin may be the better real-life player. [7:51]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

@@ -4,11 +4,16 @@
 
 ## Current take
 
-Nov 25: only a passing line: Lloyd says OKC's injured players are "eventually" coming back, with Chet in that group. No timeline given. Lloyd (Nov 15 recap): only a passing mention that he is injured, which matches the injury report (knee, out).
+Dec 17 (Lloyd): still out (OKC played without Chet and Hartenstein again); no timeline given. Earlier: Lloyd has said only that OKC's injured players come back "eventually." Check the injury report before each Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** OKC was without Chet and Isaiah Hartenstein again; the backup center starting in their place had 21-8 with 5 blocks. [58:13]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

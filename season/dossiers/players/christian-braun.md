@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Besperris): sell high; steals eroding, expects a bigger fall than Edgecombe or Coward. Both hosts now see him cooling; for Finn, he is the likeliest sell candidate of the two Besperris names. Both hosts now see him cooling; for Finn, he is the likeliest sell candidate of the two Besperris names. Dec 11 (Lloyd): has come back to earth (1 stl, 40% FG in a blowout); "more of the guy I ignored in all drafts" than the early-season version, but hold for now. Season check (HTB through Nov 5): 59th on big minutes. For Finn: hold, but he moves toward the fringe if the minutes or steals slip.
+Dec 17 (Lloyd): the Jones/Dunn/Hachimura trade crowds Denver's wings; Braun is "trending quickly towards being a drop." Dec 11: Besperris called him a sell high and Lloyd said he'd come back to earth. For Finn: the likeliest drop or sell candidate; act before the minutes fall further.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: trade, minutes
+- **Reported:** Denver got Derrick Jones Jr., Kris Dunn and Rui Hachimura from the Clippers for Aaron Gordon. [24:30]
+- **Analysis:** "I think this is going to hurt Christian Braun because he's been trending down anyway. He can't really shoot." Denver now has about six wings to rotate around Murray and Jokić, and nobody may log 31-32 minutes, "Braun maybe, but not necessarily." He is "trending quickly towards being a drop." [26:11-26:48]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

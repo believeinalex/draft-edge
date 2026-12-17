@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): drop. Nov 25: 5 pts on 29% in 22 min; Lloyd says drop is fine since Green's minutes rose. Lloyd: a reluctant hold. Nov 16 (Lloyd): an upgrade from reluctant hold to a pickup.
+Dec 17 (Lloyd): out, likely a few games. Dec 11 (Lloyd): drop. Nov 25: 5 pts on 29% in 22 min; Lloyd says drop is fine since Green's minutes rose. Lloyd: a reluctant hold. Nov 16 (Lloyd): an upgrade from reluctant hold to a pickup.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out; Lloyd thinks he'll miss a few games. Jordan Goodwin is an add while he's out. [6:34, 8:17]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

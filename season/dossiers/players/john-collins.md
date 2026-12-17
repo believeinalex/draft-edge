@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): hold for now; loses value when Duren and Reed return. Lloyd: drop.
+Dec 17 (Lloyd): still expects him to be a drop once Detroit is healthy. Dec 11 (Lloyd): hold for now; loses value when Duren and Reed return. Lloyd: drop.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 30 minutes, 15-5 with 3 threes, with Reed, Cunningham and Isaiah Joe out. [11:24]
+- **Analysis:** "I still maintain that John Collins is going to be a drop and this game doesn't tell us anything." [11:40]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

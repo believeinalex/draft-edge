@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): hot 10 days, partly unsustainable. Lloyd: drop. Nov 16 (Lloyd): drop call reinforced.
+Dec 17 (Lloyd): a sell-high slump game. Dec 11 (Lloyd): hot 10 days, partly unsustainable. Lloyd: drop. Nov 16 (Lloyd): drop call reinforced.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 5 pts, 1 reb, 3 ast on 15% (1 of 9 from three), no steals or blocks. [47:09]
+- **Analysis:** "The good old sell-high slump." His assessment doesn't change much. [47:30]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

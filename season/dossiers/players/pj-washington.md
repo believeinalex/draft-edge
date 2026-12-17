@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): roster for now. Lloyd: frustrating; droppable (Oct 22). Nov 16 (Lloyd): droppable. Besperris (Nov 19): a chip to buy Zubac.
+Dec 17 (Lloyd): out 7-10 days (hand). Dec 11 (Lloyd): roster for now. Lloyd: frustrating; droppable (Oct 22). Nov 16 (Lloyd): droppable. Besperris (Nov 19): a chip to buy Zubac.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out with a hand issue for at least a week, 7 to 10 days. [36:07]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

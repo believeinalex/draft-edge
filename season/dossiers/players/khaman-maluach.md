@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): 28 minutes (9 reb, 2 stl, 14% FG), and Lloyd has flipped: "If I'm in a category league, I am definitely not dropping" him. A pretty easy 12-team category hold. That reverses his November drop calls (Nov 5 "dropping him is probably right"; Nov 16 drop call stands; Nov 25 only played because Ighodaro fouled out). For Shut Up and Jam: hold, and watch whether the 25+ minutes stick.
+Dec 17 (Lloyd): 15-7 but fewer minutes than Oso Ighodaro, a new wrinkle; Lloyd is still not dropping him. Dec 11 (Lloyd): an easy 12-team category hold after 28 minutes. That reversed his November drop calls. December box scores: 8.1 pts, 8.3 reb, 57% FG, few blocks. For Shut Up and Jam: hold, but watch whether Ighodaro keeps taking minutes.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: minutes, rotation
+- **Stat:** 15-7 (23 fantasy points) but played fewer minutes than Oso Ighodaro, which had not been happening. [9:51]
+- **Analysis:** "I'm not dropping Maluach, but that is an interesting little switch." Ighodaro is still deep-league only. [10:06]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): 26-12 with 5 threes; usage still modest but better over the last two weeks than earlier, and the blocks and shooting were outliers. Lloyd was content with his role on Oct 22 and Nov 5 (big minutes and assists next to Anthony Davis). Nov 16 he called Trae a buy-low, not a worry: shooting luck, not role. Besperris (Nov 19): a build-specific player. For Finn: hold. A Davis trade (rumoured) is the one thing that could change his role; Lloyd says don't react to rumours.
+Dec 17 (Lloyd): 17-2-12 on 42% with weak free throws; Lloyd is less sure the shooting recovers. Dec 11: usage improving. A Davis trade (Lloyd says Davis "might or likely is going to be traded") could change his role. For Finn: hold.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: shooting
+- **Stat:** 17-2-12 on 42%; the free throws "have been weirdly bad for him." [31:40]
+- **Analysis:** "He's still got a long way to improve, but I'm just not sure he's gonna do it." Anthony Davis might well be traded. [31:49, 30:41]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

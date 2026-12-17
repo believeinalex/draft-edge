@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): barely top 100 now (11 pts, no defensive stats). Lloyd says not a drop, but "this is sort of who he is", a top 110-120 type. The Nov 5 sell-high window (41st then) has closed; Nov 25 he was holding as Bridges settled. Dejounte Murray's arrival in Phoenix adds another shot-taker. For Shut Up and Jam: a back-end piece; fine to move him in a package or for a better fit, but don't expect a premium return.
+Dec 17 (Lloyd): 12-5-3 in 25 minutes; a hold, but "your 10th or 11th best player at all points." Dec 11 (Lloyd): barely top 100; "this is sort of who he is," a top 110-120 type. For Shut Up and Jam: a back-end piece; fine to move in a package, but don't expect a premium return.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 12-5-3 in 25 minutes, 22 fantasy points. [10:10]
+- **Analysis:** "We still have to hold him, but he just feels like he's your 10th or 11th best player at all points." [10:23]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

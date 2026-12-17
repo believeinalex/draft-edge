@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Besperris): doesn't expect him to reach the top 30; listed as an 80-90 range player. Dec 11 (Lloyd): only 27 minutes (12-8, 2 stl, 1 ast); "frustrated and confused." The minutes drop (about five fewer than last season, with VanVleet back) is the problem. Nov 25 had been better (36 min, 18-10-4). Besperris (Nov 19) expected a 40-50 finish. For Finn: still his biggest underperformer against projection. Hold rather than sell at the bottom, but stop expecting the draft-day ranking while VanVleet is healthy.
+Dec 17 (Lloyd): only 21 minutes in a blowout; the minutes problem continues. Dec 11 (Besperris): doesn't expect him to reach the top 30; listed as an 80-90 range player. Dec 11 (Lloyd): only 27 minutes (12-8, 2 stl, 1 ast); "frustrated and confused." The minutes drop (about five fewer than last season, with VanVleet back) is the problem. Nov 25 had been better (36 min, 18-10-4). Besperris (Nov 19) expected a 40-50 finish. For Finn: still his biggest underperformer against projection. Hold rather than sell at the bottom, but stop expecting the draft-day ranking while VanVleet is healthy.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** Only 21 minutes in a blowout, 10-4-5. [1:08:00]
+- **Analysis:** "A situation that we hate"; the blowout didn't help. [1:08:00]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

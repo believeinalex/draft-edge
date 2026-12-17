@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): cooled a little but still putting up top-20 numbers; he projects Franz as a top 25-30 player rest of season. The early-season worry (Nov 5: 41.9% FG, no blocks) has passed. Besperris (Nov 19): running the offense as "point Franz" with Banchero out. Core piece; no action.
+Dec 17 (Lloyd): still out (ankle); Tristan da Silva and Goga Bitadze start in his and Banchero's place. Dec 11 (Lloyd): top-20 numbers when healthy, projected top 25-30 rest of season. Core piece; check the injury report before the Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out again; Tristan da Silva started in place of Paolo Banchero and Franz. [18:28]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

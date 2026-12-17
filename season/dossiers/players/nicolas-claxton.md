@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): not rosterable unless he takes Smith's minutes. Nov 25: Claxton started with Jalen Smith ill: 29 min, 10 pts, 2 reb, 4 blk. Lloyd still expects Smith to start when healthy, roughly a 26/22 split. Expected back soon; cuts Jalen Smith's role.
+Dec 17 (Lloyd): 14-team at best. Dec 11 (Lloyd): not rosterable unless he takes Smith's minutes. Nov 25: Claxton started with Jalen Smith ill: 29 min, 10 pts, 2 reb, 4 blk. Lloyd still expects Smith to start when healthy, roughly a 26/22 split. Expected back soon; cuts Jalen Smith's role.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Analysis:** 18 minutes, 6-5; not a 10- or 12-team player unless he plays 28 minutes. [1:03:49]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

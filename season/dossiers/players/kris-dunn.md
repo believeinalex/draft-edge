@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: 12-6-4 in 22 min; Lloyd moving toward a drop. Lloyd: hold for steals. Season check (HTB through Nov 5): 2.8 stl, 54th. Nov 16 (Lloyd): third bad game; a squeeze is coming, so only hold the steals while the role lasts.
+Dec 17 (Lloyd): Denver's new backup point guard. Nov 25: 12-6-4 in 22 min; Lloyd moving toward a drop. Lloyd: hold for steals. Season check (HTB through Nov 5): 2.8 stl, 54th. Nov 16 (Lloyd): third bad game; a squeeze is coming, so only hold the steals while the role lasts.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: trade, role
+- **Analysis:** Traded to Denver; will be the backup point guard. [25:34]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

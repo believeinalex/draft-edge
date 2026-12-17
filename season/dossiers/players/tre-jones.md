@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 11 mailbag (Lloyd): value disappears with Giddey back. Dec 11 (Lloyd): back to the bench (20 min, 17-3-1, no stocks) with Powell and Giddey back; needs a bad Giddey game to reach 23-24 minutes, and the returns make him easier to drop. Nov 25 had looked better (20 min alongside Giddey); Nov 9 Lloyd said "get that garbage out of here." For Finn: the top drop candidate at the next Monday lock.
+Dec 17 (Lloyd): 11 assists in a blowout; no change to the role read. Dec 11 mailbag (Lloyd): value disappears with Giddey back. Dec 11 (Lloyd): back to the bench (20 min, 17-3-1, no stocks) with Powell and Giddey back; needs a bad Giddey game to reach 23-24 minutes, and the returns make him easier to drop. Nov 25 had looked better (20 min alongside Giddey); Nov 9 Lloyd said "get that garbage out of here." For Finn: the top drop candidate at the next Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 11 assists in a Chicago blowout of Utah. [1:03:40]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

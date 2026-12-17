@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: a 12-team must while he starts.
+Dec 17 (Lloyd): a must-roster player. Lloyd: a 12-team must while he starts.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 28 min, 18-11, 6 ast, 2 stl, 4 blk (57 fantasy points). [34:38]
+- **Analysis:** "He is a must-roster player." [34:46]
 
 ### 2026-11-09 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 8, 7 games
 Source: sources/2026-11-09_locked-on-fantasy-basketball.txt

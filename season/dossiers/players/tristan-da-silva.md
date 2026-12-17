@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): a threes-only player with a finite ceiling; after a 5-1 dud, "no problem with you moving on from him." He had already called him a sell high. For Finn: a drop candidate at the next Monday lock.
+Dec 17 (Lloyd): a threes-only starter while Banchero and Franz are out; not top 150 over two weeks but "I still probably would hold him," softer than his Dec 11 "no problem moving on." For Finn: a fringe roster spot; fine to drop for a better add.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: role, outlook
+- **Stat:** Started for the injured Banchero and Franz Wagner: 7 pts, 1 reb, no assists, steals or blocks on 27%. [18:28]
+- **Analysis:** "He's a threes streamer who probably should be on a 12-team roster," playing 30 a night over the last two weeks but not top 150; "I still probably would hold him." Sees more upside in Goga Bitadze. [18:56]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

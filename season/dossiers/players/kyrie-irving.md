@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Besperris): buy low; minutes managed and cold shooting, but already beating his ADP. Dec 11 (Lloyd): big buy low. Fine. Nov 16 (Lloyd): sat the back-to-back.
+Dec 17 (Lloyd): knee soreness; a deeper buy low. Dec 11 (Besperris): buy low; minutes managed and cold shooting, but already beating his ADP. Dec 11 (Lloyd): big buy low. Fine. Nov 16 (Lloyd): sat the back-to-back.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Returned from a game off (thumb fracture), then left after 20 minutes with soreness in his surgically repaired knee; no chance of playing the next night. [36:01, 38:04]
+- **Analysis:** The slump continues (5 pts, 22% FG); "a big buy low" that is now amplified. [37:42, 38:22]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

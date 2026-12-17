@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Besperris): buy low at 137th; turnovers (4/g) are the main fix. Dec 11 (Lloyd): 22-1-7 on 60% with one turnover alongside Ingram, and Lloyd still calls him "a bit of a buy low": the Ingram-overlap worry (Nov 25 usage dip) looks overdone. He had called the earlier slump an overreaction (Nov 9) and a strong buy low (Nov 5). For Shut Up and Jam: hold; don't sell low.
+Dec 17 (Lloyd): Garland stays after the Clippers traded Jones, Dunn and Hachimura to Denver for Aaron Gordon; with Dunn gone there is less guard competition, and Lloyd floated Garland starting next to Wagler. Dec 11 (Besperris and Lloyd): a buy low; turnovers the main fix. For Shut Up and Jam: hold; don't sell low.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: trade, minutes
+- **Stat:** Barely played in the blowout loss to Charlotte. [3:44]
+- **Analysis:** Before the trade, Lloyd thought Garland was the one who'd have to be traded for Wagler to get minutes. After the Clippers sent out Jones, Dunn and Hachimura, he floated the Clippers starting Wagler and Garland together to see if they fit. [3:08, 27:45]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

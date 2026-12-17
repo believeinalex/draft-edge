@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: scoreless in 21 min; Lloyd is fine dropping him over the role. Lloyd: borderline.
+Dec 17 (Lloyd): possible beneficiary of the Clippers trade. Nov 25: scoreless in 21 min; Lloyd is fine dropping him over the role. Lloyd: borderline.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: trade, role
+- **Analysis:** Probably fills Derrick Jones Jr.'s spot for the Clippers "although he's been bad"; "Who's the add? Maybe Strus." [27:33, 28:35]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

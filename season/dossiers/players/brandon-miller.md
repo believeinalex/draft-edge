@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Besperris): still a buy low; fallen too far, though not a top-30 player. Dec 11 mailbag (Lloyd): endorsed acquiring Miller for Jarrett Allen, so his buy-low case still stands. Dec 11 (Lloyd): another bad game (11-5-3, 31% FG; 1-of-6 on twos) and, newly, falling usage: the worrying sign. Lloyd still calls him "under zero circumstance a drop" and can't believe he stays a 35% shooter. Earlier: 35 pts on 40% usage (Nov 25); "the easiest buy low of all time" (Nov 16); Besperris's top buy low (Nov 19). For Finn: hold and don't sell at the bottom; watch usage, which was the case for holding. Kon Knueppel returns in a few weeks, which takes some usage too.
+Dec 17 (Lloyd): usage back up and three good games; close to Lloyd's preseason picture even with poor shooting. This eases the Dec 11 usage worry. For Finn: hold and start.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: usage, outlook
+- **Stat:** 23-13-6 with a block, 8 of 9 FT, one three (11% from three), 51 fantasy points. [4:26]
+- **Analysis:** "The usage is back up. The production is good. He is getting close these last three games to what I envisaged him heading into this season." He just needs to shoot less abysmally. [4:41]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

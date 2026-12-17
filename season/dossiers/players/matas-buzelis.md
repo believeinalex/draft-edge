@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): useful, but Wilson's return looms. Nov 25: 34 min, 28% usage, 24 pts on 0 ast/stl/blk/3pm. Top 70 last two weeks; Lloyd would love to sell high before Caleb Wilson returns. Lloyd: hold through the slump.
+Dec 17 (Lloyd): sell before Caleb Wilson returns. Dec 11 (Lloyd): useful, but Wilson's return looms. Nov 25: 34 min, 28% usage, 24 pts on 0 ast/stl/blk/3pm. Top 70 last two weeks; Lloyd would love to sell high before Caleb Wilson returns. Lloyd: hold through the slump.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Analysis:** 19-3-4 with 2 blocks and 3 threes; with Caleb Wilson a couple of weeks away, "you should be trying to sell Matas if you can." [1:02:50]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

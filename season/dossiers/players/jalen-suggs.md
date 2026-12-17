@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): 3 pts in 21 foul-limited minutes; now borderline in 12-team category leagues ("I would try to hold, but if you drop him, I don't care") and a drop in shallower formats. Lloyd doesn't expect Kevin Porter Jr. to take his starting job. Earlier: back from the knee and ramping up (Besperris, Nov 19). For Shut Up and Jam: a drop candidate at the next lock if a clearly better add is there. Check `npm run lineup` before cutting.
+Dec 17 (Lloyd): another bad shooting night (16% FG, 5 turnovers), but "you still have to hold him," and Lloyd doesn't expect Kevin Porter Jr. to take his minutes. Dec 11 (Lloyd): borderline in 12-team category leagues. For Shut Up and Jam: a drop candidate at the next lock only if a clearly better add is there; check `npm run lineup` first.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 26 minutes, 11-3-7 on 16% shooting with 5 turnovers; 100% from the line. [17:02]
+- **Analysis:** "A rough night. Now, you still have to hold him." He doesn't think Orlando hands Suggs's or Black's minutes to Kevin Porter Jr. [17:18, 18:10]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

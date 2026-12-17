@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11: missed the Dec 10 game (with Duren out too); the episode gives no reason or timeline, so check the injury report before the Monday lock. Lloyd sees Collins losing value when Reed and Duren return, which implies Reed keeps a rotation role. Nov 9 (Lloyd): "clearly a must-roster player" while Duren is out. Hold; his role shrinks once Duren is back.
+Dec 17 (Lloyd): still out; Duren is back on a minutes limit. Once Reed returns, his role is behind Duren, and Lloyd still expects Collins to lose value. Nov 9 (Lloyd): must-roster only while Duren was out. For Shut Up and Jam: hold until his return; check the injury report before the Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury, rotation
+- **Reported:** Still out, as were Cade Cunningham and Isaiah Joe (illness). Jalen Duren returned on a minutes limit (17 min). [10:43]
+- **Analysis:** Lloyd wanted to see whether John Collins plays backup center when Reed is available; this game didn't answer it. [11:33]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

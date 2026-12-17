@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd: sell for top 40 if possible; health is the only worry. Nov 16 (Lloyd): back and starting; a poor shooting line but the counting stats are there.
+Dec 17: knee soreness; check status. Lloyd: sell for top 40 if possible; health is the only worry. Nov 16 (Lloyd): back and starting; a poor shooting line but the counting stats are there.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out just before the game with knee soreness. [33:02]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

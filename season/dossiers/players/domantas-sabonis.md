@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 mailbag (Lloyd): trade rumours (Randle, Naz Reid) are just reports; Lloyd says acquiring him would be insane and not to act on them. Dec 11 (Lloyd): 29 min, 5-13; trade rumours (Randle swap, Charlotte), hard to get done. Nov 25: monster game 27-10-6 (steal, three) on 89% FG; back inside top 35. Sat Nov 8 with knee soreness, after a possible rib injury Nov 4. Severity unknown; Raynaud would start if it lingers. Nov 16 (Lloyd): played, fine.
+Dec 17 (Lloyd): disappointing; trade unlikely in Lloyd's view. Dec 11 mailbag (Lloyd): trade rumours (Randle, Naz Reid) are just reports; Lloyd says acquiring him would be insane and not to act on them. Dec 11 (Lloyd): 29 min, 5-13; trade rumours (Randle swap, Charlotte), hard to get done. Nov 25: monster game 27-10-6 (steal, three) on 89% FG; back inside top 35. Sat Nov 8 with knee soreness, after a possible rib injury Nov 4. Severity unknown; Raynaud would start if it lingers. Nov 16 (Lloyd): played, fine.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** Foul trouble again, 21 minutes, 12-10. [56:27]
+- **Analysis:** A disappointing season, role diminished; Lloyd doubts a trade. [56:37]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

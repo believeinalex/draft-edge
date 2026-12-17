@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): drop.
+Dec 17 (Lloyd): worth trying only if the minutes stick. Dec 11 (Lloyd): drop.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** 12-5-4 with a steal and a block in more minutes, but didn't start with Kuzma and others out. [1:06:36]
+- **Analysis:** If he gets 27 minutes a night he's worth trying; "add him... at your own peril." [1:06:43]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

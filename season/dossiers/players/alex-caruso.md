@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): must roster in 12-team categories. Lloyd: hold at about 20 mpg. Nov 16 (Lloyd): borderline 12-team on defensive stats.
+Dec 17 (Lloyd): ankle; drop if he misses time. Dec 11 (Lloyd): must roster in 12-team categories. Lloyd: hold at about 20 mpg. Nov 16 (Lloyd): borderline 12-team on defensive stats.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Hurt his ankle; 4 pts in 8 minutes. [1:00:26]
+- **Analysis:** "If he misses time, you just drop him." [1:00:33]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

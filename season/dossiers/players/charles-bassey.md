@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 mailbag (Lloyd, if "Bass" is Bassey): holding him slightly in 12-team leagues. Dec 11 (Lloyd): started again with Draymond a late scratch (neck) and put up 14-9; Lloyd doubts lasting 12-team value but says hold while Draymond's status is unclear. Nov 25: keep rostering. For Finn: hold until Draymond's neck update; he becomes a drop candidate once Green is back.
+Dec 17 (Lloyd): back to 19 reserve minutes; "feel very okay about dropping" him. This supersedes the Dec 11 hold-while-Draymond-is-out view. For Finn: a drop at the next Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: role, minutes
+- **Stat:** Back to reserve minutes: 19 min, 4-6, with Steph out (elbow soreness); Golden State didn't start Melton. [19:46]
+- **Analysis:** "I think that you can feel very okay about dropping Charles Bassey. It was a nice run, but it's not happening." [20:02]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

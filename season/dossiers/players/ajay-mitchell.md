@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): a good 25-3-4 after a slump; his value depends on efficiency in big minutes with OKC players out, and the efficiency had been missing. Nov 25 Lloyd was lukewarm (little beyond scoring); Nov 5 he expected him to stay good all season. Season check (HTB through Nov 5): 58th. Hold; no sell-high yet (see the Mitchell open question, Nov 9).
+Dec 17 (Lloyd): "the struggles continue"; Lloyd now thinks he's "probably just a backup" given his chance. Dec 11 (Lloyd): a good 25-3-4 after a slump, value tied to efficiency in big minutes. This is a more negative read than Nov 5. For Shut Up and Jam: hold for now, but he is no longer a sell-high; sell only for fair value (see the Mitchell open question).
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: outlook, role
+- **Stat:** 16-3-5, 24 fantasy points, foul trouble, 26 minutes. [59:36]
+- **Analysis:** "The Ajay Mitchell struggles continue." Like Naz Reid, a player people saw as a star who, given the opportunity, is "probably just a backup... which I think that's sort of what he is." [59:44]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

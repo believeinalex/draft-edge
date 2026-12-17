@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): 8-11-6 with 2 stl on 80%; "I don't think you should [drop him] at all... he's going to be pretty good." Jaxson Hayes keeps producing beside him, which Lloyd calls fluky and expects to die. For Finn: hold.
+Dec 17 (Lloyd): still a 12-team player despite 22 blowout minutes; Hayes is not a threat. For Finn: hold. Dec 11 (Lloyd): 8-11-6 with 2 stl on 80%; "I don't think you should [drop him] at all... he's going to be pretty good." Jaxson Hayes keeps producing beside him, which Lloyd calls fluky and expects to die. For Finn: hold.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** Only 22 minutes in a blowout, 6-5 with 2 steals. [1:02:04]
+- **Analysis:** "I still think that Nurk is a 12 team league guy and I still think that Jackson Hayes is not." Hayes played 16 minutes for 2-2 and is not a hold. [1:02:12]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

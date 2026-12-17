@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): hold through trade rumours; don't sell for a top-40 player. Lloyd: a sell-high (Nov 5) after a healthy start; injury risk remains. Nov 16 (Lloyd): sell high on a top-15/20 return.
+Dec 17 (Lloyd): huge game amid trade talk. Dec 11 (Lloyd): hold through trade rumours; don't sell for a top-40 player. Lloyd: a sell-high (Nov 5) after a healthy start; injury risk remains. Nov 16 (Lloyd): sell high on a top-15/20 return.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: trade
+- **Stat:** 38 minutes, 31-19 with a steal, block and three; great shooting. [32:07]
+- **Speculation:** Lloyd says Davis "might or likely is going to be traded." [30:41]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

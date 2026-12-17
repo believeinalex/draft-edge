@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 mailbag (Lloyd): expected back from the broken hand today; roughly level with Coward in value. Dec 11: back and starting. Lloyd: very good.
+Dec 17 (Lloyd): a huge buy low. Dec 11 mailbag (Lloyd): expected back from the broken hand today; roughly level with Coward in value. Dec 11: back and starting. Lloyd: very good.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 11 pts, 3 threes, 6 reb on 25%; usage down to 26%. [1:01:51]
+- **Analysis:** "A huge buy low." [1:01:51]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

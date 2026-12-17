@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): "not a 12-team league guy": usage and minutes down over the last week or two (11-5, 3 threes, 4 stl in an OT game). Note the trade after the game: Trey Murphy (who was taking his shots) leaves, but Michael Porter Jr. arrives in the same frontcourt; Lloyd didn't say what it does to Bey. Earlier: points-only, "no faith" (Nov 9). For Finn: a drop candidate at the next Monday lock; give it a game or two to see the post-trade role first.
+Dec 17 (Lloyd): not rosterable. Dec 11 (Lloyd): "not a 12-team league guy": usage and minutes down over the last week or two (11-5, 3 threes, 4 stl in an OT game). Note the trade after the game: Trey Murphy (who was taking his shots) leaves, but Michael Porter Jr. arrives in the same frontcourt; Lloyd didn't say what it does to Bey. Earlier: points-only, "no faith" (Nov 9). For Finn: a drop candidate at the next Monday lock; give it a game or two to see the post-trade role first.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 24 minutes, 15-5. [49:59]
+- **Analysis:** "That's fine, but I don't care. We're not rostering him." [50:07]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

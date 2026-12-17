@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): 12-team category hold. Nov 25: Lloyd would drop Gobert in a 10-team league, hold in a 12; blocks down, 1/6 FT. Lloyd: hold; blocks are returning after the back issue. Bears on the Gobert trade-target open question (Nov 9).
+Dec 17 (Lloyd): a one-off small-ball night, he thinks. Dec 11 (Lloyd): 12-team category hold. Nov 25: Lloyd would drop Gobert in a 10-team league, hold in a 12; blocks down, 1/6 FT. Lloyd: hold; blocks are returning after the back issue. Bears on the Gobert trade-target open question (Nov 9).
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** Only 18 minutes, not from foul trouble or injury; Minnesota went small with Trey Lyles at center. [1:11:00]
+- **Analysis:** "Not great, but I don't think it's going to be an every night thing." [1:11:16]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

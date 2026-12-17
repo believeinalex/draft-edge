@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 mailbag (Lloyd): sell-high candidate while RJ and Kawhi are out, but only for a top-six player. Dec 11 (Lloyd): sell high only for a top-6 return. Fine. Nov 16 (Lloyd): back with big volume.
+Dec 17 (Lloyd): knee contusion; looks like he escaped a serious injury. Dec 11 mailbag (Lloyd): sell-high candidate while RJ and Kawhi are out, but only for a top-six player. Dec 11 (Lloyd): sell high only for a top-6 return. Fine. Nov 16 (Lloyd): back with big volume.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Looked like a serious knee injury but was called a knee contusion; he was available to return. 15-4-3 in 27 min. [44:59]
+- **Analysis:** Lloyd is "very certain that he's escaped serious injury," though he could miss the next game. [45:16]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

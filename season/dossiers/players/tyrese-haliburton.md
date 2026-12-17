@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): ramping up, 30% usage games, poor shooting. Out as of Nov 4.
+Dec 17 (Lloyd): left hamstring again; expect missed time. Dec 11 (Lloyd): ramping up, 30% usage games, poor shooting. Out as of Nov 4.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Returned from a game out (calf) and left after 19 minutes with a left hamstring issue; coach Rick Carlisle said Tyrese "felt the left hamstring again." Ruled out right away. [21:37]
+- **Analysis:** "He's missing time again." Braden Smith probably starts; TJ McConnell becomes more streamable. [22:41]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

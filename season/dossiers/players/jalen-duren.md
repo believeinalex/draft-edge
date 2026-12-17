@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11: still out. Out at least another two weeks (Lloyd, Nov 9). His return cuts Paul Reed's and Duncan Robinson's roles. Besperris (Nov 19): back within about two weeks; buy from a frustrated owner with a mid-round center like Jarrett Allen.
+Dec 17 (Lloyd): back on a minutes limit. Dec 11: still out. Out at least another two weeks (Lloyd, Nov 9). His return cuts Paul Reed's and Duncan Robinson's roles. Besperris (Nov 19): back within about two weeks; buy from a frustrated owner with a mid-round center like Jarrett Allen.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury, minutes
+- **Reported:** Back and started on a minutes limit: 17 min, 11-6-3 with a block; he left early in the third quarter only because he hit the limit. [10:52]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

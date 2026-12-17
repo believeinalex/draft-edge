@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11: missed Dec 10 (Lakers lost to Utah) and, per Lloyd, the Lakers don't play again this week; the episode gives no injury detail, so check the injury report before the Monday lock. Otherwise the best player in fantasy. Nov 16 (Lloyd): the FT% may be a real improvement. Watch for rest days on back-to-backs.
+Dec 17 (Lloyd): back with 42 points; Lloyd expects him to sit one game of the coming back-to-back this week. Otherwise the best player in fantasy. Nov 16 (Lloyd): the FT% may be a real improvement. Expect some rest days on back-to-backs.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: injury, schedule
+- **Stat:** Back and started (Quentin Grimes to the bench): 42-4-4 with 8 threes, 8 of 10 FT, 46% FG; 31 in the first quarter. [1:08:47]
+- **Analysis:** The Lakers have a back-to-back coming up and Lloyd doesn't think he plays both; "expecting Luka to miss one more game this week at least." [1:09:12, 1:09:35]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Besperris): buy low again; expects top 6 or better as one of FG%, FT% or steals recovers. Dec 11 (Lloyd): first round maybe, not top 7. Nov 25: Shai 32-3-5, 5/7 FT, 2 blk; 26th. Lloyd: a bit of a buy low but unlikely to land him for a top 20 player. Elite volume. Nov 16 (Lloyd): 22nd; a buy-low. Besperris (Nov 19): a buy low; expects top-5 by January as his twos and free throws recover.
+Dec 17 (Lloyd): efficiency below last season's. Dec 11 (Besperris): buy low again; expects top 6 or better as one of FG%, FT% or steals recovers. Dec 11 (Lloyd): first round maybe, not top 7. Nov 25: Shai 32-3-5, 5/7 FT, 2 blk; 26th. Lloyd: a bit of a buy low but unlikely to land him for a top 20 player. Elite volume. Nov 16 (Lloyd): 22nd; a buy-low. Besperris (Nov 19): a buy low; expects top-5 by January as his twos and free throws recover.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
+Source: sources/2026-12-17_locked-on-fantasy-basketball.txt
+Tags: shooting
+- **Stat:** 27-5-5 on 33% from 18 attempts and 81% FT on 16 attempts. [58:54]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt
