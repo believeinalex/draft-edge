@@ -2305,6 +2305,89 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-14 20:30",
+      "type": "add_drop",
+      "team": "Shut Up and Jam Gaiden",
+      "add": [
+        {
+          "name": "Goga Bitadze",
+          "nbaTeam": "ORL",
+          "pos": [
+            "C"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": []
+    },
+    {
+      "date": "2026-12-16 19:30",
+      "type": "add_drop",
+      "team": "Finn will turn Bert into bacon",
+      "add": [
+        {
+          "name": "Baylor Scheierman",
+          "nbaTeam": "BOS",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": [
+        {
+          "name": "Saddiq Bey",
+          "nbaTeam": "NOP",
+          "pos": [
+            "SF",
+            "PF"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16 22:44",
+      "type": "add_drop",
+      "team": "Cole is like that",
+      "add": [],
+      "drop": [
+        {
+          "name": "Andrew Wiggins",
+          "nbaTeam": "MIA",
+          "pos": [
+            "SG",
+            "SF",
+            "PF"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17 07:41",
+      "type": "add_drop",
+      "team": "Shut Up and Jam Gaiden",
+      "add": [
+        {
+          "name": "Keaton Wagler",
+          "nbaTeam": "LAC",
+          "pos": [
+            "SG"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": [
+        {
+          "name": "Robert Williams III",
+          "nbaTeam": "POR",
+          "pos": [
+            "C"
+          ]
+        }
+      ]
     }
   ]
 }
