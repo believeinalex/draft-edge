@@ -60,10 +60,14 @@ const draftPicks = retro.picks.map((r) => ({ team: norm(r.draftedBy), owner: nor
 const draftBrackets = retro.brackets;
 const draftAges = retro.ageGroups ? retro.ageGroups.map((g) => ({ ...g })) : null;
 const draftYears = retro.yearGroups ? retro.yearGroups.map((g) => ({ ...g })) : null;
-const data = { standings, periods, odds, trades, players, projection, draftTeams, draftPicks, draftBrackets, draftAges, draftYears };
+// What could have been: hindsight-best weekly lineups (season/hindsight.js), from cached box scores
+let hindsight = null, hindsightThrough = null;
+try { const h = require(path.join(ROOT, 'season/hindsight.js')).hindsight(L); hindsight = h.teams.map((t) => ({ ...t, team: norm(t.team) })); hindsightThrough = h.through; }
+catch (e) { console.warn(`[viz] what-could-have-been skipped: ${e.message}`); }
+const data = { standings, periods, odds, trades, players, projection, draftTeams, draftPicks, draftBrackets, draftAges, draftYears, hindsight };
 
 const STATS_ASOF = JSON.parse(fs.readFileSync(path.join(ROOT, 'stats/latest.json'))).asOf;
-const sub = { STATS_ASOF: fmtShort(STATS_ASOF), ASOF: fmtLong(latest), ASOF_SHORT: fmtShort(latest), FIRST: fmtShort(dates[0]), ODDS_FIRST: odds.length ? fmtShort(odds[0].date) : 'the first run', NSNAPS: String(dates.length), CHECKPOINTS: CK.map(fmtShort).join(', ').replace(/, ([^,]*)$/, ' and $1') };
+const sub = { STATS_ASOF: fmtShort(STATS_ASOF), ASOF: fmtLong(latest), ASOF_SHORT: fmtShort(latest), FIRST: fmtShort(dates[0]), ODDS_FIRST: odds.length ? fmtShort(odds[0].date) : 'the first run', NSNAPS: String(dates.length), HINDSIGHT_THROUGH: hindsightThrough ? fmtShort(hindsightThrough) : 'the latest box score', CHECKPOINTS: CK.map(fmtShort).join(', ').replace(/, ([^,]*)$/, ' and $1') };
 let body = fs.readFileSync(path.join(V, 'template.html'), 'utf8').replace(/\{\{(\w+)\}\}/g, (_, k) => sub[k]);
 const tokens = `
 :root{--color-fg:#1c1f24;--color-fg-muted:#5f6670;--color-bg:#ffffff;--color-panel:#f6f7f9;--color-border-line:#dfe2e7;--cds-text-secondary:#444b55;--cds-chart-muted:#9aa1ab;--cds-chart-grid:#e8eaee;--cds-chart-axis:#a9afb8;--cds-surface-popover:#ffffff;--cds-border:#cfd3d9;--cds-shadow-popover:0 4px 14px rgba(0,0,0,.14);

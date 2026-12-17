@@ -643,4 +643,41 @@
     });
     legend(el, [{ color: col(0), label: p.team }].concat(cmp ? [{ color: col(1), label: p.compare }] : [], [{ color: AXIS, label: 'League average', dash: true }]));
   });
+  dash.draw('hindsight', (el) => {
+    const D = rows('hindsight'); if (!D) return placeholder(el);
+    const p = P(); const f = frame(el);
+    const T = [...D].sort((a, b) => a.actualRank - b.actualRank || b.actualPts - a.actualPts);
+    const N = T.length, w = Math.max(300, el.clientWidth), narrow = w < 520;
+    const lab = Math.min(170, Math.round(w * (narrow ? 0.34 : 0.26))), valW = 56, rowH = 26, m = { t: 22, b: 6 };
+    const h = m.t + N * rowH + m.b;
+    const svg = mkSvg(el, w, h, 'Dot chart of each team\'s actual roto place against its best possible place with perfect weekly lineups');
+    const x = d3.scaleLinear().domain([N, 1]).range([lab + 10, w - valW - 10]);
+    const ticks = narrow ? [N, 10, 5, 1] : d3.range(N, 0, -1);
+    ticks.forEach((v) => {
+      svg.append('line').attr('x1', x(v)).attr('x2', x(v)).attr('y1', m.t - 4).attr('y2', h - m.b).attr('stroke', GRID);
+      svg.append('text').attr('x', x(v)).attr('y', 12).attr('text-anchor', 'middle').attr('class', 'cv-tick').text(ord(v));
+    });
+    svg.append('text').attr('x', w - 4).attr('y', 12).attr('text-anchor', 'end').attr('class', 'cv-tick').text('Pts');
+    const catList = (cg) => cg.filter((c) => c.d > 0).map((c) => CL[c.cat] + ' +' + num(c.d)).join(', ');
+    T.forEach((r, i) => {
+      const y = m.t + i * rowH + rowH / 2, hi = isHi(r.team, p), g = svg.append('g');
+      g.append('rect').attr('x', 0).attr('y', y - rowH / 2).attr('width', w).attr('height', rowH).attr('rx', 4).attr('fill', hi ? 'var(--color-panel)' : 'transparent');
+      g.append('text').attr('x', lab - 8).attr('y', y + 4).attr('text-anchor', 'end').attr('class', hi ? 'cv-lab hi' : 'cv-lab').text(trunc(r.team, Math.floor(lab / (hi ? 7.4 : 6.6))));
+      if (r.aloneRank !== r.actualRank) g.append('line').attr('x1', x(r.actualRank)).attr('x2', x(r.aloneRank)).attr('y1', y).attr('y2', y).attr('stroke', POS).attr('stroke-width', 3).attr('stroke-opacity', 0.45).attr('stroke-linecap', 'round');
+      g.append('circle').attr('cx', x(r.actualRank)).attr('cy', y).attr('r', 5.5).attr('fill', 'var(--color-bg)').attr('stroke', AXIS).attr('stroke-width', 2);
+      g.append('circle').attr('cx', x(r.aloneRank)).attr('cy', y).attr('r', 6).attr('fill', POS).attr('stroke', 'var(--color-bg)').attr('stroke-width', 2);
+      // Drawn last and small so it stays visible when it lands on the ring or the dot
+      const ds = 4.5; g.append('path').attr('d', `M${x(r.allRank)},${y - ds}L${x(r.allRank) + ds},${y}L${x(r.allRank)},${y + ds}L${x(r.allRank) - ds},${y}Z`).attr('fill', 'var(--cds-text-secondary)').attr('stroke', 'var(--color-bg)').attr('stroke-width', 1.2);
+      g.append('text').attr('x', w - 4).attr('y', y + 4).attr('text-anchor', 'end').attr('class', 'cv-cell').text(sgn(r.alonePts - r.actualPts));
+      const lines = [r.team,
+        'Actual: ' + ord(r.actualRank) + ' (' + num(r.actualPts) + ' pts)',
+        'Perfect lineups, only this team: ' + ord(r.aloneRank) + ' (' + num(r.alonePts) + ' pts, ' + sgn(r.alonePts - r.actualPts) + ')',
+        catList(r.catGain) ? 'Gains: ' + catList(r.catGain) : '',
+        r.catGain.some((c) => c.d < 0) ? 'Gives back: ' + r.catGain.filter((c) => c.d < 0).map((c) => CL[c.cat] + ' ' + sgn(c.d)).join(', ') : '',
+        'If every team did it: ' + ord(r.allRank) + ' (' + num(r.allPts) + ' pts)',
+        r.benched.length ? 'Benched most: ' + r.benched.map((b) => b.player + ' (' + b.weeks + ' wk)').join(', ') : 'Started the best nine every week'].filter(Boolean);
+      g.on('pointermove', (ev) => f.show(lines, ev)).on('pointerleave', f.hide);
+    });
+    legend(el, [{ color: AXIS, label: 'Actual place (hollow)' }, { color: POS, label: 'Best place, this team alone perfect' }, { color: 'var(--cds-text-secondary)', label: 'Place if every team were perfect (diamond)' }]);
+  });
 })();
