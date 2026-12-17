@@ -38,6 +38,20 @@
   .cv-scale i { display: inline-block; height: 10px; width: 120px; border-radius: 3px; background: linear-gradient(90deg, #d4622b, transparent 50%, #2b7fc4); opacity: 0.8; }
   .cv-note { border-top: 1px solid var(--color-border-line); padding-top: var(--cds-pad-md); }
   @media (max-width: 520px) { .cv-bar { position: static; } }
+
+.bg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.bg-card{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border:1px solid var(--color-border-line);border-radius:8px;background:var(--color-bg)}
+.bg-card.hi{border-color:#2b7fc4;box-shadow:inset 0 0 0 1px #2b7fc4}
+.bg-shot{flex:none;width:64px;height:64px;border-radius:50%;background:var(--color-panel);overflow:hidden;display:flex;align-items:center;justify-content:center;font-weight:600;color:var(--color-fg-muted);font-size:18px}
+.bg-shot img{width:88px;height:64px;object-fit:cover;object-position:center top}
+.bg-body{min-width:0;font-size:13px;line-height:1.35}
+.bg-team{font-size:12px;color:var(--color-fg-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bg-card.hi .bg-team{color:var(--color-fg);font-weight:600}
+.bg-player{font-weight:600;font-size:14px}
+.bg-meta{font-size:12px;color:var(--color-fg-muted)}
+.bg-line{margin-top:4px;font-variant-numeric:tabular-nums}
+.bg-line b{font-weight:600}
+.bg-line span{white-space:nowrap}
 </style>
 <div class="cv-page">
   <header class="cv-sec-head" style="gap:8px">
@@ -128,6 +142,7 @@
       <p class="cv-muted">Each team's highest possible place if it had started its best legal nine every week, judged by what players actually did through {{HINDSIGHT_THROUGH}}. Only players on the roster at each Monday lock count. This is perfect hindsight, so it is a ceiling, not a grade: no manager could have known on Monday who would have a big week.</p>
     </div>
     <div class="cv-card"><h3 id="hindsight-chart-h">Actual place vs best possible place</h3><p class="cv-muted">The hollow ring is where each team stands now. The blue dot is where it would be if it alone had set perfect lineups and everyone else stayed the same. The gray diamond is its place if every team had done so. Hover or tap a row for the players it left on the bench most often.</p><div class="cv-chart" id="hindsight" data-draw="hindsight" data-source="hindsight">—</div></div>
+    <div class="cv-card"><h3 id="benchgames-h">Biggest game left on the bench</h3><p class="cv-muted">Each team's best single game by a player it had on the bench that week, ranked by the same 8-category value used to pick the best nine, so steals, blocks and efficiency count as much as points. Sorted from the costliest miss.</p><div id="benchgames" data-draw="benchgames" data-source="hindsight">—</div></div>
   </section>
 
   <section class="cv-sec" id="league-section">

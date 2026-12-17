@@ -62,7 +62,9 @@ const draftAges = retro.ageGroups ? retro.ageGroups.map((g) => ({ ...g })) : nul
 const draftYears = retro.yearGroups ? retro.yearGroups.map((g) => ({ ...g })) : null;
 // What could have been: hindsight-best weekly lineups (season/hindsight.js), from cached box scores
 let hindsight = null, hindsightThrough = null;
-try { const h = require(path.join(ROOT, 'season/hindsight.js')).hindsight(L); hindsight = h.teams.map((t) => ({ ...t, team: norm(t.team) })); hindsightThrough = h.through; }
+try { const h = require(path.join(ROOT, 'season/hindsight.js')).hindsight(L); let ids = {}; try { ids = JSON.parse(fs.readFileSync(path.join(ROOT, 'season/player_ages.json'))).players; } catch (e) { /* headshots fall back to initials */ }
+  const { normName } = require(path.join(ROOT, 'engine.js'));
+  hindsight = h.teams.map((t) => ({ ...t, team: norm(t.team), bigGame: t.bigGame && { ...t.bigGame, espnId: (ids[normName(t.bigGame.player)] || {}).espnId || null } })); hindsightThrough = h.through; }
 catch (e) { console.warn(`[viz] what-could-have-been skipped: ${e.message}`); }
 const data = { standings, periods, odds, trades, players, projection, draftTeams, draftPicks, draftBrackets, draftAges, draftYears, hindsight };
 

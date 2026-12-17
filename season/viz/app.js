@@ -680,4 +680,36 @@
     });
     legend(el, [{ color: AXIS, label: 'Actual place (hollow)' }, { color: POS, label: 'Best place, this team alone perfect' }, { color: 'var(--cds-text-secondary)', label: 'Place if every team were perfect (diamond)' }]);
   });
+  dash.draw('benchgames', (el) => {
+    const D = rows('hindsight'); if (!D) return placeholder(el);
+    const p = P();
+    const T = D.filter((r) => r.bigGame).sort((a, b) => b.bigGame.value - a.bigGame.value);
+    if (!T.length) return placeholder(el);
+    const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    const grid = mk('div', 'bg-grid');
+    const dfmt = d3.utcFormat('%a %b %-d');
+    T.forEach((r) => {
+      const g = r.bigGame, l = g.line, card = mk('div', 'bg-card' + (isHi(r.team, p) ? ' hi' : ''));
+      const shot = mk('div', 'bg-shot'), initials = g.player.split(/\s+/).map((w) => w[0]).slice(0, 2).join('');
+      if (g.espnId) {
+        const img = document.createElement('img');
+        img.alt = g.player; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer';
+        img.src = 'https://a.espncdn.com/i/headshots/nba/players/full/' + g.espnId + '.png';
+        img.onerror = () => { shot.replaceChildren(document.createTextNode(initials)); };
+        shot.appendChild(img);
+      } else shot.textContent = initials;
+      const body = mk('div', 'bg-body');
+      const pct = (m, a) => (a ? m + '-' + a : '0-0');
+      const stat = (v, lab) => { const s = mk('span'); s.append(mk('b', null, String(v)), document.createTextNode(' ' + lab)); return s; };
+      const line1 = mk('div', 'bg-line'), line2 = mk('div', 'bg-meta');
+      [[l.pts, 'pts'], [l.treb, 'reb'], [l.ast, 'ast'], [l.tpm, '3pm'], [l.stl, 'stl'], [l.blk, 'blk']].forEach(([v, lab], i) => { if (i) line1.append(document.createTextNode(' · ')); line1.append(stat(v, lab)); });
+      line2.textContent = pct(l.fgm, l.fga) + ' FG · ' + pct(l.ftm, l.fta) + ' FT';
+      body.append(mk('div', 'bg-team', r.team), mk('div', 'bg-player', g.player),
+        mk('div', 'bg-meta', g.nbaTeam + ' · ' + dfmt(pd(g.date)) + (g.slot === 'BN' ? '' : ' · ' + g.slot + ' slot')), line1, line2);
+      card.append(shot, body);
+      card.title = r.team + ': ' + g.player + ', ' + g.date + ' (8-cat value ' + num(g.value) + ')';
+      grid.appendChild(card);
+    });
+    el.replaceChildren(grid);
+  });
 })();

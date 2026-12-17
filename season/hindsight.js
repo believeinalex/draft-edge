@@ -75,7 +75,7 @@ function hindsight(league, { end } = {}) {
         if (!tm) { if (left.length !== 1) throw new Error(`hindsight: can't tell which team a block in ${f} is`); tm = left[0]; }
         const names = tm.roster.map((r) => r.name).concat(tm.pendingOut || []);
         const pool = b.players.map((p) => ({ name: resolve(names, p.name), pos: p.pos || [], slot: p.slot }));
-        W.set(tm.name, { pool, active: new Set(pool.filter((p) => !INACTIVE.has(p.slot)).map((p) => normName(p.name))), lines: new Map() });
+        W.set(tm.name, { pool, active: new Set(pool.filter((p) => !INACTIVE.has(p.slot)).map((p) => normName(p.name))), lines: new Map(), benchGames: [] });
       }
       weeks.set(wk, W);
     }
@@ -85,6 +85,7 @@ function hindsight(league, { end } = {}) {
       const o = idx.get(normName(pl.name));
       if (!o) continue;
       const k = normName(pl.name);
+      if (!o.active.has(k)) o.benchGames.push({ date: d, week: wk, ...pl, slot: (o.pool.find((p) => normName(p.name) === k) || {}).slot });
       if (!o.lines.has(k)) o.lines.set(k, zero());
       add(o.lines.get(k), { ...pl, gp: pl.games || 1 });
     }
@@ -113,6 +114,13 @@ function hindsight(league, { end } = {}) {
     }
   }
 
+  // Biggest single game each team left on its bench (same 8-category value as the lineup choice)
+  const bigGame = new Map();
+  for (const W of weeks.values()) for (const [team, o] of W) for (const g of o.benchGames) {
+    const v = score({ ...g, gp: 1 }), cur = bigGame.get(team);
+    if (!cur || v > cur.value) bigGame.set(team, { player: g.name, date: g.date, week: g.week, nbaTeam: g.nbaTeam, slot: g.slot, value: Math.round(v * 100) / 100,
+      line: { pts: g.pts, treb: g.treb, ast: g.ast, tpm: g.tpm, stl: g.stl, blk: g.blk, fgm: g.fgm, fga: g.fga, ftm: g.ftm, fta: g.fta } });
+  }
   const A = roto(act), O = roto(opt);
   const teams = league.teams.map((t) => {
     const alone = roto(new Map([...act].map(([n, x]) => [n, n === t.name ? opt.get(n) : x]))).get(t.name);
@@ -121,7 +129,7 @@ function hindsight(league, { end } = {}) {
     const benched = [...missed.get(t.name)].sort((x, y) => y[1] - x[1]).slice(0, 3).map(([player, weeks]) => ({ player, weeks }));
     return {
       team: t.name, actualRank: a.rank, actualPts: a.points, aloneRank: alone.rank, alonePts: alone.points,
-      allRank: o.rank, allPts: o.points, gpActual: a.gp, gpBest: o.gp, catGain, benched,
+      allRank: o.rank, allPts: o.points, gpActual: a.gp, gpBest: o.gp, catGain, benched, bigGame: bigGame.get(t.name) || null,
     };
   }).sort((x, y) => x.actualRank - y.actualRank || y.actualPts - x.actualPts);
   return { from: SEASON_START, through: last, weeks: weeks.size, teams };
@@ -138,4 +146,7 @@ if (require.main === module) {
     const f = (rk, p) => `${String(rk).padStart(2)} (${p.toFixed(1).padStart(4)})`.padEnd(14);
     console.log(f(t.actualRank, t.actualPts) + f(t.aloneRank, t.alonePts) + f(t.allRank, t.allPts) + t.team + (t.benched.length ? `  [benched: ${t.benched.map((b) => `${b.player} ${b.weeks}w`).join(', ')}]` : ''));
   }
+  console.log('\nBiggest game left on the bench');
+  for (const t of r.teams) { const g = t.bigGame; if (!g) { console.log(`  ${t.team}: none`); continue; }
+    const l = g.line; console.log(`  ${t.team}: ${g.player} (${g.nbaTeam}, ${g.slot}) ${g.date}: ${l.pts} pts, ${l.treb} reb, ${l.ast} ast, ${l.tpm} 3PM, ${l.stl} stl, ${l.blk} blk, ${l.fgm}-${l.fga} FG, ${l.ftm}-${l.fta} FT (value ${g.value})`); }
 }

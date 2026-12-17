@@ -41,7 +41,7 @@ async function main() {
     for (const a of athletes) {
       if (!a.displayName || !a.dateOfBirth) continue;
       const exp = a.experience && Number.isFinite(a.experience.years) ? a.experience.years : null;
-      players[normName(a.displayName)] = { name: a.displayName, dob: a.dateOfBirth.slice(0, 10), exp };
+      players[normName(a.displayName)] = { name: a.displayName, dob: a.dateOfBirth.slice(0, 10), exp, espnId: a.id ? String(a.id) : undefined };
       found++;
     }
   }
