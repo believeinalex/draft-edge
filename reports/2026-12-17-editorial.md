@@ -7,7 +7,7 @@ Your active nine finished −15.0 against projection. Bam (30 points, 8-of-8 at 
 The standings are steady. Billy has 92, Finn 89 and you 83. The end-of-week projection has Billy 94, Finn 87 and you 82. Your odds of first actually rose to 43% (Billy 36%), because the season model cares more about Luka's health than about one week. Herb's Astonishing Team gained four points in the top-third odds.
 
 The close races:
-- **Assists:** Wednesday's 31 assists from your guards pushed your lead back to nine over Herb (1,050 to 1,041).
+- **Assists:** Wednesday's 36 assists from your active players (24 from the four guards) pushed your lead back to nine over Herb (1,050 to 1,041).
 - **Rebounds:** Finn has passed you, 1,348 to 1,342.
 - **Steals:** Billy is seven ahead of you (252 to 245), and Herb is three behind.
 - **Blocks:** you're two behind Grilled Teampura.
