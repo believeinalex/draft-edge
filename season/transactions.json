@@ -2388,6 +2388,74 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-18 03:49",
+      "type": "add_drop",
+      "team": "Grilled Teampura",
+      "add": [
+        {
+          "name": "Egor Dëmin",
+          "nbaTeam": "BKN",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": []
+    },
+    {
+      "date": "2026-12-19 14:57",
+      "type": "add_drop",
+      "team": "Shut Up and Jam Gaiden",
+      "add": [],
+      "drop": [
+        {
+          "name": "Ajay Mitchell",
+          "nbaTeam": "OKC",
+          "pos": [
+            "PG",
+            "SG",
+            "SF"
+          ],
+          "status": "O"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19 15:01",
+      "type": "add_drop",
+      "team": "Shut Up and Jam Gaiden",
+      "add": [
+        {
+          "name": "Saddiq Bey",
+          "nbaTeam": "NOP",
+          "pos": [
+            "SF",
+            "PF"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": []
+    },
+    {
+      "date": "2026-12-19 15:07",
+      "type": "add_drop",
+      "team": "#WashedAutoDraftKing",
+      "add": [
+        {
+          "name": "Ryan Conwell",
+          "nbaTeam": "MIA",
+          "pos": [
+            "SG"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": []
     }
   ]
 }
