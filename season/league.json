@@ -9,8 +9,8 @@
     "Finn will turn Bert into bacon"
   ],
   "generatedFrom": "season/draft_2026-10-18.txt",
-  "transactionsApplied": 117,
-  "asOf": "2026-12-19 15:07",
+  "transactionsApplied": 118,
+  "asOf": "2026-12-20 10:00",
   "statsAsOf": "2026-12-19",
   "lineupAsOf": "2026-12-14",
   "standingsAsOf": "2026-12-01",
@@ -522,39 +522,6 @@
           "thisWeek": null
         },
         {
-          "name": "Keaton Wagler",
-          "rk": 248,
-          "nbaTeam": "LAC",
-          "pos": [
-            "SG"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-12-17 07:41",
-          "projZ": -3.63,
-          "stats": {
-            "gp": 26,
-            "mpg": 21,
-            "fgPct": 0.345,
-            "fgm": 2.9,
-            "fga": 8.5,
-            "ftPct": 0.881,
-            "ftm": 4.3,
-            "fta": 4.8,
-            "tpm": 1.4,
-            "pts": 11.5,
-            "treb": 3.3,
-            "ast": 2.5,
-            "stl": 0.7,
-            "blk": 0.1,
-            "valueTotal": -2.11,
-            "rank": 214
-          },
-          "injury": null,
-          "thisWeek": null
-        },
-        {
           "name": "Saddiq Bey",
           "rk": 98,
           "nbaTeam": "NOP",
@@ -584,6 +551,40 @@
             "blk": 0.3,
             "valueTotal": 0.06,
             "rank": 144
+          },
+          "injury": null,
+          "thisWeek": null
+        },
+        {
+          "name": "Baylor Scheierman",
+          "rk": 238,
+          "nbaTeam": "BOS",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "trade",
+          "acquiredDate": "2026-12-20 10:00",
+          "projZ": -3.21,
+          "stats": {
+            "gp": 27,
+            "mpg": 19.7,
+            "fgPct": 0.427,
+            "fgm": 2.4,
+            "fga": 5.6,
+            "ftPct": 1,
+            "ftm": 0.9,
+            "fta": 0.9,
+            "tpm": 1.4,
+            "pts": 7.1,
+            "treb": 4.2,
+            "ast": 1.6,
+            "stl": 0.9,
+            "blk": 0,
+            "valueTotal": -2.19,
+            "rank": 217
           },
           "injury": null,
           "thisWeek": null
@@ -715,25 +716,37 @@
           "name": "Saddiq Bey",
           "dir": "in",
           "how": "FA"
+        },
+        {
+          "date": "2026-12-20 10:00",
+          "name": "Keaton Wagler",
+          "dir": "out",
+          "how": "trade"
+        },
+        {
+          "date": "2026-12-20 10:00",
+          "name": "Baylor Scheierman",
+          "dir": "in",
+          "how": "trade"
         }
       ],
       "acquisitionsLeft": 8,
       "projTotals": {
-        "fgPct": 0.4794,
-        "ftPct": 0.7992,
-        "tpm": 1446,
-        "pts": 14797,
-        "treb": 5277,
-        "ast": 3556,
-        "stl": 947,
-        "blk": 619
+        "fgPct": 0.4807,
+        "ftPct": 0.8002,
+        "tpm": 1461,
+        "pts": 14456,
+        "treb": 5371,
+        "ast": 3524,
+        "stl": 963,
+        "blk": 611
       },
       "projRoto": {
-        "total": 98,
+        "total": 97,
         "fgPct": 11,
         "ftPct": 10,
         "tpm": 11,
-        "pts": 14,
+        "pts": 13,
         "treb": 14,
         "ast": 13,
         "stl": 13,
@@ -741,26 +754,26 @@
       },
       "projRank": 1,
       "actualTotals": {
-        "fgPct": 0.4701,
-        "ftPct": 0.8136,
-        "tpm": 487,
-        "pts": 5173,
-        "treb": 1963,
-        "ast": 1337,
-        "stl": 344,
-        "blk": 203
+        "fgPct": 0.4759,
+        "ftPct": 0.8088,
+        "tpm": 489,
+        "pts": 5066,
+        "treb": 1991,
+        "ast": 1315,
+        "stl": 350,
+        "blk": 200
       },
-      "gamesPlayed": 350,
+      "gamesPlayed": 351,
       "actualRoto": {
-        "total": 103,
-        "fgPct": 9,
-        "ftPct": 12,
+        "total": 104,
+        "fgPct": 12,
+        "ftPct": 11,
         "tpm": 10,
         "pts": 14,
         "treb": 15,
         "ast": 15,
         "stl": 15,
-        "blk": 13
+        "blk": 12
       },
       "actualRank": 1,
       "realTotals": {
@@ -794,8 +807,8 @@
       },
       "pendingIn": [
         "Goga Bitadze",
-        "Keaton Wagler",
-        "Saddiq Bey"
+        "Saddiq Bey",
+        "Baylor Scheierman"
       ],
       "pendingOut": [
         "Ajay Mitchell",
@@ -1487,15 +1500,15 @@
       },
       "gamesPlayed": 310,
       "actualRoto": {
-        "total": 93,
+        "total": 95,
         "fgPct": 2,
         "ftPct": 15,
         "tpm": 15,
         "pts": 15,
         "treb": 10,
         "ast": 14,
-        "stl": 10,
-        "blk": 12
+        "stl": 11,
+        "blk": 13
       },
       "actualRank": 2,
       "realTotals": {
@@ -2144,9 +2157,9 @@
         "blk": 649
       },
       "projRoto": {
-        "total": 78.5,
+        "total": 79,
         "fgPct": 12,
-        "ftPct": 13.5,
+        "ftPct": 14,
         "tpm": 6,
         "pts": 11,
         "treb": 8,
@@ -2167,8 +2180,8 @@
       },
       "gamesPlayed": 284,
       "actualRoto": {
-        "total": 52.5,
-        "fgPct": 11.5,
+        "total": 51.5,
+        "fgPct": 10.5,
         "ftPct": 14,
         "tpm": 3,
         "pts": 5,
@@ -2888,14 +2901,14 @@
         "blk": 513
       },
       "projRoto": {
-        "total": 72,
+        "total": 74,
         "fgPct": 9,
         "ftPct": 2,
         "tpm": 14,
-        "pts": 13,
+        "pts": 14,
         "treb": 7,
         "ast": 12,
-        "stl": 7,
+        "stl": 8,
         "blk": 8
       },
       "projRank": 4,
@@ -2911,11 +2924,11 @@
       },
       "gamesPlayed": 304,
       "actualRoto": {
-        "total": 59,
+        "total": 58,
         "fgPct": 7,
         "ftPct": 1,
         "tpm": 11,
-        "pts": 8,
+        "pts": 7,
         "treb": 7,
         "ast": 9,
         "stl": 7,
@@ -3608,14 +3621,14 @@
         "blk": 533
       },
       "projRoto": {
-        "total": 68,
+        "total": 69,
         "fgPct": 4,
         "ftPct": 11,
         "tpm": 8,
         "pts": 9,
-        "treb": 10,
-        "ast": 9,
-        "stl": 8,
+        "treb": 11,
+        "ast": 8,
+        "stl": 9,
         "blk": 9
       },
       "projRank": 5,
@@ -4361,14 +4374,14 @@
         "blk": 483
       },
       "projRoto": {
-        "total": 66.5,
+        "total": 67.5,
         "fgPct": 10,
         "ftPct": 6.5,
         "tpm": 9,
         "pts": 8,
         "treb": 13,
         "ast": 5,
-        "stl": 9,
+        "stl": 10,
         "blk": 6
       },
       "projRank": 6,
@@ -4384,9 +4397,9 @@
       },
       "gamesPlayed": 317,
       "actualRoto": {
-        "total": 57,
+        "total": 56,
         "fgPct": 4,
-        "ftPct": 9,
+        "ftPct": 8,
         "tpm": 8,
         "pts": 4,
         "treb": 11,
@@ -4879,35 +4892,34 @@
           }
         },
         {
-          "name": "Baylor Scheierman",
-          "rk": 238,
-          "nbaTeam": "BOS",
+          "name": "Keaton Wagler",
+          "rk": 248,
+          "nbaTeam": "LAC",
           "pos": [
-            "SG",
-            "SF"
+            "SG"
           ],
           "price": 0,
           "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-12-16 19:30",
-          "projZ": -3.21,
+          "acquired": "trade",
+          "acquiredDate": "2026-12-20 10:00",
+          "projZ": -3.63,
           "stats": {
-            "gp": 27,
-            "mpg": 19.7,
-            "fgPct": 0.427,
-            "fgm": 2.4,
-            "fga": 5.6,
-            "ftPct": 1,
-            "ftm": 0.9,
-            "fta": 0.9,
+            "gp": 26,
+            "mpg": 21,
+            "fgPct": 0.345,
+            "fgm": 2.9,
+            "fga": 8.5,
+            "ftPct": 0.881,
+            "ftm": 4.3,
+            "fta": 4.8,
             "tpm": 1.4,
-            "pts": 7.1,
-            "treb": 4.2,
-            "ast": 1.6,
-            "stl": 0.9,
-            "blk": 0,
-            "valueTotal": -2.19,
-            "rank": 217
+            "pts": 11.5,
+            "treb": 3.3,
+            "ast": 2.5,
+            "stl": 0.7,
+            "blk": 0.1,
+            "valueTotal": -2.11,
+            "rank": 214
           },
           "injury": null,
           "thisWeek": null
@@ -5147,51 +5159,63 @@
           "name": "Baylor Scheierman",
           "dir": "in",
           "how": "FA"
+        },
+        {
+          "date": "2026-12-20 10:00",
+          "name": "Keaton Wagler",
+          "dir": "in",
+          "how": "trade"
+        },
+        {
+          "date": "2026-12-20 10:00",
+          "name": "Baylor Scheierman",
+          "dir": "out",
+          "how": "trade"
         }
       ],
       "acquisitionsLeft": 1,
       "projTotals": {
-        "fgPct": 0.4728,
-        "ftPct": 0.8075,
-        "tpm": 1233,
-        "pts": 12053,
-        "treb": 4883,
-        "ast": 3080,
-        "stl": 880,
-        "blk": 565
+        "fgPct": 0.4715,
+        "ftPct": 0.8059,
+        "tpm": 1219,
+        "pts": 12393,
+        "treb": 4789,
+        "ast": 3112,
+        "stl": 864,
+        "blk": 572
       },
       "projRoto": {
-        "total": 66,
-        "fgPct": 7.5,
-        "ftPct": 13.5,
-        "tpm": 4,
-        "pts": 2,
-        "treb": 11,
-        "ast": 8,
-        "stl": 10,
+        "total": 62,
+        "fgPct": 7,
+        "ftPct": 13,
+        "tpm": 3,
+        "pts": 3,
+        "treb": 10,
+        "ast": 9,
+        "stl": 7,
         "blk": 10
       },
       "projRank": 7,
       "actualTotals": {
-        "fgPct": 0.4748,
-        "ftPct": 0.7925,
-        "tpm": 452,
-        "pts": 4288,
-        "treb": 1637,
-        "ast": 1090,
-        "stl": 315,
-        "blk": 197
+        "fgPct": 0.468,
+        "ftPct": 0.8002,
+        "tpm": 451,
+        "pts": 4396,
+        "treb": 1609,
+        "ast": 1111,
+        "stl": 309,
+        "blk": 199
       },
-      "gamesPlayed": 293,
+      "gamesPlayed": 292,
       "actualRoto": {
-        "total": 70,
-        "fgPct": 10,
-        "ftPct": 7,
+        "total": 73,
+        "fgPct": 9,
+        "ftPct": 9,
         "tpm": 5,
-        "pts": 7,
+        "pts": 8,
         "treb": 9,
-        "ast": 10,
-        "stl": 11,
+        "ast": 12,
+        "stl": 10,
         "blk": 11
       },
       "actualRank": 5,
@@ -5225,7 +5249,7 @@
         "teamNameInferred": false
       },
       "pendingIn": [
-        "Baylor Scheierman"
+        "Keaton Wagler"
       ],
       "pendingOut": [
         "Saddiq Bey"
@@ -5734,9 +5758,9 @@
       },
       "gamesPlayed": 273,
       "actualRoto": {
-        "total": 47,
+        "total": 46,
         "fgPct": 1,
-        "ftPct": 8,
+        "ftPct": 7,
         "tpm": 12,
         "pts": 3,
         "treb": 3,
@@ -7592,11 +7616,11 @@
         "blk": 509
       },
       "projRoto": {
-        "total": 54,
+        "total": 53,
         "fgPct": 1,
         "ftPct": 5,
         "tpm": 12,
-        "pts": 3,
+        "pts": 2,
         "treb": 1,
         "ast": 11,
         "stl": 14,
@@ -7617,11 +7641,11 @@
       "actualRoto": {
         "total": 75,
         "fgPct": 3,
-        "ftPct": 11,
+        "ftPct": 12,
         "tpm": 14,
         "pts": 6,
         "treb": 8,
-        "ast": 12,
+        "ast": 11,
         "stl": 13,
         "blk": 8
       },
@@ -8138,10 +8162,10 @@
         "blk": 479
       },
       "projRoto": {
-        "total": 51.5,
-        "fgPct": 7.5,
+        "total": 53,
+        "fgPct": 8,
         "ftPct": 12,
-        "tpm": 3,
+        "tpm": 4,
         "pts": 10,
         "treb": 3,
         "ast": 7,
@@ -8161,13 +8185,13 @@
       },
       "gamesPlayed": 272,
       "actualRoto": {
-        "total": 59,
+        "total": 58,
         "fgPct": 8,
         "ftPct": 10,
         "tpm": 4,
         "pts": 10,
         "treb": 6,
-        "ast": 11,
+        "ast": 10,
         "stl": 5,
         "blk": 5
       },
@@ -10102,8 +10126,8 @@
       },
       "gamesPlayed": 298,
       "actualRoto": {
-        "total": 62.5,
-        "fgPct": 11.5,
+        "total": 61.5,
+        "fgPct": 10.5,
         "ftPct": 3,
         "tpm": 7,
         "pts": 13,
