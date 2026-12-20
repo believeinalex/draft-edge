@@ -21,4 +21,4 @@ Tomorrow is lock day, so run `npm run lineup` tonight once the late news is in. 
 
 Finn's solve is 87.6:
 - **Starters:** Trae, Hart, Braun, da Silva, Wemby, Edgecombe, Tre Jones, Nurkić and Bassey.
-- **Bench:** Miller and Amen, who have only 2 games each.
+- **Bench:** Miller (4 games) and Amen (only 2). The solver prefers Bassey and Nurkić's rebounds to Miller this week.
