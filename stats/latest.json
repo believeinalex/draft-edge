@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-19",
-  "source": "stats/raw/2026-12-19.txt",
+  "asOf": "2026-12-20",
+  "source": "stats/raw/2026-12-20.txt",
   "perGame": true,
   "players": [
     {
@@ -26,7 +26,7 @@
       "ast": 3.1,
       "stl": 1.4,
       "blk": 3.7,
-      "valueTotal": 19.45
+      "valueTotal": 19.15
     },
     {
       "rank": 2,
@@ -52,37 +52,12 @@
       "ast": 7.8,
       "stl": 1.8,
       "blk": 0.5,
-      "valueTotal": 15.38
+      "valueTotal": 15.08
     },
     {
       "rank": 3,
-      "rankMove": 1,
-      "rankMoveSigned": true,
-      "name": "Nikola Jokic",
-      "pos": [
-        "C"
-      ],
-      "nbaTeam": "DEN",
-      "gp": 25,
-      "mpg": 36.4,
-      "fgPct": 0.531,
-      "fgm": 9.3,
-      "fga": 17.6,
-      "ftPct": 0.857,
-      "ftm": 4.3,
-      "fta": 5,
-      "tpm": 1.3,
-      "pts": 24.3,
-      "treb": 10.4,
-      "ast": 8.8,
-      "stl": 1.5,
-      "blk": 0.8,
-      "valueTotal": 13.19
-    },
-    {
-      "rank": 4,
-      "rankMove": -1,
-      "rankMoveSigned": true,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Cooper Flagg",
       "pos": [
         "SG",
@@ -90,21 +65,46 @@
         "PF"
       ],
       "nbaTeam": "DAL",
-      "gp": 25,
-      "mpg": 35.1,
-      "fgPct": 0.474,
-      "fgm": 8.6,
-      "fga": 18.2,
-      "ftPct": 0.881,
-      "ftm": 7.1,
-      "fta": 8,
+      "gp": 26,
+      "mpg": 35,
+      "fgPct": 0.487,
+      "fgm": 9,
+      "fga": 18.4,
+      "ftPct": 0.878,
+      "ftm": 7.2,
+      "fta": 8.2,
       "tpm": 1.5,
-      "pts": 25.8,
+      "pts": 26.6,
       "treb": 6.8,
       "ast": 7.7,
       "stl": 2.2,
       "blk": 1,
-      "valueTotal": 13.14
+      "valueTotal": 13.43
+    },
+    {
+      "rank": 4,
+      "rankMove": null,
+      "rankMoveSigned": null,
+      "name": "Nikola Jokic",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "DEN",
+      "gp": 26,
+      "mpg": 36.4,
+      "fgPct": 0.528,
+      "fgm": 9.2,
+      "fga": 17.3,
+      "ftPct": 0.858,
+      "ftm": 4.4,
+      "fta": 5.2,
+      "tpm": 1.3,
+      "pts": 24,
+      "treb": 10.2,
+      "ast": 8.7,
+      "stl": 1.5,
+      "blk": 0.8,
+      "valueTotal": 12.62
     },
     {
       "rank": 5,
@@ -129,7 +129,7 @@
       "ast": 4,
       "stl": 0.7,
       "blk": 0.2,
-      "valueTotal": 12.29
+      "valueTotal": 11.98
     },
     {
       "rank": 6,
@@ -140,21 +140,21 @@
         "PG"
       ],
       "nbaTeam": "DEN",
-      "gp": 24,
-      "mpg": 36.2,
-      "fgPct": 0.499,
+      "gp": 25,
+      "mpg": 36.3,
+      "fgPct": 0.5,
       "fgm": 8.7,
       "fga": 17.4,
-      "ftPct": 0.903,
+      "ftPct": 0.895,
       "ftm": 5.5,
-      "fta": 6,
+      "fta": 6.1,
       "tpm": 3.1,
-      "pts": 25.9,
-      "treb": 4.4,
-      "ast": 5.3,
-      "stl": 1.3,
+      "pts": 26,
+      "treb": 4.5,
+      "ast": 5.5,
+      "stl": 1.4,
       "blk": 1,
-      "valueTotal": 11.34
+      "valueTotal": 11.3
     },
     {
       "rank": 7,
@@ -180,7 +180,7 @@
       "ast": 3.5,
       "stl": 2,
       "blk": 0.8,
-      "valueTotal": 10.58
+      "valueTotal": 10.28
     },
     {
       "rank": 8,
@@ -206,7 +206,7 @@
       "ast": 2.5,
       "stl": 1.2,
       "blk": 1.5,
-      "valueTotal": 9.86
+      "valueTotal": 9.55
     },
     {
       "rank": 9,
@@ -232,7 +232,7 @@
       "ast": 4,
       "stl": 0.8,
       "blk": 0.8,
-      "valueTotal": 9.01
+      "valueTotal": 8.7
     },
     {
       "rank": 10,
@@ -258,7 +258,7 @@
       "ast": 8.3,
       "stl": 1.3,
       "blk": 0.9,
-      "valueTotal": 8.84
+      "valueTotal": 8.53
     },
     {
       "rank": 11,
@@ -284,7 +284,7 @@
       "ast": 7,
       "stl": 1,
       "blk": 0.6,
-      "valueTotal": 8.71
+      "valueTotal": 8.4
     },
     {
       "rank": 12,
@@ -311,7 +311,7 @@
       "ast": 5.6,
       "stl": 1.6,
       "blk": 1.2,
-      "valueTotal": 8.59
+      "valueTotal": 8.28
     },
     {
       "rank": 13,
@@ -337,12 +337,12 @@
       "ast": 1.3,
       "stl": 0.7,
       "blk": 3,
-      "valueTotal": 8.43
+      "valueTotal": 8.12
     },
     {
       "rank": 14,
-      "rankMove": 1,
-      "rankMoveSigned": true,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Austin Reaves",
       "pos": [
         "PG",
@@ -350,26 +350,26 @@
         "SF"
       ],
       "nbaTeam": "LAL",
-      "gp": 21,
+      "gp": 22,
       "mpg": 36.3,
-      "fgPct": 0.489,
+      "fgPct": 0.483,
       "fgm": 8.5,
-      "fga": 17.4,
-      "ftPct": 0.903,
+      "fga": 17.6,
+      "ftPct": 0.895,
       "ftm": 6.2,
-      "fta": 6.9,
+      "fta": 7,
       "tpm": 2.6,
-      "pts": 25.8,
+      "pts": 25.9,
       "treb": 4.1,
-      "ast": 5,
-      "stl": 1,
-      "blk": 0.2,
-      "valueTotal": 7.9
+      "ast": 5.2,
+      "stl": 1.1,
+      "blk": 0.3,
+      "valueTotal": 7.91
     },
     {
       "rank": 15,
-      "rankMove": -1,
-      "rankMoveSigned": true,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Tyrese Haliburton",
       "pos": [
         "PG",
@@ -390,7 +390,7 @@
       "ast": 7.9,
       "stl": 0.8,
       "blk": 0.8,
-      "valueTotal": 7.75
+      "valueTotal": 7.44
     },
     {
       "rank": 16,
@@ -416,7 +416,7 @@
       "ast": 7.4,
       "stl": 0.9,
       "blk": 0.8,
-      "valueTotal": 7.64
+      "valueTotal": 7.34
     },
     {
       "rank": 17,
@@ -442,7 +442,7 @@
       "ast": 7.7,
       "stl": 1.1,
       "blk": 0.4,
-      "valueTotal": 7.6
+      "valueTotal": 7.29
     },
     {
       "rank": 18,
@@ -469,7 +469,7 @@
       "ast": 1.5,
       "stl": 3.5,
       "blk": 0.5,
-      "valueTotal": 7.58
+      "valueTotal": 7.27
     },
     {
       "rank": 19,
@@ -494,7 +494,7 @@
       "ast": 5.2,
       "stl": 0.9,
       "blk": 0.8,
-      "valueTotal": 7.55
+      "valueTotal": 7.24
     },
     {
       "rank": 20,
@@ -519,7 +519,7 @@
       "ast": 5.3,
       "stl": 1.2,
       "blk": 0.5,
-      "valueTotal": 7.47
+      "valueTotal": 7.16
     },
     {
       "rank": 21,
@@ -545,7 +545,7 @@
       "ast": 5.2,
       "stl": 1.6,
       "blk": 0.4,
-      "valueTotal": 7.12
+      "valueTotal": 6.81
     },
     {
       "rank": 22,
@@ -570,7 +570,7 @@
       "ast": 4,
       "stl": 1.5,
       "blk": 0.9,
-      "valueTotal": 6.98
+      "valueTotal": 6.68
     },
     {
       "rank": 23,
@@ -596,7 +596,7 @@
       "ast": 5.4,
       "stl": 1,
       "blk": 1.2,
-      "valueTotal": 6.69
+      "valueTotal": 6.39
     },
     {
       "rank": 24,
@@ -621,7 +621,7 @@
       "ast": 7.5,
       "stl": 1,
       "blk": 0,
-      "valueTotal": 6.54
+      "valueTotal": 6.23
     },
     {
       "rank": 25,
@@ -647,7 +647,7 @@
       "ast": 3.1,
       "stl": 1.5,
       "blk": 0.9,
-      "valueTotal": 6.29
+      "valueTotal": 5.98
     },
     {
       "rank": 26,
@@ -672,7 +672,7 @@
       "ast": 4.3,
       "stl": 1.1,
       "blk": 1,
-      "valueTotal": 6.26
+      "valueTotal": 5.95
     },
     {
       "rank": 27,
@@ -698,7 +698,7 @@
       "ast": 6.5,
       "stl": 0.9,
       "blk": 0.5,
-      "valueTotal": 6.14
+      "valueTotal": 5.83
     },
     {
       "rank": 28,
@@ -725,7 +725,7 @@
       "ast": 3.9,
       "stl": 0.6,
       "blk": 0.7,
-      "valueTotal": 6.03
+      "valueTotal": 5.72
     },
     {
       "rank": 29,
@@ -751,7 +751,7 @@
       "ast": 5.3,
       "stl": 0.8,
       "blk": 0.8,
-      "valueTotal": 5.84
+      "valueTotal": 5.52
     },
     {
       "rank": 30,
@@ -777,7 +777,7 @@
       "ast": 3.5,
       "stl": 1.7,
       "blk": 0.7,
-      "valueTotal": 5.77
+      "valueTotal": 5.47
     },
     {
       "rank": 31,
@@ -803,7 +803,7 @@
       "ast": 5,
       "stl": 1,
       "blk": 0.2,
-      "valueTotal": 5.58
+      "valueTotal": 5.27
     },
     {
       "rank": 32,
@@ -830,7 +830,7 @@
       "ast": 5.5,
       "stl": 1.5,
       "blk": 1.2,
-      "valueTotal": 5.42
+      "valueTotal": 5.12
     },
     {
       "rank": 33,
@@ -841,26 +841,26 @@
         "C"
       ],
       "nbaTeam": "LAL",
-      "gp": 26,
-      "mpg": 31.9,
-      "fgPct": 0.66,
+      "gp": 27,
+      "mpg": 32,
+      "fgPct": 0.665,
       "fgm": 5.3,
       "fga": 8,
-      "ftPct": 0.549,
+      "ftPct": 0.547,
       "ftm": 1.9,
       "fta": 3.5,
       "tpm": 0,
       "pts": 12.6,
-      "treb": 11,
-      "ast": 2.1,
+      "treb": 11.1,
+      "ast": 2,
       "stl": 1,
       "blk": 2.2,
-      "valueTotal": 5.42
+      "valueTotal": 5.1
     },
     {
       "rank": 34,
-      "rankMove": 1,
-      "rankMoveSigned": true,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Cedric Coward",
       "pos": [
         "SG",
@@ -881,12 +881,12 @@
       "ast": 3.4,
       "stl": 1.3,
       "blk": 0.5,
-      "valueTotal": 5.28
+      "valueTotal": 4.98
     },
     {
       "rank": 35,
-      "rankMove": 1,
-      "rankMoveSigned": true,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Kyshawn George",
       "pos": [
         "SG",
@@ -908,12 +908,12 @@
       "ast": 4.4,
       "stl": 1,
       "blk": 1.3,
-      "valueTotal": 5.18
+      "valueTotal": 4.87
     },
     {
       "rank": 36,
-      "rankMove": 1,
-      "rankMoveSigned": true,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "LeBron James",
       "pos": [
         "SF",
@@ -934,12 +934,12 @@
       "ast": 6.4,
       "stl": 1,
       "blk": 0.6,
-      "valueTotal": 5.11
+      "valueTotal": 4.81
     },
     {
       "rank": 37,
-      "rankMove": 1,
-      "rankMoveSigned": true,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Paul George",
       "pos": [
         "SF",
@@ -960,36 +960,11 @@
       "ast": 3.9,
       "stl": 2,
       "blk": 0.3,
-      "valueTotal": 5.1
+      "valueTotal": 4.8
     },
     {
       "rank": 38,
-      "rankMove": -4,
-      "rankMoveSigned": true,
-      "name": "Donovan Clingan",
-      "pos": [
-        "C"
-      ],
-      "nbaTeam": "POR",
-      "gp": 27,
-      "mpg": 27.5,
-      "fgPct": 0.563,
-      "fgm": 4.6,
-      "fga": 8.2,
-      "ftPct": 0.604,
-      "ftm": 1.2,
-      "fta": 2,
-      "tpm": 0.8,
-      "pts": 11.3,
-      "treb": 11,
-      "ast": 2.2,
-      "stl": 0.5,
-      "blk": 2.1,
-      "valueTotal": 5.07
-    },
-    {
-      "rank": 39,
-      "rankMove": 2,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Julius Randle",
       "pos": [
@@ -1010,12 +985,12 @@
       "ast": 4.3,
       "stl": 1,
       "blk": 0.1,
-      "valueTotal": 5.03
+      "valueTotal": 4.72
     },
     {
-      "rank": 40,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 39,
+      "rankMove": 1,
+      "rankMoveSigned": true,
       "name": "Ayo Dosunmu",
       "pos": [
         "PG",
@@ -1036,11 +1011,11 @@
       "ast": 3.6,
       "stl": 1.3,
       "blk": 0.4,
-      "valueTotal": 4.78
+      "valueTotal": 4.48
     },
     {
-      "rank": 41,
-      "rankMove": 1,
+      "rank": 40,
+      "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Davion Mitchell",
       "pos": [
@@ -1061,7 +1036,32 @@
       "ast": 8.9,
       "stl": 1.2,
       "blk": 0.5,
-      "valueTotal": 4.73
+      "valueTotal": 4.43
+    },
+    {
+      "rank": 41,
+      "rankMove": -3,
+      "rankMoveSigned": true,
+      "name": "Donovan Clingan",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "POR",
+      "gp": 28,
+      "mpg": 27.6,
+      "fgPct": 0.562,
+      "fgm": 4.5,
+      "fga": 8.1,
+      "ftPct": 0.604,
+      "ftm": 1.1,
+      "fta": 1.9,
+      "tpm": 0.8,
+      "pts": 11,
+      "treb": 10.9,
+      "ast": 2.2,
+      "stl": 0.5,
+      "blk": 2,
+      "valueTotal": 4.41
     },
     {
       "rank": 42,
@@ -1073,21 +1073,21 @@
         "SF"
       ],
       "nbaTeam": "ATL",
-      "gp": 26,
+      "gp": 27,
       "mpg": 32.4,
-      "fgPct": 0.488,
+      "fgPct": 0.487,
       "fgm": 4.1,
-      "fga": 8.3,
-      "ftPct": 0.568,
-      "ftm": 1,
+      "fga": 8.4,
+      "ftPct": 0.543,
+      "ftm": 0.9,
       "fta": 1.7,
-      "tpm": 0.4,
-      "pts": 9.5,
+      "tpm": 0.3,
+      "pts": 9.4,
       "treb": 8.4,
       "ast": 5.8,
       "stl": 2.9,
-      "blk": 0.3,
-      "valueTotal": 4.68
+      "blk": 0.4,
+      "valueTotal": 4.4
     },
     {
       "rank": 43,
@@ -1113,7 +1113,7 @@
       "ast": 6.2,
       "stl": 0.8,
       "blk": 0.5,
-      "valueTotal": 4.61
+      "valueTotal": 4.3
     },
     {
       "rank": 44,
@@ -1139,7 +1139,7 @@
       "ast": 4.8,
       "stl": 1.1,
       "blk": 0.2,
-      "valueTotal": 4.56
+      "valueTotal": 4.25
     },
     {
       "rank": 45,
@@ -1166,7 +1166,7 @@
       "ast": 6.9,
       "stl": 1.2,
       "blk": 0.5,
-      "valueTotal": 4.44
+      "valueTotal": 4.13
     },
     {
       "rank": 46,
@@ -1193,7 +1193,7 @@
       "ast": 2.5,
       "stl": 1,
       "blk": 0.4,
-      "valueTotal": 4.38
+      "valueTotal": 4.07
     },
     {
       "rank": 47,
@@ -1219,37 +1219,10 @@
       "ast": 5.9,
       "stl": 1,
       "blk": 0.2,
-      "valueTotal": 4.29
+      "valueTotal": 3.98
     },
     {
       "rank": 48,
-      "rankMove": 7,
-      "rankMoveSigned": true,
-      "name": "Deni Avdija",
-      "pos": [
-        "SG",
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "POR",
-      "gp": 25,
-      "mpg": 33,
-      "fgPct": 0.489,
-      "fgm": 7.9,
-      "fga": 16.1,
-      "ftPct": 0.697,
-      "ftm": 6.1,
-      "fta": 8.7,
-      "tpm": 2.2,
-      "pts": 24,
-      "treb": 7.2,
-      "ast": 6.2,
-      "stl": 1.1,
-      "blk": 0.5,
-      "valueTotal": 4.27
-    },
-    {
-      "rank": 49,
       "rankMove": 9,
       "rankMoveSigned": true,
       "name": "Keyonte George",
@@ -1272,10 +1245,10 @@
       "ast": 6.5,
       "stl": 0.9,
       "blk": 0.2,
-      "valueTotal": 4.2
+      "valueTotal": 3.9
     },
     {
-      "rank": 50,
+      "rank": 49,
       "rankMove": 1,
       "rankMoveSigned": true,
       "name": "Trae Young",
@@ -1297,11 +1270,11 @@
       "ast": 8.9,
       "stl": 1.1,
       "blk": 0.2,
-      "valueTotal": 4.19
+      "valueTotal": 3.88
     },
     {
-      "rank": 51,
-      "rankMove": 3,
+      "rank": 50,
+      "rankMove": 4,
       "rankMoveSigned": true,
       "name": "LaMelo Ball",
       "pos": [
@@ -1322,11 +1295,11 @@
       "ast": 6.4,
       "stl": 1.5,
       "blk": 0.1,
-      "valueTotal": 4.18
+      "valueTotal": 3.87
     },
     {
-      "rank": 52,
-      "rankMove": -4,
+      "rank": 51,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Desmond Bane",
       "pos": [
@@ -1334,51 +1307,25 @@
         "SF"
       ],
       "nbaTeam": "ORL",
-      "gp": 25,
-      "mpg": 34.2,
-      "fgPct": 0.432,
-      "fgm": 6.1,
+      "gp": 26,
+      "mpg": 34.3,
+      "fgPct": 0.434,
+      "fgm": 6.2,
       "fga": 14.2,
-      "ftPct": 0.848,
-      "ftm": 2.2,
-      "fta": 2.6,
+      "ftPct": 0.855,
+      "ftm": 2.3,
+      "fta": 2.7,
       "tpm": 4.2,
-      "pts": 18.6,
+      "pts": 18.8,
       "treb": 3.6,
       "ast": 3.1,
-      "stl": 1.1,
+      "stl": 1,
       "blk": 0.5,
-      "valueTotal": 4.18
+      "valueTotal": 3.83
     },
     {
-      "rank": 53,
-      "rankMove": -4,
-      "rankMoveSigned": true,
-      "name": "Moussa Diabaté",
-      "pos": [
-        "PF",
-        "C"
-      ],
-      "nbaTeam": "CHA",
-      "gp": 23,
-      "mpg": 29.7,
-      "fgPct": 0.644,
-      "fgm": 4.1,
-      "fga": 6.3,
-      "ftPct": 0.769,
-      "ftm": 2.2,
-      "fta": 2.8,
-      "tpm": 0,
-      "pts": 10.3,
-      "treb": 10.3,
-      "ast": 2.1,
-      "stl": 1.2,
-      "blk": 0.9,
-      "valueTotal": 4.02
-    },
-    {
-      "rank": 54,
-      "rankMove": -4,
+      "rank": 52,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Trey Murphy III",
       "pos": [
@@ -1400,10 +1347,10 @@
       "ast": 2.8,
       "stl": 1.5,
       "blk": 0.3,
-      "valueTotal": 3.94
+      "valueTotal": 3.63
     },
     {
-      "rank": 55,
+      "rank": 53,
       "rankMove": 7,
       "rankMoveSigned": true,
       "name": "Domantas Sabonis",
@@ -1426,12 +1373,63 @@
       "ast": 4.6,
       "stl": 0.5,
       "blk": 0.2,
-      "valueTotal": 3.89
+      "valueTotal": 3.58
+    },
+    {
+      "rank": 54,
+      "rankMove": -3,
+      "rankMoveSigned": true,
+      "name": "Moussa Diabaté",
+      "pos": [
+        "PF",
+        "C"
+      ],
+      "nbaTeam": "CHA",
+      "gp": 24,
+      "mpg": 30,
+      "fgPct": 0.636,
+      "fgm": 4,
+      "fga": 6.3,
+      "ftPct": 0.761,
+      "ftm": 2.1,
+      "fta": 2.8,
+      "tpm": 0,
+      "pts": 10.1,
+      "treb": 10.3,
+      "ast": 2.2,
+      "stl": 1.1,
+      "blk": 1,
+      "valueTotal": 3.58
+    },
+    {
+      "rank": 55,
+      "rankMove": 6,
+      "rankMoveSigned": true,
+      "name": "Ja Morant",
+      "pos": [
+        "PG"
+      ],
+      "nbaTeam": "POR",
+      "gp": 13,
+      "mpg": 30.8,
+      "fgPct": 0.482,
+      "fgm": 7.4,
+      "fga": 15.3,
+      "ftPct": 0.906,
+      "ftm": 2.2,
+      "fta": 2.5,
+      "tpm": 1.8,
+      "pts": 18.8,
+      "treb": 3.1,
+      "ast": 5.5,
+      "stl": 1.1,
+      "blk": 0.2,
+      "valueTotal": 3.52
     },
     {
       "rank": 56,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rankMove": -1,
+      "rankMoveSigned": true,
       "name": "Michael Porter Jr.",
       "pos": [
         "SG",
@@ -1453,11 +1451,38 @@
       "ast": 1.8,
       "stl": 1,
       "blk": 0.4,
-      "valueTotal": 3.8
+      "valueTotal": 3.5
     },
     {
       "rank": 57,
-      "rankMove": -5,
+      "rankMove": 8,
+      "rankMoveSigned": true,
+      "name": "Deni Avdija",
+      "pos": [
+        "SG",
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "POR",
+      "gp": 26,
+      "mpg": 33.2,
+      "fgPct": 0.481,
+      "fgm": 7.8,
+      "fga": 16.2,
+      "ftPct": 0.693,
+      "ftm": 6,
+      "fta": 8.7,
+      "tpm": 2.2,
+      "pts": 23.7,
+      "treb": 7.4,
+      "ast": 6.3,
+      "stl": 1,
+      "blk": 0.5,
+      "valueTotal": 3.49
+    },
+    {
+      "rank": 58,
+      "rankMove": -6,
       "rankMoveSigned": true,
       "name": "Kyrie Irving",
       "pos": [
@@ -1479,11 +1504,11 @@
       "ast": 5,
       "stl": 1.1,
       "blk": 0.5,
-      "valueTotal": 3.76
+      "valueTotal": 3.46
     },
     {
-      "rank": 58,
-      "rankMove": -5,
+      "rank": 59,
+      "rankMove": -6,
       "rankMoveSigned": true,
       "name": "OG Anunoby",
       "pos": [
@@ -1505,37 +1530,37 @@
       "ast": 2.1,
       "stl": 1.3,
       "blk": 0.9,
-      "valueTotal": 3.76
+      "valueTotal": 3.45
     },
     {
-      "rank": 59,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 60,
+      "rankMove": -2,
+      "rankMoveSigned": true,
       "name": "Nickeil Alexander-Walker",
       "pos": [
         "PG",
         "SG"
       ],
       "nbaTeam": "ATL",
-      "gp": 26,
+      "gp": 27,
       "mpg": 31.8,
-      "fgPct": 0.403,
+      "fgPct": 0.4,
       "fgm": 6.7,
-      "fga": 16.7,
-      "ftPct": 0.914,
-      "ftm": 4.1,
-      "fta": 4.5,
+      "fga": 16.9,
+      "ftPct": 0.904,
+      "ftm": 4.2,
+      "fta": 4.6,
       "tpm": 3.2,
-      "pts": 20.7,
-      "treb": 3.3,
-      "ast": 2.9,
+      "pts": 20.9,
+      "treb": 3.5,
+      "ast": 3,
       "stl": 1.1,
       "blk": 0.5,
-      "valueTotal": 3.69
+      "valueTotal": 3.34
     },
     {
-      "rank": 60,
-      "rankMove": -3,
+      "rank": 61,
+      "rankMove": -5,
       "rankMoveSigned": true,
       "name": "Day'Ron Sharpe",
       "pos": [
@@ -1556,36 +1581,11 @@
       "ast": 4,
       "stl": 1.1,
       "blk": 1.3,
-      "valueTotal": 3.64
-    },
-    {
-      "rank": 61,
-      "rankMove": -1,
-      "rankMoveSigned": true,
-      "name": "Onyeka Okongwu",
-      "pos": [
-        "C"
-      ],
-      "nbaTeam": "ATL",
-      "gp": 26,
-      "mpg": 30.7,
-      "fgPct": 0.485,
-      "fgm": 5.5,
-      "fga": 11.3,
-      "ftPct": 0.722,
-      "ftm": 1.5,
-      "fta": 2.1,
-      "tpm": 1.9,
-      "pts": 14.4,
-      "treb": 7.9,
-      "ast": 2.6,
-      "stl": 0.9,
-      "blk": 1,
-      "valueTotal": 3.56
+      "valueTotal": 3.33
     },
     {
       "rank": 62,
-      "rankMove": -1,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Dylan Harper",
       "pos": [
@@ -1608,11 +1608,11 @@
       "ast": 4.4,
       "stl": 0.9,
       "blk": 0.1,
-      "valueTotal": 3.49
+      "valueTotal": 3.18
     },
     {
       "rank": 63,
-      "rankMove": 2,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Tyler Herro",
       "pos": [
@@ -1634,11 +1634,11 @@
       "ast": 4.6,
       "stl": 0.8,
       "blk": 0.2,
-      "valueTotal": 3.49
+      "valueTotal": 3.18
     },
     {
       "rank": 64,
-      "rankMove": -1,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Damian Lillard",
       "pos": [
@@ -1659,11 +1659,11 @@
       "ast": 4.2,
       "stl": 0.7,
       "blk": 0.2,
-      "valueTotal": 3.44
+      "valueTotal": 3.13
     },
     {
       "rank": 65,
-      "rankMove": 9,
+      "rankMove": 10,
       "rankMoveSigned": true,
       "name": "Darius Garland",
       "pos": [
@@ -1684,11 +1684,11 @@
       "ast": 6.7,
       "stl": 0.7,
       "blk": 0.2,
-      "valueTotal": 3.43
+      "valueTotal": 3.13
     },
     {
       "rank": 66,
-      "rankMove": 6,
+      "rankMove": 8,
       "rankMoveSigned": true,
       "name": "Darius Acuff Jr.",
       "pos": [
@@ -1709,11 +1709,11 @@
       "ast": 7,
       "stl": 0.8,
       "blk": 0.3,
-      "valueTotal": 3.31
+      "valueTotal": 3
     },
     {
       "rank": 67,
-      "rankMove": 4,
+      "rankMove": 6,
       "rankMoveSigned": true,
       "name": "Yaxel Lendeborg",
       "pos": [
@@ -1735,11 +1735,11 @@
       "ast": 4,
       "stl": 1,
       "blk": 0.7,
-      "valueTotal": 3.3
+      "valueTotal": 2.99
     },
     {
       "rank": 68,
-      "rankMove": 1,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Caleb Wilson",
       "pos": [
@@ -1760,11 +1760,11 @@
       "ast": 1.9,
       "stl": 1.8,
       "blk": 0.9,
-      "valueTotal": 3.22
+      "valueTotal": 2.91
     },
     {
       "rank": 69,
-      "rankMove": -5,
+      "rankMove": -6,
       "rankMoveSigned": true,
       "name": "VJ Edgecombe",
       "pos": [
@@ -1786,10 +1786,35 @@
       "ast": 4.6,
       "stl": 1.7,
       "blk": 0.4,
-      "valueTotal": 3.19
+      "valueTotal": 2.88
     },
     {
       "rank": 70,
+      "rankMove": -6,
+      "rankMoveSigned": true,
+      "name": "Onyeka Okongwu",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "ATL",
+      "gp": 27,
+      "mpg": 30.5,
+      "fgPct": 0.48,
+      "fgm": 5.4,
+      "fga": 11.3,
+      "ftPct": 0.722,
+      "ftm": 1.4,
+      "fta": 2,
+      "tpm": 1.9,
+      "pts": 14.2,
+      "treb": 7.9,
+      "ast": 2.6,
+      "stl": 0.9,
+      "blk": 0.9,
+      "valueTotal": 2.87
+    },
+    {
+      "rank": 71,
       "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Myles Turner",
@@ -1811,11 +1836,37 @@
       "ast": 2.5,
       "stl": 0.5,
       "blk": 2.3,
-      "valueTotal": 3.1
+      "valueTotal": 2.78
     },
     {
-      "rank": 71,
-      "rankMove": -5,
+      "rank": 72,
+      "rankMove": -2,
+      "rankMoveSigned": true,
+      "name": "Matas Buzelis",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "CHI",
+      "gp": 28,
+      "mpg": 28.1,
+      "fgPct": 0.463,
+      "fgm": 5.1,
+      "fga": 11.1,
+      "ftPct": 0.896,
+      "ftm": 3.4,
+      "fta": 3.8,
+      "tpm": 2.1,
+      "pts": 15.8,
+      "treb": 4.6,
+      "ast": 1.9,
+      "stl": 0.4,
+      "blk": 1.1,
+      "valueTotal": 2.76
+    },
+    {
+      "rank": 73,
+      "rankMove": -6,
       "rankMoveSigned": true,
       "name": "Miles Bridges",
       "pos": [
@@ -1836,36 +1887,10 @@
       "ast": 2.9,
       "stl": 0.9,
       "blk": 0.5,
-      "valueTotal": 2.94
+      "valueTotal": 2.63
     },
     {
-      "rank": 72,
-      "rankMove": 3,
-      "rankMoveSigned": true,
-      "name": "Matas Buzelis",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "CHI",
-      "gp": 27,
-      "mpg": 28.2,
-      "fgPct": 0.459,
-      "fgm": 5.1,
-      "fga": 11.2,
-      "ftPct": 0.89,
-      "ftm": 3.3,
-      "fta": 3.7,
-      "tpm": 2.1,
-      "pts": 15.7,
-      "treb": 4.7,
-      "ast": 2,
-      "stl": 0.4,
-      "blk": 1.1,
-      "valueTotal": 2.91
-    },
-    {
-      "rank": 73,
+      "rank": 74,
       "rankMove": -6,
       "rankMoveSigned": true,
       "name": "Jabari Smith Jr.",
@@ -1888,36 +1913,11 @@
       "ast": 1.9,
       "stl": 0.6,
       "blk": 0.8,
-      "valueTotal": 2.88
-    },
-    {
-      "rank": 74,
-      "rankMove": 10,
-      "rankMoveSigned": true,
-      "name": "Ja Morant",
-      "pos": [
-        "PG"
-      ],
-      "nbaTeam": "POR",
-      "gp": 12,
-      "mpg": 30.1,
-      "fgPct": 0.472,
-      "fgm": 7.1,
-      "fga": 15,
-      "ftPct": 0.889,
-      "ftm": 2,
-      "fta": 2.3,
-      "tpm": 1.6,
-      "pts": 17.8,
-      "treb": 3.1,
-      "ast": 5.3,
-      "stl": 1.1,
-      "blk": 0.2,
-      "valueTotal": 2.83
+      "valueTotal": 2.57
     },
     {
       "rank": 75,
-      "rankMove": -5,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Jalen Smith",
       "pos": [
@@ -1939,37 +1939,10 @@
       "ast": 2.4,
       "stl": 0.7,
       "blk": 0.9,
-      "valueTotal": 2.82
+      "valueTotal": 2.51
     },
     {
       "rank": 76,
-      "rankMove": 5,
-      "rankMoveSigned": true,
-      "name": "Anthony Black",
-      "pos": [
-        "PG",
-        "SG",
-        "SF"
-      ],
-      "nbaTeam": "ORL",
-      "gp": 22,
-      "mpg": 31.3,
-      "fgPct": 0.426,
-      "fgm": 4.5,
-      "fga": 10.7,
-      "ftPct": 0.726,
-      "ftm": 2.8,
-      "fta": 3.8,
-      "tpm": 1.6,
-      "pts": 13.5,
-      "treb": 5,
-      "ast": 5.2,
-      "stl": 1.7,
-      "blk": 0.7,
-      "valueTotal": 2.8
-    },
-    {
-      "rank": 77,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Amen Thompson",
@@ -1993,12 +1966,12 @@
       "ast": 3.3,
       "stl": 0.9,
       "blk": 0.6,
-      "valueTotal": 2.77
+      "valueTotal": 2.46
     },
     {
-      "rank": 78,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 77,
+      "rankMove": 1,
+      "rankMoveSigned": true,
       "name": "Pascal Siakam",
       "pos": [
         "PF",
@@ -2019,36 +1992,37 @@
       "ast": 3.5,
       "stl": 0.8,
       "blk": 0.3,
-      "valueTotal": 2.76
+      "valueTotal": 2.45
+    },
+    {
+      "rank": 78,
+      "rankMove": 6,
+      "rankMoveSigned": true,
+      "name": "Coby White",
+      "pos": [
+        "PG",
+        "SG"
+      ],
+      "nbaTeam": "CHA",
+      "gp": 19,
+      "mpg": 26.2,
+      "fgPct": 0.411,
+      "fgm": 6.1,
+      "fga": 14.8,
+      "ftPct": 0.937,
+      "ftm": 3.9,
+      "fta": 4.2,
+      "tpm": 2.6,
+      "pts": 18.7,
+      "treb": 2.7,
+      "ast": 4.3,
+      "stl": 0.8,
+      "blk": 0.3,
+      "valueTotal": 2.43
     },
     {
       "rank": 79,
-      "rankMove": -6,
-      "rankMoveSigned": true,
-      "name": "Daniel Gafford",
-      "pos": [
-        "C"
-      ],
-      "nbaTeam": "DAL",
-      "gp": 26,
-      "mpg": 24,
-      "fgPct": 0.689,
-      "fgm": 4.3,
-      "fga": 6.2,
-      "ftPct": 0.623,
-      "ftm": 1.7,
-      "fta": 2.7,
-      "tpm": 0.3,
-      "pts": 10.5,
-      "treb": 6.2,
-      "ast": 2,
-      "stl": 1,
-      "blk": 1.5,
-      "valueTotal": 2.75
-    },
-    {
-      "rank": 80,
-      "rankMove": -4,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Jarrett Allen",
       "pos": [
@@ -2069,12 +2043,12 @@
       "ast": 1.8,
       "stl": 0.7,
       "blk": 1.2,
-      "valueTotal": 2.71
+      "valueTotal": 2.4
     },
     {
-      "rank": 81,
-      "rankMove": -1,
-      "rankMoveSigned": true,
+      "rank": 80,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Jalen Brunson",
       "pos": [
         "PG"
@@ -2094,39 +2068,12 @@
       "ast": 6,
       "stl": 0.8,
       "blk": 0.3,
-      "valueTotal": 2.66
+      "valueTotal": 2.35
     },
     {
-      "rank": 82,
-      "rankMove": -3,
-      "rankMoveSigned": true,
-      "name": "Christian Braun",
-      "pos": [
-        "SG",
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "DEN",
-      "gp": 24,
-      "mpg": 33.1,
-      "fgPct": 0.502,
-      "fgm": 4.9,
-      "fga": 9.8,
-      "ftPct": 0.818,
-      "ftm": 1.5,
-      "fta": 1.8,
-      "tpm": 1.6,
-      "pts": 12.9,
-      "treb": 4.5,
-      "ast": 2.6,
-      "stl": 1.7,
-      "blk": 0.3,
-      "valueTotal": 2.55
-    },
-    {
-      "rank": 83,
-      "rankMove": -1,
-      "rankMoveSigned": true,
+      "rank": 81,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Derrick White",
       "pos": [
         "PG",
@@ -2147,36 +2094,62 @@
       "ast": 5.1,
       "stl": 1.2,
       "blk": 0.6,
-      "valueTotal": 2.49
+      "valueTotal": 2.18
+    },
+    {
+      "rank": 82,
+      "rankMove": -3,
+      "rankMoveSigned": true,
+      "name": "Daniel Gafford",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "DAL",
+      "gp": 27,
+      "mpg": 23.9,
+      "fgPct": 0.685,
+      "fgm": 4.2,
+      "fga": 6.1,
+      "ftPct": 0.616,
+      "ftm": 1.7,
+      "fta": 2.7,
+      "tpm": 0.3,
+      "pts": 10.4,
+      "treb": 6.1,
+      "ast": 1.9,
+      "stl": 1,
+      "blk": 1.5,
+      "valueTotal": 2.17
+    },
+    {
+      "rank": 83,
+      "rankMove": 11,
+      "rankMoveSigned": true,
+      "name": "Anthony Black",
+      "pos": [
+        "PG",
+        "SG",
+        "SF"
+      ],
+      "nbaTeam": "ORL",
+      "gp": 23,
+      "mpg": 31.1,
+      "fgPct": 0.421,
+      "fgm": 4.4,
+      "fga": 10.5,
+      "ftPct": 0.726,
+      "ftm": 2.7,
+      "fta": 3.7,
+      "tpm": 1.6,
+      "pts": 13.1,
+      "treb": 5,
+      "ast": 5.1,
+      "stl": 1.6,
+      "blk": 0.7,
+      "valueTotal": 2.06
     },
     {
       "rank": 84,
-      "rankMove": 3,
-      "rankMoveSigned": true,
-      "name": "Jrue Holiday",
-      "pos": [
-        "PG",
-        "SG"
-      ],
-      "nbaTeam": "POR",
-      "gp": 22,
-      "mpg": 28,
-      "fgPct": 0.443,
-      "fgm": 4.7,
-      "fga": 10.7,
-      "ftPct": 0.88,
-      "ftm": 2,
-      "fta": 2.3,
-      "tpm": 2.4,
-      "pts": 13.8,
-      "treb": 3.9,
-      "ast": 4.5,
-      "stl": 1.2,
-      "blk": 0.2,
-      "valueTotal": 2.45
-    },
-    {
-      "rank": 85,
       "rankMove": 4,
       "rankMoveSigned": true,
       "name": "Grayson Allen",
@@ -2185,25 +2158,25 @@
         "SF"
       ],
       "nbaTeam": "CHA",
-      "gp": 22,
-      "mpg": 28.2,
-      "fgPct": 0.457,
-      "fgm": 4.4,
-      "fga": 9.5,
+      "gp": 23,
+      "mpg": 28.6,
+      "fgPct": 0.446,
+      "fgm": 4.3,
+      "fga": 9.7,
       "ftPct": 0.897,
-      "ftm": 2.8,
-      "fta": 3.1,
-      "tpm": 3.1,
-      "pts": 14.5,
+      "ftm": 2.7,
+      "fta": 3,
+      "tpm": 2.9,
+      "pts": 14.3,
       "treb": 3.1,
       "ast": 3.1,
-      "stl": 0.9,
+      "stl": 1.1,
       "blk": 0.2,
-      "valueTotal": 2.37
+      "valueTotal": 2.05
     },
     {
-      "rank": 86,
-      "rankMove": -1,
+      "rank": 85,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Jalen Duren",
       "pos": [
@@ -2224,12 +2197,12 @@
       "ast": 2.3,
       "stl": 0.7,
       "blk": 1,
-      "valueTotal": 2.35
+      "valueTotal": 2.04
     },
     {
-      "rank": 87,
-      "rankMove": -1,
-      "rankMoveSigned": true,
+      "rank": 86,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Ace Bailey",
       "pos": [
         "SF",
@@ -2250,10 +2223,10 @@
       "ast": 2,
       "stl": 1.1,
       "blk": 0.9,
-      "valueTotal": 2.34
+      "valueTotal": 2.04
     },
     {
-      "rank": 88,
+      "rank": 87,
       "rankMove": 4,
       "rankMoveSigned": true,
       "name": "Jaylen Brown",
@@ -2277,10 +2250,10 @@
       "ast": 3.4,
       "stl": 1.2,
       "blk": 0.4,
-      "valueTotal": 2.31
+      "valueTotal": 2
     },
     {
-      "rank": 89,
+      "rank": 88,
       "rankMove": -6,
       "rankMoveSigned": true,
       "name": "Fred VanVleet",
@@ -2302,12 +2275,38 @@
       "ast": 5.9,
       "stl": 1.5,
       "blk": 0.4,
-      "valueTotal": 2.29
+      "valueTotal": 1.99
+    },
+    {
+      "rank": 89,
+      "rankMove": 4,
+      "rankMoveSigned": true,
+      "name": "Jrue Holiday",
+      "pos": [
+        "PG",
+        "SG"
+      ],
+      "nbaTeam": "POR",
+      "gp": 23,
+      "mpg": 28.3,
+      "fgPct": 0.437,
+      "fgm": 4.7,
+      "fga": 10.7,
+      "ftPct": 0.868,
+      "ftm": 2,
+      "fta": 2.3,
+      "tpm": 2.3,
+      "pts": 13.6,
+      "treb": 4.1,
+      "ast": 4.6,
+      "stl": 1.2,
+      "blk": 0.2,
+      "valueTotal": 1.97
     },
     {
       "rank": 90,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rankMove": -1,
+      "rankMoveSigned": true,
       "name": "Collin Murray-Boyles",
       "pos": [
         "PF",
@@ -2328,12 +2327,12 @@
       "ast": 1.8,
       "stl": 1.5,
       "blk": 1.2,
-      "valueTotal": 2.28
+      "valueTotal": 1.97
     },
     {
       "rank": 91,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rankMove": -1,
+      "rankMoveSigned": true,
       "name": "Brandin Podziemski",
       "pos": [
         "PG",
@@ -2354,11 +2353,11 @@
       "ast": 3.9,
       "stl": 1,
       "blk": 0.4,
-      "valueTotal": 2.27
+      "valueTotal": 1.96
     },
     {
       "rank": 92,
-      "rankMove": 12,
+      "rankMove": 11,
       "rankMoveSigned": true,
       "name": "Jusuf Nurkic",
       "pos": [
@@ -2379,11 +2378,38 @@
       "ast": 7,
       "stl": 1.3,
       "blk": 0.3,
-      "valueTotal": 2.26
+      "valueTotal": 1.95
     },
     {
       "rank": 93,
-      "rankMove": -5,
+      "rankMove": -8,
+      "rankMoveSigned": true,
+      "name": "Christian Braun",
+      "pos": [
+        "SG",
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "DEN",
+      "gp": 25,
+      "mpg": 33,
+      "fgPct": 0.502,
+      "fgm": 4.8,
+      "fga": 9.6,
+      "ftPct": 0.804,
+      "ftm": 1.5,
+      "fta": 1.8,
+      "tpm": 1.6,
+      "pts": 12.8,
+      "treb": 4.5,
+      "ast": 2.6,
+      "stl": 1.6,
+      "blk": 0.3,
+      "valueTotal": 1.93
+    },
+    {
+      "rank": 94,
+      "rankMove": -7,
       "rankMoveSigned": true,
       "name": "Paul Reed",
       "pos": [
@@ -2405,63 +2431,12 @@
       "ast": 2.1,
       "stl": 1.3,
       "blk": 0.9,
-      "valueTotal": 2.22
-    },
-    {
-      "rank": 94,
-      "rankMove": 5,
-      "rankMoveSigned": true,
-      "name": "Coby White",
-      "pos": [
-        "PG",
-        "SG"
-      ],
-      "nbaTeam": "CHA",
-      "gp": 18,
-      "mpg": 25.7,
-      "fgPct": 0.409,
-      "fgm": 6,
-      "fga": 14.7,
-      "ftPct": 0.93,
-      "ftm": 3.7,
-      "fta": 3.9,
-      "tpm": 2.4,
-      "pts": 18.1,
-      "treb": 2.8,
-      "ast": 4.3,
-      "stl": 0.8,
-      "blk": 0.3,
-      "valueTotal": 2.22
+      "valueTotal": 1.91
     },
     {
       "rank": 95,
-      "rankMove": -1,
+      "rankMove": 1,
       "rankMoveSigned": true,
-      "name": "Wendell Carter Jr.",
-      "pos": [
-        "C"
-      ],
-      "nbaTeam": "ORL",
-      "gp": 25,
-      "mpg": 31.5,
-      "fgPct": 0.559,
-      "fgm": 4.4,
-      "fga": 7.8,
-      "ftPct": 0.735,
-      "ftm": 2.4,
-      "fta": 3.3,
-      "tpm": 1,
-      "pts": 12.1,
-      "treb": 8.8,
-      "ast": 1.4,
-      "stl": 0.8,
-      "blk": 0.8,
-      "valueTotal": 2.07
-    },
-    {
-      "rank": 96,
-      "rankMove": null,
-      "rankMoveSigned": null,
       "name": "Isaiah Hartenstein",
       "pos": [
         "C"
@@ -2481,11 +2456,11 @@
       "ast": 3.6,
       "stl": 1,
       "blk": 0.5,
-      "valueTotal": 2.06
+      "valueTotal": 1.75
     },
     {
-      "rank": 97,
-      "rankMove": -2,
+      "rank": 96,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Tari Eason",
       "pos": [
@@ -2508,10 +2483,10 @@
       "ast": 1.7,
       "stl": 1,
       "blk": 1,
-      "valueTotal": 1.97
+      "valueTotal": 1.67
     },
     {
-      "rank": 98,
+      "rank": 97,
       "rankMove": -5,
       "rankMoveSigned": true,
       "name": "Devin Vassell",
@@ -2534,11 +2509,36 @@
       "ast": 2.9,
       "stl": 1.7,
       "blk": 0.6,
-      "valueTotal": 1.93
+      "valueTotal": 1.63
+    },
+    {
+      "rank": 98,
+      "rankMove": -1,
+      "rankMoveSigned": true,
+      "name": "Wendell Carter Jr.",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "ORL",
+      "gp": 26,
+      "mpg": 31.6,
+      "fgPct": 0.546,
+      "fgm": 4.3,
+      "fga": 7.9,
+      "ftPct": 0.735,
+      "ftm": 2.3,
+      "fta": 3.2,
+      "tpm": 1,
+      "pts": 11.9,
+      "treb": 8.8,
+      "ast": 1.4,
+      "stl": 0.8,
+      "blk": 0.8,
+      "valueTotal": 1.58
     },
     {
       "rank": 99,
-      "rankMove": -2,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Immanuel Quickley",
       "pos": [
@@ -2560,11 +2560,11 @@
       "ast": 7.2,
       "stl": 0.7,
       "blk": 0,
-      "valueTotal": 1.87
+      "valueTotal": 1.56
     },
     {
       "rank": 100,
-      "rankMove": 3,
+      "rankMove": 4,
       "rankMoveSigned": true,
       "name": "Darryn Peterson",
       "pos": [
@@ -2586,7 +2586,7 @@
       "ast": 3.9,
       "stl": 1.2,
       "blk": 0.9,
-      "valueTotal": 1.86
+      "valueTotal": 1.55
     },
     {
       "rank": 101,
@@ -2613,7 +2613,7 @@
       "ast": 4.6,
       "stl": 0.8,
       "blk": 0.6,
-      "valueTotal": 1.84
+      "valueTotal": 1.53
     },
     {
       "rank": 102,
@@ -2639,7 +2639,7 @@
       "ast": 3.4,
       "stl": 0.5,
       "blk": 1,
-      "valueTotal": 1.83
+      "valueTotal": 1.52
     },
     {
       "rank": 103,
@@ -2666,11 +2666,11 @@
       "ast": 4,
       "stl": 1.1,
       "blk": 0.3,
-      "valueTotal": 1.79
+      "valueTotal": 1.48
     },
     {
       "rank": 104,
-      "rankMove": -6,
+      "rankMove": -5,
       "rankMoveSigned": true,
       "name": "Kel'el Ware",
       "pos": [
@@ -2691,7 +2691,7 @@
       "ast": 1.3,
       "stl": 0.8,
       "blk": 1.2,
-      "valueTotal": 1.77
+      "valueTotal": 1.46
     },
     {
       "rank": 105,
@@ -2717,7 +2717,7 @@
       "ast": 3,
       "stl": 1.4,
       "blk": 0.3,
-      "valueTotal": 1.65
+      "valueTotal": 1.34
     },
     {
       "rank": 106,
@@ -2742,7 +2742,7 @@
       "ast": 5.8,
       "stl": 0.9,
       "blk": 0.4,
-      "valueTotal": 1.62
+      "valueTotal": 1.31
     },
     {
       "rank": 107,
@@ -2768,37 +2768,11 @@
       "ast": 5.4,
       "stl": 1.2,
       "blk": 0.6,
-      "valueTotal": 1.61
+      "valueTotal": 1.3
     },
     {
       "rank": 108,
-      "rankMove": 9,
-      "rankMoveSigned": true,
-      "name": "Josh Giddey",
-      "pos": [
-        "PG",
-        "SG"
-      ],
-      "nbaTeam": "CHI",
-      "gp": 25,
-      "mpg": 28.7,
-      "fgPct": 0.427,
-      "fgm": 4.2,
-      "fga": 9.9,
-      "ftPct": 0.667,
-      "ftm": 1.1,
-      "fta": 1.7,
-      "tpm": 1.2,
-      "pts": 10.8,
-      "treb": 6.6,
-      "ast": 8.8,
-      "stl": 0.5,
-      "blk": 0.5,
-      "valueTotal": 1.59
-    },
-    {
-      "rank": 109,
-      "rankMove": -4,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "P.J. Washington",
       "pos": [
@@ -2820,11 +2794,11 @@
       "ast": 1.2,
       "stl": 0.8,
       "blk": 0.9,
-      "valueTotal": 1.56
+      "valueTotal": 1.26
     },
     {
-      "rank": 110,
-      "rankMove": -4,
+      "rank": 109,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "CJ McCollum",
       "pos": [
@@ -2846,11 +2820,11 @@
       "ast": 3.9,
       "stl": 1.1,
       "blk": 0.5,
-      "valueTotal": 1.56
+      "valueTotal": 1.25
     },
     {
-      "rank": 111,
-      "rankMove": -4,
+      "rank": 110,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Daniss Jenkins",
       "pos": [
@@ -2872,12 +2846,12 @@
       "ast": 4.4,
       "stl": 0.9,
       "blk": 0.1,
-      "valueTotal": 1.54
+      "valueTotal": 1.23
     },
     {
-      "rank": 112,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 111,
+      "rankMove": 1,
+      "rankMoveSigned": true,
       "name": "Derik Queen",
       "pos": [
         "PF",
@@ -2898,7 +2872,33 @@
       "ast": 2.1,
       "stl": 0.9,
       "blk": 1,
-      "valueTotal": 1.51
+      "valueTotal": 1.2
+    },
+    {
+      "rank": 112,
+      "rankMove": 7,
+      "rankMoveSigned": true,
+      "name": "Jalen Suggs",
+      "pos": [
+        "PG",
+        "SG"
+      ],
+      "nbaTeam": "ORL",
+      "gp": 19,
+      "mpg": 28.7,
+      "fgPct": 0.409,
+      "fgm": 4.6,
+      "fga": 11.3,
+      "ftPct": 0.735,
+      "ftm": 1.9,
+      "fta": 2.6,
+      "tpm": 1.7,
+      "pts": 12.9,
+      "treb": 5.7,
+      "ast": 4.7,
+      "stl": 1.4,
+      "blk": 0.4,
+      "valueTotal": 1.11
     },
     {
       "rank": 113,
@@ -2924,7 +2924,7 @@
       "ast": 1.8,
       "stl": 0.7,
       "blk": 0.5,
-      "valueTotal": 1.4
+      "valueTotal": 1.09
     },
     {
       "rank": 114,
@@ -2950,36 +2950,10 @@
       "ast": 3.2,
       "stl": 1.5,
       "blk": 0.6,
-      "valueTotal": 1.38
+      "valueTotal": 1.07
     },
     {
       "rank": 115,
-      "rankMove": 3,
-      "rankMoveSigned": true,
-      "name": "Brandon Miller",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "CHA",
-      "gp": 24,
-      "mpg": 31.1,
-      "fgPct": 0.365,
-      "fgm": 6.7,
-      "fga": 18.4,
-      "ftPct": 0.872,
-      "ftm": 3.1,
-      "fta": 3.6,
-      "tpm": 2.6,
-      "pts": 19.2,
-      "treb": 4.8,
-      "ast": 3,
-      "stl": 0.9,
-      "blk": 0.8,
-      "valueTotal": 1.37
-    },
-    {
-      "rank": 116,
       "rankMove": -8,
       "rankMoveSigned": true,
       "name": "Matisse Thybulle",
@@ -3002,38 +2976,12 @@
       "ast": 1,
       "stl": 2.3,
       "blk": 0.8,
-      "valueTotal": 1.28
+      "valueTotal": 0.97
     },
     {
-      "rank": 117,
-      "rankMove": 5,
-      "rankMoveSigned": true,
-      "name": "Jalen Suggs",
-      "pos": [
-        "PG",
-        "SG"
-      ],
-      "nbaTeam": "ORL",
-      "gp": 18,
-      "mpg": 28.5,
-      "fgPct": 0.404,
-      "fgm": 4.4,
-      "fga": 11,
-      "ftPct": 0.733,
-      "ftm": 1.8,
-      "fta": 2.5,
-      "tpm": 1.7,
-      "pts": 12.4,
-      "treb": 5.5,
-      "ast": 4.8,
-      "stl": 1.4,
-      "blk": 0.4,
-      "valueTotal": 1.21
-    },
-    {
-      "rank": 118,
-      "rankMove": -2,
-      "rankMoveSigned": true,
+      "rank": 116,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Jakob Poeltl",
       "pos": [
         "C"
@@ -3053,11 +3001,11 @@
       "ast": 1.7,
       "stl": 1,
       "blk": 0.9,
-      "valueTotal": 1.21
+      "valueTotal": 0.9
     },
     {
-      "rank": 119,
-      "rankMove": 1,
+      "rank": 117,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Jaren Jackson Jr.",
       "pos": [
@@ -3079,11 +3027,11 @@
       "ast": 1.6,
       "stl": 0.9,
       "blk": 1.1,
-      "valueTotal": 1.17
+      "valueTotal": 0.87
     },
     {
-      "rank": 120,
-      "rankMove": -7,
+      "rank": 118,
+      "rankMove": -5,
       "rankMoveSigned": true,
       "name": "Alexandre Sarr",
       "pos": [
@@ -3104,11 +3052,89 @@
       "ast": 1.6,
       "stl": 0.7,
       "blk": 1.3,
-      "valueTotal": 1.16
+      "valueTotal": 0.85
+    },
+    {
+      "rank": 119,
+      "rankMove": 5,
+      "rankMoveSigned": true,
+      "name": "Josh Giddey",
+      "pos": [
+        "PG",
+        "SG"
+      ],
+      "nbaTeam": "CHI",
+      "gp": 26,
+      "mpg": 28.5,
+      "fgPct": 0.413,
+      "fgm": 4.1,
+      "fga": 10,
+      "ftPct": 0.667,
+      "ftm": 1.1,
+      "fta": 1.6,
+      "tpm": 1.1,
+      "pts": 10.4,
+      "treb": 6.5,
+      "ast": 8.7,
+      "stl": 0.5,
+      "blk": 0.5,
+      "valueTotal": 0.84
+    },
+    {
+      "rank": 120,
+      "rankMove": 2,
+      "rankMoveSigned": true,
+      "name": "Brandon Miller",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "CHA",
+      "gp": 25,
+      "mpg": 31.4,
+      "fgPct": 0.364,
+      "fgm": 6.7,
+      "fga": 18.4,
+      "ftPct": 0.878,
+      "ftm": 3.2,
+      "fta": 3.6,
+      "tpm": 2.6,
+      "pts": 19.1,
+      "treb": 4.6,
+      "ast": 3,
+      "stl": 0.9,
+      "blk": 0.7,
+      "valueTotal": 0.73
     },
     {
       "rank": 121,
-      "rankMove": -2,
+      "rankMove": -3,
+      "rankMoveSigned": true,
+      "name": "Toumani Camara",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "POR",
+      "gp": 28,
+      "mpg": 31.9,
+      "fgPct": 0.437,
+      "fgm": 4.7,
+      "fga": 10.8,
+      "ftPct": 0.778,
+      "ftm": 1,
+      "fta": 1.3,
+      "tpm": 2.9,
+      "pts": 13.4,
+      "treb": 4.3,
+      "ast": 1.5,
+      "stl": 0.9,
+      "blk": 0.6,
+      "valueTotal": 0.64
+    },
+    {
+      "rank": 122,
+      "rankMove": -5,
       "rankMoveSigned": true,
       "name": "Duncan Robinson",
       "pos": [
@@ -3130,11 +3156,11 @@
       "ast": 2.2,
       "stl": 1.1,
       "blk": 0.2,
-      "valueTotal": 0.89
+      "valueTotal": 0.58
     },
     {
-      "rank": 122,
-      "rankMove": -1,
+      "rank": 123,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Alex Caruso",
       "pos": [
@@ -3156,12 +3182,12 @@
       "ast": 2.8,
       "stl": 1.2,
       "blk": 0.6,
-      "valueTotal": 0.86
+      "valueTotal": 0.56
     },
     {
-      "rank": 123,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 124,
+      "rankMove": -1,
+      "rankMoveSigned": true,
       "name": "Aday Mara",
       "pos": [
         "C"
@@ -3181,11 +3207,37 @@
       "ast": 1.9,
       "stl": 0.2,
       "blk": 1.7,
-      "valueTotal": 0.77
+      "valueTotal": 0.46
     },
     {
-      "rank": 124,
-      "rankMove": 3,
+      "rank": 125,
+      "rankMove": 12,
+      "rankMoveSigned": true,
+      "name": "Naz Reid",
+      "pos": [
+        "PF",
+        "C"
+      ],
+      "nbaTeam": "CHA",
+      "gp": 27,
+      "mpg": 33.1,
+      "fgPct": 0.387,
+      "fgm": 6.2,
+      "fga": 16,
+      "ftPct": 0.73,
+      "ftm": 2.4,
+      "fta": 3.3,
+      "tpm": 2.3,
+      "pts": 17,
+      "treb": 8.3,
+      "ast": 2.5,
+      "stl": 0.9,
+      "blk": 0.6,
+      "valueTotal": 0.32
+    },
+    {
+      "rank": 126,
+      "rankMove": 4,
       "rankMoveSigned": true,
       "name": "Norman Powell",
       "pos": [
@@ -3193,52 +3245,26 @@
         "SF"
       ],
       "nbaTeam": "CHI",
-      "gp": 17,
-      "mpg": 29.4,
-      "fgPct": 0.45,
-      "fgm": 6.8,
-      "fga": 15.2,
-      "ftPct": 0.776,
-      "ftm": 4.9,
-      "fta": 6.3,
-      "tpm": 2.5,
-      "pts": 21,
-      "treb": 2.6,
-      "ast": 2.2,
+      "gp": 18,
+      "mpg": 29.2,
+      "fgPct": 0.446,
+      "fgm": 6.7,
+      "fga": 15.1,
+      "ftPct": 0.777,
+      "ftm": 4.8,
+      "fta": 6.2,
+      "tpm": 2.4,
+      "pts": 20.7,
+      "treb": 2.7,
+      "ast": 2.1,
       "stl": 1.1,
       "blk": 0.2,
-      "valueTotal": 0.77
+      "valueTotal": 0.31
     },
     {
-      "rank": 125,
+      "rank": 127,
       "rankMove": -1,
       "rankMoveSigned": true,
-      "name": "Toumani Camara",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "POR",
-      "gp": 27,
-      "mpg": 31.6,
-      "fgPct": 0.432,
-      "fgm": 4.6,
-      "fga": 10.6,
-      "ftPct": 0.778,
-      "ftm": 1,
-      "fta": 1.3,
-      "tpm": 2.8,
-      "pts": 13,
-      "treb": 4.4,
-      "ast": 1.5,
-      "stl": 0.9,
-      "blk": 0.6,
-      "valueTotal": 0.67
-    },
-    {
-      "rank": 126,
-      "rankMove": null,
-      "rankMoveSigned": null,
       "name": "Brook Lopez",
       "pos": [
         "C"
@@ -3258,11 +3284,11 @@
       "ast": 1.7,
       "stl": 0.5,
       "blk": 0.9,
-      "valueTotal": 0.61
+      "valueTotal": 0.3
     },
     {
-      "rank": 127,
-      "rankMove": 4,
+      "rank": 128,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Pelle Larsson",
       "pos": [
@@ -3284,12 +3310,12 @@
       "ast": 3.2,
       "stl": 1.1,
       "blk": 0.1,
-      "valueTotal": 0.57
+      "valueTotal": 0.26
     },
     {
-      "rank": 128,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 129,
+      "rankMove": -2,
+      "rankMoveSigned": true,
       "name": "John Collins",
       "pos": [
         "PF",
@@ -3310,11 +3336,11 @@
       "ast": 0.9,
       "stl": 0.7,
       "blk": 0.9,
-      "valueTotal": 0.55
+      "valueTotal": 0.24
     },
     {
-      "rank": 129,
-      "rankMove": 9,
+      "rank": 130,
+      "rankMove": 10,
       "rankMoveSigned": true,
       "name": "Andrew Nembhard",
       "pos": [
@@ -3336,11 +3362,11 @@
       "ast": 7.4,
       "stl": 0.8,
       "blk": 0.2,
-      "valueTotal": 0.55
+      "valueTotal": 0.24
     },
     {
-      "rank": 130,
-      "rankMove": -5,
+      "rank": 131,
+      "rankMove": -6,
       "rankMoveSigned": true,
       "name": "Kelly Oubre Jr.",
       "pos": [
@@ -3362,11 +3388,11 @@
       "ast": 1,
       "stl": 0.9,
       "blk": 0.9,
-      "valueTotal": 0.49
+      "valueTotal": 0.19
     },
     {
-      "rank": 131,
-      "rankMove": 2,
+      "rank": 132,
+      "rankMove": 1,
       "rankMoveSigned": true,
       "name": "Ivica Zubac",
       "pos": [
@@ -3387,11 +3413,11 @@
       "ast": 2,
       "stl": 0.1,
       "blk": 0.5,
-      "valueTotal": 0.46
+      "valueTotal": 0.15
     },
     {
-      "rank": 132,
-      "rankMove": -3,
+      "rank": 133,
+      "rankMove": -5,
       "rankMoveSigned": true,
       "name": "Jaxson Hayes",
       "pos": [
@@ -3412,11 +3438,11 @@
       "ast": 1.6,
       "stl": 0.7,
       "blk": 1,
-      "valueTotal": 0.46
+      "valueTotal": 0.15
     },
     {
-      "rank": 133,
-      "rankMove": -3,
+      "rank": 134,
+      "rankMove": -5,
       "rankMoveSigned": true,
       "name": "Zach Edey",
       "pos": [
@@ -3437,11 +3463,11 @@
       "ast": 0.9,
       "stl": 0.3,
       "blk": 0.9,
-      "valueTotal": 0.4
+      "valueTotal": 0.08
     },
     {
-      "rank": 134,
-      "rankMove": -2,
+      "rank": 135,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Bones Hyland",
       "pos": [
@@ -3463,10 +3489,10 @@
       "ast": 3.5,
       "stl": 0.8,
       "blk": 0.3,
-      "valueTotal": 0.39
+      "valueTotal": 0.08
     },
     {
-      "rank": 135,
+      "rank": 136,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Collin Gillespie",
@@ -3489,11 +3515,11 @@
       "ast": 3.9,
       "stl": 1.4,
       "blk": 0.1,
-      "valueTotal": 0.38
+      "valueTotal": 0.07
     },
     {
-      "rank": 136,
-      "rankMove": 8,
+      "rank": 137,
+      "rankMove": 7,
       "rankMoveSigned": true,
       "name": "Dejounte Murray",
       "pos": [
@@ -3515,10 +3541,10 @@
       "ast": 3.6,
       "stl": 1.2,
       "blk": 0.4,
-      "valueTotal": 0.37
+      "valueTotal": 0.06
     },
     {
-      "rank": 137,
+      "rank": 138,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Neemias Queta",
@@ -3540,11 +3566,37 @@
       "ast": 2.2,
       "stl": 0.4,
       "blk": 1.1,
-      "valueTotal": 0.35
+      "valueTotal": 0.04
     },
     {
-      "rank": 138,
-      "rankMove": 8,
+      "rank": 139,
+      "rankMove": -5,
+      "rankMoveSigned": true,
+      "name": "Tre Jones",
+      "pos": [
+        "PG",
+        "SG"
+      ],
+      "nbaTeam": "CHI",
+      "gp": 28,
+      "mpg": 20.3,
+      "fgPct": 0.508,
+      "fgm": 4.4,
+      "fga": 8.7,
+      "ftPct": 0.853,
+      "ftm": 3.3,
+      "fta": 3.9,
+      "tpm": 0.3,
+      "pts": 12.5,
+      "treb": 2.3,
+      "ast": 4.6,
+      "stl": 1,
+      "blk": 0.2,
+      "valueTotal": 0.03
+    },
+    {
+      "rank": 140,
+      "rankMove": 5,
       "rankMoveSigned": true,
       "name": "Tobias Harris",
       "pos": [
@@ -3565,89 +3617,11 @@
       "ast": 1.3,
       "stl": 1.7,
       "blk": 0.3,
-      "valueTotal": 0.25
-    },
-    {
-      "rank": 139,
-      "rankMove": -3,
-      "rankMoveSigned": true,
-      "name": "Derrick Jones Jr.",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "DEN",
-      "gp": 24,
-      "mpg": 27.8,
-      "fgPct": 0.537,
-      "fgm": 4,
-      "fga": 7.4,
-      "ftPct": 0.642,
-      "ftm": 1.4,
-      "fta": 2.2,
-      "tpm": 1.5,
-      "pts": 10.8,
-      "treb": 4.4,
-      "ast": 1.1,
-      "stl": 1.1,
-      "blk": 0.8,
-      "valueTotal": 0.17
-    },
-    {
-      "rank": 140,
-      "rankMove": 3,
-      "rankMoveSigned": true,
-      "name": "Tre Jones",
-      "pos": [
-        "PG",
-        "SG"
-      ],
-      "nbaTeam": "CHI",
-      "gp": 27,
-      "mpg": 20.3,
-      "fgPct": 0.498,
-      "fgm": 4.3,
-      "fga": 8.7,
-      "ftPct": 0.859,
-      "ftm": 3.1,
-      "fta": 3.7,
-      "tpm": 0.3,
-      "pts": 12.1,
-      "treb": 2.4,
-      "ast": 4.6,
-      "stl": 1,
-      "blk": 0.2,
-      "valueTotal": 0.13
+      "valueTotal": -0.06
     },
     {
       "rank": 141,
-      "rankMove": 1,
-      "rankMoveSigned": true,
-      "name": "Buddy Hield",
-      "pos": [
-        "SG",
-        "SF"
-      ],
-      "nbaTeam": "CHI",
-      "gp": 25,
-      "mpg": 19.5,
-      "fgPct": 0.513,
-      "fgm": 3.9,
-      "fga": 7.6,
-      "ftPct": 0.833,
-      "ftm": 0.4,
-      "fta": 0.5,
-      "tpm": 2.6,
-      "pts": 10.8,
-      "treb": 3.2,
-      "ast": 2,
-      "stl": 0.8,
-      "blk": 0.2,
-      "valueTotal": 0.12
-    },
-    {
-      "rank": 142,
-      "rankMove": 10,
+      "rankMove": 11,
       "rankMoveSigned": true,
       "name": "AJ Dybantsa",
       "pos": [
@@ -3668,37 +3642,11 @@
       "ast": 3,
       "stl": 0.9,
       "blk": 0.4,
-      "valueTotal": 0.1
+      "valueTotal": -0.21
     },
     {
-      "rank": 143,
-      "rankMove": 2,
-      "rankMoveSigned": true,
-      "name": "Cameron Johnson",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "DEN",
-      "gp": 22,
-      "mpg": 28,
-      "fgPct": 0.433,
-      "fgm": 4.3,
-      "fga": 9.9,
-      "ftPct": 0.805,
-      "ftm": 1.5,
-      "fta": 1.9,
-      "tpm": 2,
-      "pts": 12,
-      "treb": 3.3,
-      "ast": 2.5,
-      "stl": 1.4,
-      "blk": 0.2,
-      "valueTotal": 0.09
-    },
-    {
-      "rank": 144,
-      "rankMove": -5,
+      "rank": 142,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Saddiq Bey",
       "pos": [
@@ -3720,11 +3668,37 @@
       "ast": 2.5,
       "stl": 0.9,
       "blk": 0.3,
-      "valueTotal": 0.06
+      "valueTotal": -0.25
     },
     {
-      "rank": 145,
-      "rankMove": -5,
+      "rank": 143,
+      "rankMove": null,
+      "rankMoveSigned": null,
+      "name": "Derrick Jones Jr.",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "DEN",
+      "gp": 25,
+      "mpg": 27.5,
+      "fgPct": 0.538,
+      "fgm": 4,
+      "fga": 7.4,
+      "ftPct": 0.618,
+      "ftm": 1.4,
+      "fta": 2.2,
+      "tpm": 1.5,
+      "pts": 10.9,
+      "treb": 4.4,
+      "ast": 1.1,
+      "stl": 1.1,
+      "blk": 0.8,
+      "valueTotal": -0.26
+    },
+    {
+      "rank": 144,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Klay Thompson",
       "pos": [
@@ -3746,11 +3720,11 @@
       "ast": 2.2,
       "stl": 0.3,
       "blk": 0.7,
-      "valueTotal": 0.02
+      "valueTotal": -0.29
     },
     {
-      "rank": 146,
-      "rankMove": 4,
+      "rank": 145,
+      "rankMove": 6,
       "rankMoveSigned": true,
       "name": "Dillon Brooks",
       "pos": [
@@ -3772,11 +3746,11 @@
       "ast": 2.3,
       "stl": 0.6,
       "blk": 0.1,
-      "valueTotal": 0.01
+      "valueTotal": -0.3
     },
     {
-      "rank": 147,
-      "rankMove": 1,
+      "rank": 146,
+      "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Josh Hart",
       "pos": [
@@ -3799,10 +3773,10 @@
       "ast": 4.7,
       "stl": 1.3,
       "blk": 0.2,
-      "valueTotal": -0.04
+      "valueTotal": -0.34
     },
     {
-      "rank": 148,
+      "rank": 147,
       "rankMove": 8,
       "rankMoveSigned": true,
       "name": "Ryan Rollins",
@@ -3825,11 +3799,11 @@
       "ast": 4.3,
       "stl": 1.1,
       "blk": 0.3,
-      "valueTotal": -0.06
+      "valueTotal": -0.37
     },
     {
-      "rank": 149,
-      "rankMove": -15,
+      "rank": 148,
+      "rankMove": -13,
       "rankMoveSigned": true,
       "name": "Justin Champagnie",
       "pos": [
@@ -3851,11 +3825,11 @@
       "ast": 1.3,
       "stl": 0.5,
       "blk": 0.5,
-      "valueTotal": -0.07
+      "valueTotal": -0.38
     },
     {
-      "rank": 150,
-      "rankMove": -9,
+      "rank": 149,
+      "rankMove": -7,
       "rankMoveSigned": true,
       "name": "Dominick Barlow",
       "pos": [
@@ -3877,11 +3851,37 @@
       "ast": 0.6,
       "stl": 0.7,
       "blk": 1.2,
-      "valueTotal": -0.07
+      "valueTotal": -0.38
+    },
+    {
+      "rank": 150,
+      "rankMove": -3,
+      "rankMoveSigned": true,
+      "name": "Buddy Hield",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "nbaTeam": "CHI",
+      "gp": 26,
+      "mpg": 19.5,
+      "fgPct": 0.5,
+      "fgm": 3.8,
+      "fga": 7.6,
+      "ftPct": 0.833,
+      "ftm": 0.4,
+      "fta": 0.5,
+      "tpm": 2.5,
+      "pts": 10.5,
+      "treb": 3.3,
+      "ast": 2.1,
+      "stl": 0.8,
+      "blk": 0.2,
+      "valueTotal": -0.39
     },
     {
       "rank": 151,
-      "rankMove": -2,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Mikal Bridges",
       "pos": [
@@ -3903,37 +3903,37 @@
       "ast": 2.8,
       "stl": 1,
       "blk": 0.6,
-      "valueTotal": -0.09
+      "valueTotal": -0.4
     },
     {
       "rank": 152,
-      "rankMove": 10,
+      "rankMove": -3,
       "rankMoveSigned": true,
-      "name": "Naz Reid",
+      "name": "Cameron Johnson",
       "pos": [
-        "PF",
-        "C"
+        "SF",
+        "PF"
       ],
-      "nbaTeam": "CHA",
-      "gp": 26,
-      "mpg": 32.7,
-      "fgPct": 0.38,
-      "fgm": 6,
-      "fga": 15.7,
-      "ftPct": 0.724,
-      "ftm": 2.4,
-      "fta": 3.3,
-      "tpm": 2.3,
-      "pts": 16.6,
-      "treb": 8.3,
-      "ast": 2.5,
-      "stl": 0.8,
-      "blk": 0.5,
-      "valueTotal": -0.14
+      "nbaTeam": "DEN",
+      "gp": 23,
+      "mpg": 28.1,
+      "fgPct": 0.434,
+      "fgm": 4.3,
+      "fga": 9.9,
+      "ftPct": 0.814,
+      "ftm": 1.5,
+      "fta": 1.9,
+      "tpm": 2,
+      "pts": 12.1,
+      "treb": 3.4,
+      "ast": 2.3,
+      "stl": 1.3,
+      "blk": 0.2,
+      "valueTotal": -0.4
     },
     {
       "rank": 153,
-      "rankMove": -6,
+      "rankMove": -7,
       "rankMoveSigned": true,
       "name": "Julian Champagnie",
       "pos": [
@@ -3955,89 +3955,11 @@
       "ast": 1.6,
       "stl": 0.8,
       "blk": 0.6,
-      "valueTotal": -0.15
+      "valueTotal": -0.46
     },
     {
       "rank": 154,
-      "rankMove": -3,
-      "rankMoveSigned": true,
-      "name": "Rui Hachimura",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "DEN",
-      "gp": 22,
-      "mpg": 29.7,
-      "fgPct": 0.445,
-      "fgm": 5.1,
-      "fga": 11.5,
-      "ftPct": 0.681,
-      "ftm": 1.5,
-      "fta": 2.1,
-      "tpm": 2.3,
-      "pts": 14,
-      "treb": 6.3,
-      "ast": 1.6,
-      "stl": 0.9,
-      "blk": 0.3,
-      "valueTotal": -0.16
-    },
-    {
-      "rank": 155,
-      "rankMove": -2,
-      "rankMoveSigned": true,
-      "name": "Tristan da Silva",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "ORL",
-      "gp": 24,
-      "mpg": 29.8,
-      "fgPct": 0.469,
-      "fgm": 5,
-      "fga": 10.8,
-      "ftPct": 0.722,
-      "ftm": 0.5,
-      "fta": 0.8,
-      "tpm": 3.4,
-      "pts": 14,
-      "treb": 3.6,
-      "ast": 1.5,
-      "stl": 0.4,
-      "blk": 0.2,
-      "valueTotal": -0.25
-    },
-    {
-      "rank": 156,
       "rankMove": -1,
-      "rankMoveSigned": true,
-      "name": "Kris Dunn",
-      "pos": [
-        "PG",
-        "SG"
-      ],
-      "nbaTeam": "DEN",
-      "gp": 25,
-      "mpg": 23.7,
-      "fgPct": 0.437,
-      "fgm": 2.4,
-      "fga": 5.4,
-      "ftPct": 0.84,
-      "ftm": 0.8,
-      "fta": 1,
-      "tpm": 0.6,
-      "pts": 6.1,
-      "treb": 3.8,
-      "ast": 3.7,
-      "stl": 1.6,
-      "blk": 0.4,
-      "valueTotal": -0.26
-    },
-    {
-      "rank": 157,
-      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Quenton Jackson",
       "pos": [
@@ -4059,12 +3981,38 @@
       "ast": 2.6,
       "stl": 1.5,
       "blk": 0.2,
-      "valueTotal": -0.28
+      "valueTotal": -0.59
     },
     {
-      "rank": 158,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 155,
+      "rankMove": 5,
+      "rankMoveSigned": true,
+      "name": "Quentin Grimes",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "nbaTeam": "LAL",
+      "gp": 26,
+      "mpg": 29.6,
+      "fgPct": 0.467,
+      "fgm": 4.1,
+      "fga": 8.7,
+      "ftPct": 0.784,
+      "ftm": 2.9,
+      "fta": 3.7,
+      "tpm": 2,
+      "pts": 13.1,
+      "treb": 3,
+      "ast": 3.1,
+      "stl": 0.7,
+      "blk": 0.3,
+      "valueTotal": -0.61
+    },
+    {
+      "rank": 156,
+      "rankMove": 3,
+      "rankMoveSigned": true,
       "name": "Aaron Wiggins",
       "pos": [
         "SG",
@@ -4085,11 +4033,63 @@
       "ast": 2.2,
       "stl": 0.9,
       "blk": 0.3,
-      "valueTotal": -0.32
+      "valueTotal": -0.62
+    },
+    {
+      "rank": 157,
+      "rankMove": -3,
+      "rankMoveSigned": true,
+      "name": "Tristan da Silva",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "ORL",
+      "gp": 25,
+      "mpg": 30,
+      "fgPct": 0.467,
+      "fgm": 5,
+      "fga": 10.8,
+      "ftPct": 0.708,
+      "ftm": 0.7,
+      "fta": 1,
+      "tpm": 3.4,
+      "pts": 14.2,
+      "treb": 3.6,
+      "ast": 1.6,
+      "stl": 0.4,
+      "blk": 0.2,
+      "valueTotal": -0.64
+    },
+    {
+      "rank": 158,
+      "rankMove": -2,
+      "rankMoveSigned": true,
+      "name": "Kris Dunn",
+      "pos": [
+        "PG",
+        "SG"
+      ],
+      "nbaTeam": "DEN",
+      "gp": 26,
+      "mpg": 23.4,
+      "fgPct": 0.436,
+      "fgm": 2.3,
+      "fga": 5.4,
+      "ftPct": 0.84,
+      "ftm": 0.8,
+      "fta": 1,
+      "tpm": 0.6,
+      "pts": 6.1,
+      "treb": 3.7,
+      "ast": 3.6,
+      "stl": 1.6,
+      "blk": 0.4,
+      "valueTotal": -0.66
     },
     {
       "rank": 159,
-      "rankMove": 1,
+      "rankMove": 4,
       "rankMoveSigned": true,
       "name": "Nolan Traoré",
       "pos": [
@@ -4110,11 +4110,11 @@
       "ast": 2.7,
       "stl": 1.1,
       "blk": 0.4,
-      "valueTotal": -0.44
+      "valueTotal": -0.74
     },
     {
       "rank": 160,
-      "rankMove": 1,
+      "rankMove": 4,
       "rankMoveSigned": true,
       "name": "Charles Bassey",
       "pos": [
@@ -4135,11 +4135,37 @@
       "ast": 1.1,
       "stl": 0.4,
       "blk": 0.8,
-      "valueTotal": -0.45
+      "valueTotal": -0.76
     },
     {
       "rank": 161,
-      "rankMove": -2,
+      "rankMove": 1,
+      "rankMoveSigned": true,
+      "name": "Rui Hachimura",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "DEN",
+      "gp": 23,
+      "mpg": 29.9,
+      "fgPct": 0.443,
+      "fgm": 5.1,
+      "fga": 11.5,
+      "ftPct": 0.681,
+      "ftm": 1.4,
+      "fta": 2,
+      "tpm": 2.2,
+      "pts": 13.8,
+      "treb": 6.3,
+      "ast": 1.6,
+      "stl": 0.8,
+      "blk": 0.3,
+      "valueTotal": -0.76
+    },
+    {
+      "rank": 162,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Meleek Thomas",
       "pos": [
@@ -4160,11 +4186,11 @@
       "ast": 1.7,
       "stl": 1.1,
       "blk": 0.2,
-      "valueTotal": -0.48
+      "valueTotal": -0.79
     },
     {
-      "rank": 162,
-      "rankMove": 1,
+      "rank": 163,
+      "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Brayden Burries",
       "pos": [
@@ -4186,38 +4212,37 @@
       "ast": 2.9,
       "stl": 1.1,
       "blk": 0.1,
-      "valueTotal": -0.51
-    },
-    {
-      "rank": 163,
-      "rankMove": 6,
-      "rankMoveSigned": true,
-      "name": "Quentin Grimes",
-      "pos": [
-        "SG",
-        "SF"
-      ],
-      "nbaTeam": "LAL",
-      "gp": 25,
-      "mpg": 29.3,
-      "fgPct": 0.462,
-      "fgm": 3.9,
-      "fga": 8.5,
-      "ftPct": 0.784,
-      "ftm": 2.8,
-      "fta": 3.5,
-      "tpm": 2,
-      "pts": 12.6,
-      "treb": 3,
-      "ast": 3,
-      "stl": 0.8,
-      "blk": 0.2,
-      "valueTotal": -0.53
+      "valueTotal": -0.82
     },
     {
       "rank": 164,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rankMove": -7,
+      "rankMoveSigned": true,
+      "name": "Robert Williams III",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "POR",
+      "gp": 22,
+      "mpg": 16.7,
+      "fgPct": 0.625,
+      "fgm": 2.5,
+      "fga": 4,
+      "ftPct": 0.739,
+      "ftm": 0.8,
+      "fta": 1,
+      "tpm": 0,
+      "pts": 5.8,
+      "treb": 6.6,
+      "ast": 1,
+      "stl": 0.6,
+      "blk": 1.1,
+      "valueTotal": -0.84
+    },
+    {
+      "rank": 165,
+      "rankMove": 1,
+      "rankMoveSigned": true,
       "name": "Brice Sensabaugh",
       "pos": [
         "SG",
@@ -4239,12 +4264,12 @@
       "ast": 1.7,
       "stl": 0.6,
       "blk": 0.3,
-      "valueTotal": -0.54
+      "valueTotal": -0.85
     },
     {
-      "rank": 165,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 166,
+      "rankMove": 1,
+      "rankMoveSigned": true,
       "name": "Payton Pritchard",
       "pos": [
         "PG"
@@ -4264,10 +4289,10 @@
       "ast": 4.3,
       "stl": 0.7,
       "blk": 0.1,
-      "valueTotal": -0.54
+      "valueTotal": -0.85
     },
     {
-      "rank": 166,
+      "rank": 167,
       "rankMove": -9,
       "rankMoveSigned": true,
       "name": "Mo Bamba",
@@ -4289,11 +4314,11 @@
       "ast": 0.9,
       "stl": 0.3,
       "blk": 1.4,
-      "valueTotal": -0.56
+      "valueTotal": -0.87
     },
     {
-      "rank": 167,
-      "rankMove": 4,
+      "rank": 168,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Jaime Jaquez Jr.",
       "pos": [
@@ -4316,11 +4341,11 @@
       "ast": 3,
       "stl": 0.6,
       "blk": 0.1,
-      "valueTotal": -0.58
+      "valueTotal": -0.89
     },
     {
-      "rank": 168,
-      "rankMove": -2,
+      "rank": 169,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Khaman Maluach",
       "pos": [
@@ -4341,11 +4366,11 @@
       "ast": 0.9,
       "stl": 0.4,
       "blk": 0.9,
-      "valueTotal": -0.63
+      "valueTotal": -0.94
     },
     {
-      "rank": 169,
-      "rankMove": -2,
+      "rank": 170,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Jalen Williams",
       "pos": [
@@ -4367,12 +4392,12 @@
       "ast": 3.3,
       "stl": 1,
       "blk": 0.7,
-      "valueTotal": -0.64
+      "valueTotal": -0.95
     },
     {
-      "rank": 170,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 171,
+      "rankMove": -1,
+      "rankMoveSigned": true,
       "name": "Jordan Poole",
       "pos": [
         "PG",
@@ -4393,10 +4418,10 @@
       "ast": 2.5,
       "stl": 0.7,
       "blk": 0.2,
-      "valueTotal": -0.7
+      "valueTotal": -1.02
     },
     {
-      "rank": 171,
+      "rank": 172,
       "rankMove": 4,
       "rankMoveSigned": true,
       "name": "Mikel Brown Jr.",
@@ -4418,10 +4443,10 @@
       "ast": 3.8,
       "stl": 0.7,
       "blk": 0.1,
-      "valueTotal": -0.74
+      "valueTotal": -1.05
     },
     {
-      "rank": 172,
+      "rank": 173,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Peyton Watson",
@@ -4444,10 +4469,10 @@
       "ast": 2.1,
       "stl": 0.9,
       "blk": 1.4,
-      "valueTotal": -0.74
+      "valueTotal": -1.05
     },
     {
-      "rank": 173,
+      "rank": 174,
       "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Jonathan Kuminga",
@@ -4470,35 +4495,35 @@
       "ast": 2.6,
       "stl": 0.9,
       "blk": 0.6,
-      "valueTotal": -0.8
-    },
-    {
-      "rank": 174,
-      "rankMove": -6,
-      "rankMoveSigned": true,
-      "name": "Robert Williams III",
-      "pos": [
-        "C"
-      ],
-      "nbaTeam": "POR",
-      "gp": 21,
-      "mpg": 16.5,
-      "fgPct": 0.61,
-      "fgm": 2.4,
-      "fga": 3.9,
-      "ftPct": 0.81,
-      "ftm": 0.8,
-      "fta": 1,
-      "tpm": 0,
-      "pts": 5.6,
-      "treb": 6.4,
-      "ast": 0.9,
-      "stl": 0.6,
-      "blk": 1,
-      "valueTotal": -0.81
+      "valueTotal": -1.11
     },
     {
       "rank": 175,
+      "rankMove": -3,
+      "rankMoveSigned": true,
+      "name": "Ryan Kalkbrenner",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "CHA",
+      "gp": 26,
+      "mpg": 17.6,
+      "fgPct": 0.704,
+      "fgm": 1.9,
+      "fga": 2.7,
+      "ftPct": 0.839,
+      "ftm": 1,
+      "fta": 1.2,
+      "tpm": 0,
+      "pts": 4.8,
+      "treb": 5.3,
+      "ast": 1.3,
+      "stl": 0.4,
+      "blk": 1.2,
+      "valueTotal": -1.11
+    },
+    {
+      "rank": 176,
       "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Kevin Huerter",
@@ -4521,11 +4546,11 @@
       "ast": 3.1,
       "stl": 0.8,
       "blk": 0.7,
-      "valueTotal": -0.84
+      "valueTotal": -1.15
     },
     {
-      "rank": 176,
-      "rankMove": 15,
+      "rank": 177,
+      "rankMove": 17,
       "rankMoveSigned": true,
       "name": "Draymond Green",
       "pos": [
@@ -4547,10 +4572,36 @@
       "ast": 6,
       "stl": 0.9,
       "blk": 0.7,
-      "valueTotal": -0.92
+      "valueTotal": -1.23
     },
     {
-      "rank": 177,
+      "rank": 178,
+      "rankMove": -4,
+      "rankMoveSigned": true,
+      "name": "Zaccharie Risacher",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "DAL",
+      "gp": 27,
+      "mpg": 24.2,
+      "fgPct": 0.486,
+      "fgm": 3.8,
+      "fga": 7.8,
+      "ftPct": 0.633,
+      "ftm": 0.7,
+      "fta": 1.1,
+      "tpm": 1,
+      "pts": 9.3,
+      "treb": 4.4,
+      "ast": 1.1,
+      "stl": 1,
+      "blk": 0.8,
+      "valueTotal": -1.28
+    },
+    {
+      "rank": 179,
       "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Aaron Nesmith",
@@ -4573,10 +4624,10 @@
       "ast": 2.3,
       "stl": 0.8,
       "blk": 0.3,
-      "valueTotal": -1.02
+      "valueTotal": -1.33
     },
     {
-      "rank": 178,
+      "rank": 180,
       "rankMove": 1,
       "rankMoveSigned": true,
       "name": "Jared McCain",
@@ -4599,36 +4650,11 @@
       "ast": 1.7,
       "stl": 0.8,
       "blk": 0.2,
-      "valueTotal": -1.04
+      "valueTotal": -1.35
     },
     {
-      "rank": 179,
-      "rankMove": -6,
-      "rankMoveSigned": true,
-      "name": "Nic Claxton",
-      "pos": [
-        "C"
-      ],
-      "nbaTeam": "CHI",
-      "gp": 17,
-      "mpg": 20.8,
-      "fgPct": 0.628,
-      "fgm": 3.2,
-      "fga": 5.1,
-      "ftPct": 0.789,
-      "ftm": 1.8,
-      "fta": 2.2,
-      "tpm": 0,
-      "pts": 8.1,
-      "treb": 4.5,
-      "ast": 1.2,
-      "stl": 0.5,
-      "blk": 0.9,
-      "valueTotal": -1.05
-    },
-    {
-      "rank": 180,
-      "rankMove": -2,
+      "rank": 181,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Isaiah Stewart",
       "pos": [
@@ -4650,11 +4676,11 @@
       "ast": 0.7,
       "stl": 0.2,
       "blk": 1,
-      "valueTotal": -1.07
+      "valueTotal": -1.38
     },
     {
-      "rank": 181,
-      "rankMove": -4,
+      "rank": 182,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Isaiah Jackson",
       "pos": [
@@ -4675,11 +4701,11 @@
       "ast": 1.5,
       "stl": 1,
       "blk": 0.8,
-      "valueTotal": -1.09
+      "valueTotal": -1.4
     },
     {
-      "rank": 182,
-      "rankMove": 3,
+      "rank": 183,
+      "rankMove": 6,
       "rankMoveSigned": true,
       "name": "Danny Wolf",
       "pos": [
@@ -4701,10 +4727,10 @@
       "ast": 2.2,
       "stl": 0.3,
       "blk": 0.5,
-      "valueTotal": -1.12
+      "valueTotal": -1.43
     },
     {
-      "rank": 183,
+      "rank": 184,
       "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Naji Marshall",
@@ -4714,50 +4740,49 @@
         "PF"
       ],
       "nbaTeam": "DAL",
-      "gp": 23,
+      "gp": 24,
       "mpg": 23,
-      "fgPct": 0.449,
-      "fgm": 3.8,
-      "fga": 8.5,
+      "fgPct": 0.451,
+      "fgm": 3.9,
+      "fga": 8.6,
       "ftPct": 0.768,
-      "ftm": 1.9,
-      "fta": 2.4,
-      "tpm": 1,
+      "ftm": 1.8,
+      "fta": 2.3,
+      "tpm": 0.9,
       "pts": 10.5,
-      "treb": 2.4,
-      "ast": 3,
+      "treb": 2.5,
+      "ast": 2.9,
       "stl": 1.6,
       "blk": 0.1,
-      "valueTotal": -1.14
-    },
-    {
-      "rank": 184,
-      "rankMove": -2,
-      "rankMoveSigned": true,
-      "name": "Zaccharie Risacher",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "DAL",
-      "gp": 26,
-      "mpg": 23.8,
-      "fgPct": 0.475,
-      "fgm": 3.7,
-      "fga": 7.7,
-      "ftPct": 0.633,
-      "ftm": 0.7,
-      "fta": 1.2,
-      "tpm": 1,
-      "pts": 9,
-      "treb": 4.4,
-      "ast": 1.1,
-      "stl": 1,
-      "blk": 0.8,
-      "valueTotal": -1.19
+      "valueTotal": -1.45
     },
     {
       "rank": 185,
+      "rankMove": -7,
+      "rankMoveSigned": true,
+      "name": "Nic Claxton",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "CHI",
+      "gp": 18,
+      "mpg": 20.9,
+      "fgPct": 0.615,
+      "fgm": 3.1,
+      "fga": 5.1,
+      "ftPct": 0.8,
+      "ftm": 1.8,
+      "fta": 2.2,
+      "tpm": 0,
+      "pts": 8,
+      "treb": 4.4,
+      "ast": 1.2,
+      "stl": 0.5,
+      "blk": 0.9,
+      "valueTotal": -1.46
+    },
+    {
+      "rank": 186,
       "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Landry Shamet",
@@ -4780,11 +4805,11 @@
       "ast": 1.9,
       "stl": 0.6,
       "blk": 0.1,
-      "valueTotal": -1.22
+      "valueTotal": -1.52
     },
     {
-      "rank": 186,
-      "rankMove": 4,
+      "rank": 187,
+      "rankMove": 5,
       "rankMoveSigned": true,
       "name": "De'Andre Hunter",
       "pos": [
@@ -4806,11 +4831,11 @@
       "ast": 2.1,
       "stl": 0.6,
       "blk": 0.3,
-      "valueTotal": -1.25
+      "valueTotal": -1.56
     },
     {
-      "rank": 187,
-      "rankMove": -6,
+      "rank": 188,
+      "rankMove": -5,
       "rankMoveSigned": true,
       "name": "Joan Beringer",
       "pos": [
@@ -4832,36 +4857,37 @@
       "ast": 0.6,
       "stl": 0.6,
       "blk": 1.4,
-      "valueTotal": -1.25
-    },
-    {
-      "rank": 188,
-      "rankMove": -1,
-      "rankMoveSigned": true,
-      "name": "Ryan Kalkbrenner",
-      "pos": [
-        "C"
-      ],
-      "nbaTeam": "CHA",
-      "gp": 25,
-      "mpg": 17.7,
-      "fgPct": 0.696,
-      "fgm": 1.9,
-      "fga": 2.8,
-      "ftPct": 0.839,
-      "ftm": 1,
-      "fta": 1.2,
-      "tpm": 0,
-      "pts": 4.9,
-      "treb": 5.2,
-      "ast": 1.3,
-      "stl": 0.4,
-      "blk": 1,
-      "valueTotal": -1.34
+      "valueTotal": -1.56
     },
     {
       "rank": 189,
-      "rankMove": -5,
+      "rankMove": -3,
+      "rankMoveSigned": true,
+      "name": "Caleb Martin",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "DAL",
+      "gp": 20,
+      "mpg": 23,
+      "fgPct": 0.454,
+      "fgm": 2.5,
+      "fga": 5.4,
+      "ftPct": 0.875,
+      "ftm": 0.4,
+      "fta": 0.4,
+      "tpm": 1.2,
+      "pts": 6.5,
+      "treb": 3.4,
+      "ast": 2.9,
+      "stl": 1.2,
+      "blk": 0.2,
+      "valueTotal": -1.65
+    },
+    {
+      "rank": 190,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Reed Sheppard",
       "pos": [
@@ -4883,10 +4909,36 @@
       "ast": 2.4,
       "stl": 1.2,
       "blk": 0.3,
-      "valueTotal": -1.35
+      "valueTotal": -1.66
     },
     {
-      "rank": 190,
+      "rank": 191,
+      "rankMove": -6,
+      "rankMoveSigned": true,
+      "name": "Ziaire Williams",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "nbaTeam": "LAL",
+      "gp": 25,
+      "mpg": 22.2,
+      "fgPct": 0.524,
+      "fgm": 3,
+      "fga": 5.8,
+      "ftPct": 0.778,
+      "ftm": 0.8,
+      "fta": 1.1,
+      "tpm": 1.7,
+      "pts": 8.6,
+      "treb": 2.7,
+      "ast": 1.5,
+      "stl": 1,
+      "blk": 0.2,
+      "valueTotal": -1.67
+    },
+    {
+      "rank": 192,
       "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Jordan Goodwin",
@@ -4909,12 +4961,63 @@
       "ast": 2.7,
       "stl": 1.1,
       "blk": 0.2,
-      "valueTotal": -1.41
+      "valueTotal": -1.71
     },
     {
-      "rank": 191,
-      "rankMove": 2,
+      "rank": 193,
+      "rankMove": 5,
       "rankMoveSigned": true,
+      "name": "Kingston Flemings",
+      "pos": [
+        "PG"
+      ],
+      "nbaTeam": "ATL",
+      "gp": 23,
+      "mpg": 25.3,
+      "fgPct": 0.467,
+      "fgm": 3.3,
+      "fga": 7.2,
+      "ftPct": 0.844,
+      "ftm": 1.2,
+      "fta": 1.4,
+      "tpm": 0.7,
+      "pts": 8.5,
+      "treb": 3,
+      "ast": 5,
+      "stl": 0.7,
+      "blk": 0.2,
+      "valueTotal": -1.72
+    },
+    {
+      "rank": 194,
+      "rankMove": -1,
+      "rankMoveSigned": true,
+      "name": "Jake LaRavia",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "LAL",
+      "gp": 27,
+      "mpg": 26.5,
+      "fgPct": 0.464,
+      "fgm": 2.6,
+      "fga": 5.6,
+      "ftPct": 0.606,
+      "ftm": 0.7,
+      "fta": 1.2,
+      "tpm": 1,
+      "pts": 7,
+      "treb": 4.3,
+      "ast": 2,
+      "stl": 1.3,
+      "blk": 0.5,
+      "valueTotal": -1.74
+    },
+    {
+      "rank": 195,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Precious Achiuwa",
       "pos": [
         "PF",
@@ -4935,11 +5038,37 @@
       "ast": 1.1,
       "stl": 1,
       "blk": 0.8,
-      "valueTotal": -1.47
+      "valueTotal": -1.78
     },
     {
-      "rank": 192,
-      "rankMove": 8,
+      "rank": 196,
+      "rankMove": -5,
+      "rankMoveSigned": true,
+      "name": "Sam Merrill",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "nbaTeam": "CLE",
+      "gp": 22,
+      "mpg": 24.6,
+      "fgPct": 0.423,
+      "fgm": 2.7,
+      "fga": 6.5,
+      "ftPct": 0.808,
+      "ftm": 1,
+      "fta": 1.2,
+      "tpm": 1.8,
+      "pts": 8.2,
+      "treb": 2.7,
+      "ast": 2.1,
+      "stl": 1.1,
+      "blk": 0.3,
+      "valueTotal": -1.83
+    },
+    {
+      "rank": 197,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "RJ Barrett",
       "pos": [
@@ -4962,115 +5091,12 @@
       "ast": 4.3,
       "stl": 0.4,
       "blk": 0.4,
-      "valueTotal": -1.52
+      "valueTotal": -1.83
     },
     {
-      "rank": 193,
-      "rankMove": -4,
+      "rank": 198,
+      "rankMove": -1,
       "rankMoveSigned": true,
-      "name": "Sam Merrill",
-      "pos": [
-        "SG",
-        "SF"
-      ],
-      "nbaTeam": "CLE",
-      "gp": 22,
-      "mpg": 24.6,
-      "fgPct": 0.423,
-      "fgm": 2.7,
-      "fga": 6.5,
-      "ftPct": 0.808,
-      "ftm": 1,
-      "fta": 1.2,
-      "tpm": 1.8,
-      "pts": 8.2,
-      "treb": 2.7,
-      "ast": 2.1,
-      "stl": 1.1,
-      "blk": 0.3,
-      "valueTotal": -1.52
-    },
-    {
-      "rank": 194,
-      "rankMove": -2,
-      "rankMoveSigned": true,
-      "name": "Caleb Martin",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "DAL",
-      "gp": 19,
-      "mpg": 22.8,
-      "fgPct": 0.469,
-      "fgm": 2.4,
-      "fga": 5.2,
-      "ftPct": 0.875,
-      "ftm": 0.4,
-      "fta": 0.4,
-      "tpm": 1.2,
-      "pts": 6.4,
-      "treb": 3.4,
-      "ast": 2.7,
-      "stl": 1.2,
-      "blk": 0.1,
-      "valueTotal": -1.54
-    },
-    {
-      "rank": 195,
-      "rankMove": 3,
-      "rankMoveSigned": true,
-      "name": "Kevin Porter Jr.",
-      "pos": [
-        "PG",
-        "SG"
-      ],
-      "nbaTeam": "ORL",
-      "gp": 7,
-      "mpg": 17.9,
-      "fgPct": 0.478,
-      "fgm": 3.1,
-      "fga": 6.6,
-      "ftPct": 0.875,
-      "ftm": 3,
-      "fta": 3.4,
-      "tpm": 1,
-      "pts": 10.3,
-      "treb": 3.6,
-      "ast": 2.4,
-      "stl": 0.6,
-      "blk": 0,
-      "valueTotal": -1.6
-    },
-    {
-      "rank": 196,
-      "rankMove": 12,
-      "rankMoveSigned": true,
-      "name": "Kingston Flemings",
-      "pos": [
-        "PG"
-      ],
-      "nbaTeam": "ATL",
-      "gp": 22,
-      "mpg": 25,
-      "fgPct": 0.459,
-      "fgm": 3.3,
-      "fga": 7.1,
-      "ftPct": 0.844,
-      "ftm": 1.2,
-      "fta": 1.5,
-      "tpm": 0.6,
-      "pts": 8.4,
-      "treb": 3,
-      "ast": 4.9,
-      "stl": 0.7,
-      "blk": 0.2,
-      "valueTotal": -1.63
-    },
-    {
-      "rank": 197,
-      "rankMove": null,
-      "rankMoveSigned": null,
       "name": "Aaron Gordon",
       "pos": [
         "PF",
@@ -5091,33 +5117,7 @@
       "ast": 2.4,
       "stl": 0.8,
       "blk": 0.5,
-      "valueTotal": -1.63
-    },
-    {
-      "rank": 198,
-      "rankMove": -3,
-      "rankMoveSigned": true,
-      "name": "Jake LaRavia",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "LAL",
-      "gp": 26,
-      "mpg": 26.1,
-      "fgPct": 0.465,
-      "fgm": 2.5,
-      "fga": 5.5,
-      "ftPct": 0.586,
-      "ftm": 0.7,
-      "fta": 1.1,
-      "tpm": 1,
-      "pts": 6.7,
-      "treb": 4.4,
-      "ast": 2.1,
-      "stl": 1.2,
-      "blk": 0.5,
-      "valueTotal": -1.64
+      "valueTotal": -1.95
     },
     {
       "rank": 199,
@@ -5143,7 +5143,7 @@
       "ast": 2.1,
       "stl": 1.1,
       "blk": 0.2,
-      "valueTotal": -1.65
+      "valueTotal": -1.96
     },
     {
       "rank": 200,
@@ -5168,37 +5168,11 @@
       "ast": 2.7,
       "stl": 0.2,
       "blk": 0.2,
-      "valueTotal": -1.67
+      "valueTotal": -1.98
     },
     {
       "rank": 201,
-      "rankMove": -7,
-      "rankMoveSigned": true,
-      "name": "Ziaire Williams",
-      "pos": [
-        "SG",
-        "SF"
-      ],
-      "nbaTeam": "LAL",
-      "gp": 24,
-      "mpg": 21.8,
-      "fgPct": 0.514,
-      "fgm": 3,
-      "fga": 5.8,
-      "ftPct": 0.769,
-      "ftm": 0.8,
-      "fta": 1.1,
-      "tpm": 1.6,
-      "pts": 8.4,
-      "treb": 2.6,
-      "ast": 1.4,
-      "stl": 1,
-      "blk": 0.2,
-      "valueTotal": -1.69
-    },
-    {
-      "rank": 202,
-      "rankMove": 12,
+      "rankMove": 14,
       "rankMoveSigned": true,
       "name": "Egor Demin",
       "pos": [
@@ -5220,11 +5194,11 @@
       "ast": 3,
       "stl": 0.9,
       "blk": 0.3,
-      "valueTotal": -1.73
+      "valueTotal": -2.04
     },
     {
-      "rank": 203,
-      "rankMove": -2,
+      "rank": 202,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Javon Small",
       "pos": [
@@ -5246,11 +5220,11 @@
       "ast": 4.6,
       "stl": 0.5,
       "blk": 0.1,
-      "valueTotal": -1.75
+      "valueTotal": -2.06
     },
     {
-      "rank": 204,
-      "rankMove": 7,
+      "rank": 203,
+      "rankMove": 8,
       "rankMoveSigned": true,
       "name": "Jalen Green",
       "pos": [
@@ -5272,11 +5246,11 @@
       "ast": 3.1,
       "stl": 1,
       "blk": 0.4,
-      "valueTotal": -1.75
+      "valueTotal": -2.06
     },
     {
-      "rank": 205,
-      "rankMove": 2,
+      "rank": 204,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Terrence Shannon Jr.",
       "pos": [
@@ -5298,11 +5272,11 @@
       "ast": 3,
       "stl": 0.5,
       "blk": 0,
-      "valueTotal": -1.77
+      "valueTotal": -2.08
     },
     {
-      "rank": 206,
-      "rankMove": -4,
+      "rank": 205,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Cason Wallace",
       "pos": [
@@ -5325,10 +5299,10 @@
       "ast": 1.3,
       "stl": 2.3,
       "blk": 0,
-      "valueTotal": -1.89
+      "valueTotal": -2.19
     },
     {
-      "rank": 207,
+      "rank": 206,
       "rankMove": 2,
       "rankMoveSigned": true,
       "name": "T.J. McConnell",
@@ -5350,11 +5324,11 @@
       "ast": 4.3,
       "stl": 1.2,
       "blk": 0.2,
-      "valueTotal": -1.9
+      "valueTotal": -2.21
     },
     {
-      "rank": 208,
-      "rankMove": -2,
+      "rank": 207,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Obi Toppin",
       "pos": [
@@ -5376,11 +5350,11 @@
       "ast": 1.5,
       "stl": 0.4,
       "blk": 0.2,
-      "valueTotal": -1.95
+      "valueTotal": -2.26
     },
     {
-      "rank": 209,
-      "rankMove": -5,
+      "rank": 208,
+      "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Mike Conley",
       "pos": [
@@ -5401,12 +5375,12 @@
       "ast": 2.7,
       "stl": 0.9,
       "blk": 0.1,
-      "valueTotal": -1.95
+      "valueTotal": -2.26
     },
     {
-      "rank": 210,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 209,
+      "rankMove": 1,
+      "rankMoveSigned": true,
       "name": "Keegan Murray",
       "pos": [
         "SF",
@@ -5427,7 +5401,33 @@
       "ast": 1.5,
       "stl": 0.9,
       "blk": 0.6,
-      "valueTotal": -1.97
+      "valueTotal": -2.28
+    },
+    {
+      "rank": 210,
+      "rankMove": -1,
+      "rankMoveSigned": true,
+      "name": "Patrick Williams",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "CHI",
+      "gp": 21,
+      "mpg": 20.2,
+      "fgPct": 0.435,
+      "fgm": 2.4,
+      "fga": 5.5,
+      "ftPct": 0.917,
+      "ftm": 0.5,
+      "fta": 0.6,
+      "tpm": 1.2,
+      "pts": 6.5,
+      "treb": 2.9,
+      "ast": 1.6,
+      "stl": 0.9,
+      "blk": 0.6,
+      "valueTotal": -2.28
     },
     {
       "rank": 211,
@@ -5453,7 +5453,7 @@
       "ast": 1.3,
       "stl": 0.7,
       "blk": 0.2,
-      "valueTotal": -1.98
+      "valueTotal": -2.29
     },
     {
       "rank": 212,
@@ -5478,7 +5478,7 @@
       "ast": 6,
       "stl": 0.9,
       "blk": 0.3,
-      "valueTotal": -2.03
+      "valueTotal": -2.34
     },
     {
       "rank": 213,
@@ -5504,11 +5504,11 @@
       "ast": 1.9,
       "stl": 0.4,
       "blk": 0.7,
-      "valueTotal": -2.07
+      "valueTotal": -2.38
     },
     {
       "rank": 214,
-      "rankMove": 7,
+      "rankMove": 6,
       "rankMoveSigned": true,
       "name": "Keaton Wagler",
       "pos": [
@@ -5529,7 +5529,7 @@
       "ast": 2.5,
       "stl": 0.7,
       "blk": 0.1,
-      "valueTotal": -2.11
+      "valueTotal": -2.43
     },
     {
       "rank": 215,
@@ -5555,7 +5555,7 @@
       "ast": 1.3,
       "stl": 0.6,
       "blk": 0.2,
-      "valueTotal": -2.12
+      "valueTotal": -2.43
     },
     {
       "rank": 216,
@@ -5582,10 +5582,35 @@
       "ast": 1.4,
       "stl": 0.7,
       "blk": 0.7,
-      "valueTotal": -2.12
+      "valueTotal": -2.44
     },
     {
       "rank": 217,
+      "rankMove": -3,
+      "rankMoveSigned": true,
+      "name": "Goga Bitadze",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "ORL",
+      "gp": 25,
+      "mpg": 18.9,
+      "fgPct": 0.628,
+      "fgm": 2.4,
+      "fga": 3.8,
+      "ftPct": 0.632,
+      "ftm": 1,
+      "fta": 1.5,
+      "tpm": 0,
+      "pts": 5.7,
+      "treb": 6.1,
+      "ast": 0.9,
+      "stl": 0.3,
+      "blk": 1.1,
+      "valueTotal": -2.47
+    },
+    {
+      "rank": 218,
       "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Baylor Scheierman",
@@ -5608,10 +5633,10 @@
       "ast": 1.6,
       "stl": 0.9,
       "blk": 0,
-      "valueTotal": -2.19
+      "valueTotal": -2.5
     },
     {
-      "rank": 218,
+      "rank": 219,
       "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Bilal Coulibaly",
@@ -5634,62 +5659,37 @@
       "ast": 0.7,
       "stl": 0.9,
       "blk": 0.9,
-      "valueTotal": -2.22
-    },
-    {
-      "rank": 219,
-      "rankMove": -2,
-      "rankMoveSigned": true,
-      "name": "Sidy Cissoko",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "POR",
-      "gp": 27,
-      "mpg": 25.7,
-      "fgPct": 0.411,
-      "fgm": 2.5,
-      "fga": 6,
-      "ftPct": 0.782,
-      "ftm": 1.6,
-      "fta": 2,
-      "tpm": 1.4,
-      "pts": 7.9,
-      "treb": 3.9,
-      "ast": 1.8,
-      "stl": 0.8,
-      "blk": 0.4,
-      "valueTotal": -2.32
+      "valueTotal": -2.53
     },
     {
       "rank": 220,
-      "rankMove": null,
-      "rankMoveSigned": null,
-      "name": "Goga Bitadze",
+      "rankMove": 10,
+      "rankMoveSigned": true,
+      "name": "Kevin Porter Jr.",
       "pos": [
-        "C"
+        "PG",
+        "SG"
       ],
       "nbaTeam": "ORL",
-      "gp": 24,
-      "mpg": 18.7,
-      "fgPct": 0.62,
-      "fgm": 2.4,
-      "fga": 3.8,
-      "ftPct": 0.632,
-      "ftm": 1,
-      "fta": 1.6,
-      "tpm": 0,
-      "pts": 5.8,
-      "treb": 5.8,
-      "ast": 0.9,
-      "stl": 0.3,
-      "blk": 1.1,
-      "valueTotal": -2.33
+      "gp": 8,
+      "mpg": 18.5,
+      "fgPct": 0.422,
+      "fgm": 3.4,
+      "fga": 8,
+      "ftPct": 0.857,
+      "ftm": 3,
+      "fta": 3.5,
+      "tpm": 0.9,
+      "pts": 10.6,
+      "treb": 3.6,
+      "ast": 2.3,
+      "stl": 0.8,
+      "blk": 0,
+      "valueTotal": -2.63
     },
     {
       "rank": 221,
-      "rankMove": 8,
+      "rankMove": 4,
       "rankMoveSigned": true,
       "name": "Kyle Kuzma",
       "pos": [
@@ -5711,89 +5711,11 @@
       "ast": 2.4,
       "stl": 0.7,
       "blk": 0.5,
-      "valueTotal": -2.35
+      "valueTotal": -2.65
     },
     {
       "rank": 222,
-      "rankMove": 3,
-      "rankMoveSigned": true,
-      "name": "Julian Strawther",
-      "pos": [
-        "SG",
-        "SF"
-      ],
-      "nbaTeam": "DEN",
-      "gp": 9,
-      "mpg": 18.5,
-      "fgPct": 0.447,
-      "fgm": 3.8,
-      "fga": 8.4,
-      "ftPct": 0.833,
-      "ftm": 1.7,
-      "fta": 2,
-      "tpm": 1.7,
-      "pts": 10.9,
-      "treb": 3,
-      "ast": 2.2,
-      "stl": 0.6,
-      "blk": 0,
-      "valueTotal": -2.37
-    },
-    {
-      "rank": 223,
-      "rankMove": null,
-      "rankMoveSigned": null,
-      "name": "Luguentz Dort",
-      "pos": [
-        "SG",
-        "SF"
-      ],
-      "nbaTeam": "ATL",
-      "gp": 24,
-      "mpg": 25,
-      "fgPct": 0.38,
-      "fgm": 3.2,
-      "fga": 8.3,
-      "ftPct": 0.796,
-      "ftm": 1.8,
-      "fta": 2.3,
-      "tpm": 1.5,
-      "pts": 9.7,
-      "treb": 3.2,
-      "ast": 1.4,
-      "stl": 1.3,
-      "blk": 0.2,
-      "valueTotal": -2.38
-    },
-    {
-      "rank": 224,
-      "rankMove": 3,
-      "rankMoveSigned": true,
-      "name": "Patrick Williams",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "CHI",
-      "gp": 20,
-      "mpg": 19.8,
-      "fgPct": 0.435,
-      "fgm": 2.4,
-      "fga": 5.4,
-      "ftPct": 0.917,
-      "ftm": 0.6,
-      "fta": 0.6,
-      "tpm": 1.2,
-      "pts": 6.4,
-      "treb": 2.8,
-      "ast": 1.4,
-      "stl": 0.9,
-      "blk": 0.5,
-      "valueTotal": -2.4
-    },
-    {
-      "rank": 225,
-      "rankMove": -3,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Jalen Slawson",
       "pos": [
@@ -5815,11 +5737,11 @@
       "ast": 1.5,
       "stl": 0.9,
       "blk": 0.8,
-      "valueTotal": -2.4
+      "valueTotal": -2.71
     },
     {
-      "rank": 226,
-      "rankMove": -7,
+      "rank": 223,
+      "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Dean Wade",
       "pos": [
@@ -5841,11 +5763,37 @@
       "ast": 1.8,
       "stl": 1.1,
       "blk": 0.5,
-      "valueTotal": -2.43
+      "valueTotal": -2.74
     },
     {
-      "rank": 227,
-      "rankMove": 7,
+      "rank": 224,
+      "rankMove": -2,
+      "rankMoveSigned": true,
+      "name": "Sandro Mamukelashvili",
+      "pos": [
+        "PF",
+        "C"
+      ],
+      "nbaTeam": "LAL",
+      "gp": 28,
+      "mpg": 20.7,
+      "fgPct": 0.421,
+      "fgm": 3,
+      "fga": 7,
+      "ftPct": 0.816,
+      "ftm": 1.1,
+      "fta": 1.4,
+      "tpm": 1.1,
+      "pts": 8.1,
+      "treb": 4,
+      "ast": 1.5,
+      "stl": 0.7,
+      "blk": 0.5,
+      "valueTotal": -2.76
+    },
+    {
+      "rank": 225,
+      "rankMove": 8,
       "rankMoveSigned": true,
       "name": "Kasparas Jakucionis",
       "pos": [
@@ -5867,36 +5815,10 @@
       "ast": 3,
       "stl": 0.7,
       "blk": 0.1,
-      "valueTotal": -2.45
+      "valueTotal": -2.76
     },
     {
-      "rank": 228,
-      "rankMove": -2,
-      "rankMoveSigned": true,
-      "name": "Sandro Mamukelashvili",
-      "pos": [
-        "PF",
-        "C"
-      ],
-      "nbaTeam": "LAL",
-      "gp": 27,
-      "mpg": 20.7,
-      "fgPct": 0.427,
-      "fgm": 3,
-      "fga": 7.1,
-      "ftPct": 0.794,
-      "ftm": 1,
-      "fta": 1.3,
-      "tpm": 1.2,
-      "pts": 8.2,
-      "treb": 3.9,
-      "ast": 1.5,
-      "stl": 0.7,
-      "blk": 0.5,
-      "valueTotal": -2.47
-    },
-    {
-      "rank": 229,
+      "rank": 226,
       "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Moritz Wagner",
@@ -5918,38 +5840,38 @@
       "ast": 1.4,
       "stl": 0.7,
       "blk": 0.1,
-      "valueTotal": -2.51
+      "valueTotal": -2.82
     },
     {
-      "rank": 230,
+      "rank": 227,
       "rankMove": null,
       "rankMoveSigned": null,
-      "name": "Isaac Okoro",
+      "name": "Luguentz Dort",
       "pos": [
         "SG",
         "SF"
       ],
-      "nbaTeam": "CHI",
-      "gp": 27,
-      "mpg": 25.5,
-      "fgPct": 0.453,
-      "fgm": 2.7,
-      "fga": 6,
-      "ftPct": 0.75,
-      "ftm": 1.8,
-      "fta": 2.4,
-      "tpm": 1.1,
-      "pts": 8.3,
-      "treb": 2.8,
-      "ast": 1.9,
-      "stl": 0.9,
-      "blk": 0.4,
-      "valueTotal": -2.56
+      "nbaTeam": "ATL",
+      "gp": 25,
+      "mpg": 25.2,
+      "fgPct": 0.375,
+      "fgm": 3.1,
+      "fga": 8.3,
+      "ftPct": 0.796,
+      "ftm": 1.7,
+      "fta": 2.2,
+      "tpm": 1.6,
+      "pts": 9.5,
+      "treb": 3.2,
+      "ast": 1.3,
+      "stl": 1.3,
+      "blk": 0.2,
+      "valueTotal": -2.83
     },
     {
-      "rank": 231,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 228,
+      "rankMove": -2,
+      "rankMoveSigned": true,
       "name": "Noah Clowney",
       "pos": [
         "PF",
@@ -5970,11 +5892,37 @@
       "ast": 1.3,
       "stl": 0.4,
       "blk": 0.7,
-      "valueTotal": -2.57
+      "valueTotal": -2.88
     },
     {
-      "rank": 232,
-      "rankMove": -8,
+      "rank": 229,
+      "rankMove": -1,
+      "rankMoveSigned": true,
+      "name": "Sidy Cissoko",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "POR",
+      "gp": 28,
+      "mpg": 25.3,
+      "fgPct": 0.412,
+      "fgm": 2.4,
+      "fga": 5.9,
+      "ftPct": 0.754,
+      "ftm": 1.5,
+      "fta": 2,
+      "tpm": 1.3,
+      "pts": 7.7,
+      "treb": 3.8,
+      "ast": 1.8,
+      "stl": 0.8,
+      "blk": 0.4,
+      "valueTotal": -2.93
+    },
+    {
+      "rank": 230,
+      "rankMove": -7,
       "rankMoveSigned": true,
       "name": "Leaky Black",
       "pos": [
@@ -5996,11 +5944,11 @@
       "ast": 1.4,
       "stl": 1.3,
       "blk": 0.6,
-      "valueTotal": -2.62
+      "valueTotal": -2.93
     },
     {
-      "rank": 233,
-      "rankMove": -5,
+      "rank": 231,
+      "rankMove": -7,
       "rankMoveSigned": true,
       "name": "Bennett Stirtz",
       "pos": [
@@ -6021,11 +5969,37 @@
       "ast": 1.5,
       "stl": 0.8,
       "blk": 0.1,
-      "valueTotal": -2.65
+      "valueTotal": -2.96
     },
     {
-      "rank": 234,
-      "rankMove": -1,
+      "rank": 232,
+      "rankMove": null,
+      "rankMoveSigned": null,
+      "name": "Isaac Okoro",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "nbaTeam": "CHI",
+      "gp": 28,
+      "mpg": 25.4,
+      "fgPct": 0.446,
+      "fgm": 2.6,
+      "fga": 5.9,
+      "ftPct": 0.75,
+      "ftm": 1.7,
+      "fta": 2.3,
+      "tpm": 1,
+      "pts": 8,
+      "treb": 2.9,
+      "ast": 1.9,
+      "stl": 0.9,
+      "blk": 0.4,
+      "valueTotal": -2.98
+    },
+    {
+      "rank": 233,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Corey Kispert",
       "pos": [
@@ -6033,24 +6007,24 @@
         "SF"
       ],
       "nbaTeam": "ATL",
-      "gp": 19,
-      "mpg": 15.3,
-      "fgPct": 0.477,
-      "fgm": 3.3,
-      "fga": 6.8,
-      "ftPct": 0.955,
+      "gp": 20,
+      "mpg": 16.1,
+      "fgPct": 0.476,
+      "fgm": 3.4,
+      "fga": 7.2,
+      "ftPct": 0.917,
       "ftm": 1.1,
       "fta": 1.2,
       "tpm": 1.8,
-      "pts": 9.4,
+      "pts": 9.7,
       "treb": 2.9,
-      "ast": 1.1,
+      "ast": 1.3,
       "stl": 0.2,
       "blk": 0.2,
-      "valueTotal": -2.69
+      "valueTotal": -2.98
     },
     {
-      "rank": 235,
+      "rank": 234,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Bryce McGowens",
@@ -6073,10 +6047,10 @@
       "ast": 1.1,
       "stl": 1,
       "blk": 0.2,
-      "valueTotal": -2.77
+      "valueTotal": -3.08
     },
     {
-      "rank": 236,
+      "rank": 235,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Jamison Battle",
@@ -6099,10 +6073,10 @@
       "ast": 0.5,
       "stl": 0.5,
       "blk": 0,
-      "valueTotal": -2.79
+      "valueTotal": -3.1
     },
     {
-      "rank": 237,
+      "rank": 236,
       "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Brandon Williams",
@@ -6124,10 +6098,10 @@
       "ast": 2.1,
       "stl": 0.6,
       "blk": 0.4,
-      "valueTotal": -2.81
+      "valueTotal": -3.12
     },
     {
-      "rank": 238,
+      "rank": 237,
       "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Cam Thomas",
@@ -6150,36 +6124,11 @@
       "ast": 3.1,
       "stl": 0.4,
       "blk": 0.1,
-      "valueTotal": -2.82
+      "valueTotal": -3.13
     },
     {
-      "rank": 239,
-      "rankMove": 6,
-      "rankMoveSigned": true,
-      "name": "Christian Anderson",
-      "pos": [
-        "PG"
-      ],
-      "nbaTeam": "CHA",
-      "gp": 24,
-      "mpg": 15.9,
-      "fgPct": 0.448,
-      "fgm": 2.7,
-      "fga": 6,
-      "ftPct": 1,
-      "ftm": 0.4,
-      "fta": 0.4,
-      "tpm": 1.6,
-      "pts": 7.4,
-      "treb": 1.8,
-      "ast": 2.2,
-      "stl": 0.5,
-      "blk": 0.3,
-      "valueTotal": -2.95
-    },
-    {
-      "rank": 240,
-      "rankMove": -2,
+      "rank": 238,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Kenrich Williams",
       "pos": [
@@ -6201,11 +6150,62 @@
       "ast": 1.6,
       "stl": 0.7,
       "blk": 0.3,
-      "valueTotal": -2.95
+      "valueTotal": -3.26
+    },
+    {
+      "rank": 239,
+      "rankMove": 5,
+      "rankMoveSigned": true,
+      "name": "Walter Clayton Jr.",
+      "pos": [
+        "PG",
+        "SG"
+      ],
+      "nbaTeam": "DAL",
+      "gp": 26,
+      "mpg": 16.5,
+      "fgPct": 0.448,
+      "fgm": 2.5,
+      "fga": 5.6,
+      "ftPct": 0.846,
+      "ftm": 1.3,
+      "fta": 1.5,
+      "tpm": 1.3,
+      "pts": 7.6,
+      "treb": 2.1,
+      "ast": 2.8,
+      "stl": 0.5,
+      "blk": 0.2,
+      "valueTotal": -3.28
+    },
+    {
+      "rank": 240,
+      "rankMove": null,
+      "rankMoveSigned": null,
+      "name": "Ryan Conwell",
+      "pos": [
+        "SG"
+      ],
+      "nbaTeam": "MIA",
+      "gp": 25,
+      "mpg": 20.1,
+      "fgPct": 0.411,
+      "fgm": 2.7,
+      "fga": 6.5,
+      "ftPct": 0.833,
+      "ftm": 1.4,
+      "fta": 1.7,
+      "tpm": 2,
+      "pts": 8.7,
+      "treb": 1.9,
+      "ast": 1.5,
+      "stl": 0.8,
+      "blk": 0.1,
+      "valueTotal": -3.31
     },
     {
       "rank": 241,
-      "rankMove": 10,
+      "rankMove": 9,
       "rankMoveSigned": true,
       "name": "Marcus Smart",
       "pos": [
@@ -6227,35 +6227,10 @@
       "ast": 3,
       "stl": 0.7,
       "blk": 0.5,
-      "valueTotal": -3
+      "valueTotal": -3.31
     },
     {
       "rank": 242,
-      "rankMove": -1,
-      "rankMoveSigned": true,
-      "name": "Ryan Conwell",
-      "pos": [
-        "SG"
-      ],
-      "nbaTeam": "MIA",
-      "gp": 25,
-      "mpg": 20.1,
-      "fgPct": 0.411,
-      "fgm": 2.7,
-      "fga": 6.5,
-      "ftPct": 0.833,
-      "ftm": 1.4,
-      "fta": 1.7,
-      "tpm": 2,
-      "pts": 8.7,
-      "treb": 1.9,
-      "ast": 1.5,
-      "stl": 0.8,
-      "blk": 0.1,
-      "valueTotal": -3
-    },
-    {
-      "rank": 243,
       "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Bobby Portis Jr.",
@@ -6278,12 +6253,37 @@
       "ast": 1.1,
       "stl": 0.6,
       "blk": 0.4,
-      "valueTotal": -3.08
+      "valueTotal": -3.39
+    },
+    {
+      "rank": 243,
+      "rankMove": 4,
+      "rankMoveSigned": true,
+      "name": "Jock Landale",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "ATL",
+      "gp": 14,
+      "mpg": 15.6,
+      "fgPct": 0.521,
+      "fgm": 2.7,
+      "fga": 5.2,
+      "ftPct": 0.652,
+      "ftm": 1.1,
+      "fta": 1.6,
+      "tpm": 0.8,
+      "pts": 7.3,
+      "treb": 4.6,
+      "ast": 1.6,
+      "stl": 0.4,
+      "blk": 0.5,
+      "valueTotal": -3.4
     },
     {
       "rank": 244,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rankMove": -1,
+      "rankMoveSigned": true,
       "name": "Trey Lyles",
       "pos": [
         "PF"
@@ -6303,12 +6303,37 @@
       "ast": 1.2,
       "stl": 0.5,
       "blk": 0.4,
-      "valueTotal": -3.11
+      "valueTotal": -3.42
     },
     {
       "rank": 245,
-      "rankMove": 2,
+      "rankMove": 8,
       "rankMoveSigned": true,
+      "name": "Scoot Henderson",
+      "pos": [
+        "PG"
+      ],
+      "nbaTeam": "POR",
+      "gp": 28,
+      "mpg": 25.1,
+      "fgPct": 0.383,
+      "fgm": 3.9,
+      "fga": 10.3,
+      "ftPct": 0.791,
+      "ftm": 2.4,
+      "fta": 3.1,
+      "tpm": 1.6,
+      "pts": 11.9,
+      "treb": 2.7,
+      "ast": 2.1,
+      "stl": 0.7,
+      "blk": 0.3,
+      "valueTotal": -3.43
+    },
+    {
+      "rank": 246,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Trendon Watford",
       "pos": [
         "PF"
@@ -6328,11 +6353,11 @@
       "ast": 1.2,
       "stl": 0.6,
       "blk": 0.4,
-      "valueTotal": -3.14
+      "valueTotal": -3.45
     },
     {
-      "rank": 246,
-      "rankMove": -6,
+      "rank": 247,
+      "rankMove": -8,
       "rankMoveSigned": true,
       "name": "Javonte Green",
       "pos": [
@@ -6354,11 +6379,11 @@
       "ast": 0.4,
       "stl": 1,
       "blk": 0.2,
-      "valueTotal": -3.14
+      "valueTotal": -3.45
     },
     {
-      "rank": 247,
-      "rankMove": -4,
+      "rank": 248,
+      "rankMove": -6,
       "rankMoveSigned": true,
       "name": "Kentavious Caldwell-Pope",
       "pos": [
@@ -6380,11 +6405,11 @@
       "ast": 1.5,
       "stl": 0.8,
       "blk": 0.3,
-      "valueTotal": -3.14
+      "valueTotal": -3.45
     },
     {
-      "rank": 248,
-      "rankMove": -2,
+      "rank": 249,
+      "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Yves Missi",
       "pos": [
@@ -6405,113 +6430,62 @@
       "ast": 1.2,
       "stl": 0.5,
       "blk": 1.1,
-      "valueTotal": -3.15
-    },
-    {
-      "rank": 249,
-      "rankMove": null,
-      "rankMoveSigned": null,
-      "name": "DeMar DeRozan",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "DEN",
-      "gp": 23,
-      "mpg": 21.8,
-      "fgPct": 0.43,
-      "fgm": 3.3,
-      "fga": 7.8,
-      "ftPct": 0.865,
-      "ftm": 3.6,
-      "fta": 4.2,
-      "tpm": 0.2,
-      "pts": 10.5,
-      "treb": 2.2,
-      "ast": 2.3,
-      "stl": 0.7,
-      "blk": 0.1,
-      "valueTotal": -3.21
+      "valueTotal": -3.46
     },
     {
       "rank": 250,
-      "rankMove": 3,
+      "rankMove": -1,
       "rankMoveSigned": true,
-      "name": "Walter Clayton Jr.",
+      "name": "Julian Strawther",
       "pos": [
-        "PG",
-        "SG"
+        "SG",
+        "SF"
       ],
-      "nbaTeam": "DAL",
-      "gp": 25,
-      "mpg": 16.4,
-      "fgPct": 0.446,
-      "fgm": 2.5,
-      "fga": 5.6,
-      "ftPct": 0.818,
-      "ftm": 1.1,
-      "fta": 1.3,
-      "tpm": 1.3,
-      "pts": 7.3,
-      "treb": 2.2,
-      "ast": 2.8,
-      "stl": 0.6,
-      "blk": 0.1,
-      "valueTotal": -3.24
+      "nbaTeam": "DEN",
+      "gp": 10,
+      "mpg": 17.5,
+      "fgPct": 0.436,
+      "fgm": 3.4,
+      "fga": 7.8,
+      "ftPct": 0.833,
+      "ftm": 1.5,
+      "fta": 1.8,
+      "tpm": 1.5,
+      "pts": 9.8,
+      "treb": 2.9,
+      "ast": 2.1,
+      "stl": 0.5,
+      "blk": 0,
+      "valueTotal": -3.52
     },
     {
       "rank": 251,
-      "rankMove": 8,
+      "rankMove": 3,
       "rankMoveSigned": true,
-      "name": "Scoot Henderson",
+      "name": "Christian Anderson",
       "pos": [
         "PG"
       ],
-      "nbaTeam": "POR",
-      "gp": 27,
-      "mpg": 25,
-      "fgPct": 0.377,
-      "fgm": 3.9,
-      "fga": 10.2,
-      "ftPct": 0.79,
-      "ftm": 2.4,
-      "fta": 3,
-      "tpm": 1.6,
-      "pts": 11.6,
-      "treb": 2.7,
-      "ast": 2.1,
-      "stl": 0.7,
-      "blk": 0.3,
-      "valueTotal": -3.3
+      "nbaTeam": "CHA",
+      "gp": 25,
+      "mpg": 15.9,
+      "fgPct": 0.449,
+      "fgm": 2.6,
+      "fga": 5.9,
+      "ftPct": 1,
+      "ftm": 0.4,
+      "fta": 0.4,
+      "tpm": 1.5,
+      "pts": 7.2,
+      "treb": 1.8,
+      "ast": 2.2,
+      "stl": 0.5,
+      "blk": 0.2,
+      "valueTotal": -3.6
     },
     {
       "rank": 252,
-      "rankMove": -2,
-      "rankMoveSigned": true,
-      "name": "Santi Aldama",
-      "pos": [
-        "PF"
-      ],
-      "nbaTeam": "DAL",
-      "gp": 17,
-      "mpg": 16,
-      "fgPct": 0.528,
-      "fgm": 2.8,
-      "fga": 5.2,
-      "ftPct": 0.8,
-      "ftm": 0.9,
-      "fta": 1.2,
-      "tpm": 0.9,
-      "pts": 7.4,
-      "treb": 3.3,
-      "ast": 1.1,
-      "stl": 0.5,
-      "blk": 0.2,
-      "valueTotal": -3.3
-    },
-    {
-      "rank": 253,
-      "rankMove": -5,
+      "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Al Horford",
       "pos": [
@@ -6533,35 +6507,36 @@
       "ast": 2,
       "stl": 0.3,
       "blk": 1,
-      "valueTotal": -3.3
+      "valueTotal": -3.62
+    },
+    {
+      "rank": 253,
+      "rankMove": -1,
+      "rankMoveSigned": true,
+      "name": "DeMar DeRozan",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "DEN",
+      "gp": 24,
+      "mpg": 21.5,
+      "fgPct": 0.424,
+      "fgm": 3.3,
+      "fga": 7.7,
+      "ftPct": 0.867,
+      "ftm": 3.5,
+      "fta": 4.1,
+      "tpm": 0.2,
+      "pts": 10.2,
+      "treb": 2.3,
+      "ast": 2.2,
+      "stl": 0.7,
+      "blk": 0.1,
+      "valueTotal": -3.65
     },
     {
       "rank": 254,
-      "rankMove": null,
-      "rankMoveSigned": null,
-      "name": "Jock Landale",
-      "pos": [
-        "C"
-      ],
-      "nbaTeam": "ATL",
-      "gp": 13,
-      "mpg": 15.1,
-      "fgPct": 0.507,
-      "fgm": 2.6,
-      "fga": 5.2,
-      "ftPct": 0.636,
-      "ftm": 1.1,
-      "fta": 1.7,
-      "tpm": 0.9,
-      "pts": 7.2,
-      "treb": 4.6,
-      "ast": 1.4,
-      "stl": 0.4,
-      "blk": 0.5,
-      "valueTotal": -3.4
-    },
-    {
-      "rank": 255,
       "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Trevon Brazile",
@@ -6583,12 +6558,12 @@
       "ast": 0.3,
       "stl": 0.4,
       "blk": 0.6,
-      "valueTotal": -3.44
+      "valueTotal": -3.75
     },
     {
-      "rank": 256,
-      "rankMove": -1,
-      "rankMoveSigned": true,
+      "rank": 255,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Keldon Johnson",
       "pos": [
         "SF",
@@ -6609,11 +6584,11 @@
       "ast": 2.2,
       "stl": 0.7,
       "blk": 0,
-      "valueTotal": -3.44
+      "valueTotal": -3.75
     },
     {
-      "rank": 257,
-      "rankMove": -1,
+      "rank": 256,
+      "rankMove": 1,
       "rankMoveSigned": true,
       "name": "Max Strus",
       "pos": [
@@ -6635,12 +6610,37 @@
       "ast": 2.8,
       "stl": 0.7,
       "blk": 0,
-      "valueTotal": -3.48
+      "valueTotal": -3.79
+    },
+    {
+      "rank": 257,
+      "rankMove": -1,
+      "rankMoveSigned": true,
+      "name": "Santi Aldama",
+      "pos": [
+        "PF"
+      ],
+      "nbaTeam": "DAL",
+      "gp": 18,
+      "mpg": 16.5,
+      "fgPct": 0.505,
+      "fgm": 2.8,
+      "fga": 5.5,
+      "ftPct": 0.8,
+      "ftm": 0.9,
+      "fta": 1.1,
+      "tpm": 0.9,
+      "pts": 7.4,
+      "treb": 3.6,
+      "ast": 1.3,
+      "stl": 0.4,
+      "blk": 0.2,
+      "valueTotal": -3.8
     },
     {
       "rank": 258,
-      "rankMove": -1,
-      "rankMoveSigned": true,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Taylor Hendricks",
       "pos": [
         "PF",
@@ -6661,7 +6661,7 @@
       "ast": 0.8,
       "stl": 0.5,
       "blk": 0.4,
-      "valueTotal": -3.57
+      "valueTotal": -3.88
     },
     {
       "rank": 259,
@@ -6687,11 +6687,11 @@
       "ast": 2,
       "stl": 0.5,
       "blk": 0.3,
-      "valueTotal": -3.58
+      "valueTotal": -3.89
     },
     {
       "rank": 260,
-      "rankMove": -2,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Kris Murray",
       "pos": [
@@ -6713,7 +6713,7 @@
       "ast": 1.4,
       "stl": 1,
       "blk": 0.5,
-      "valueTotal": -3.63
+      "valueTotal": -3.94
     },
     {
       "rank": 261,
@@ -6738,7 +6738,7 @@
       "ast": 3,
       "stl": 0.7,
       "blk": 0.7,
-      "valueTotal": -3.65
+      "valueTotal": -3.96
     },
     {
       "rank": 262,
@@ -6764,7 +6764,7 @@
       "ast": 1.6,
       "stl": 0.3,
       "blk": 0.3,
-      "valueTotal": -3.7
+      "valueTotal": -4.02
     },
     {
       "rank": 263,
@@ -6790,37 +6790,62 @@
       "ast": 1.1,
       "stl": 0.8,
       "blk": 0.2,
-      "valueTotal": -3.72
+      "valueTotal": -4.03
     },
     {
       "rank": 264,
-      "rankMove": 16,
+      "rankMove": 6,
       "rankMoveSigned": true,
-      "name": "Dennis Schröder",
+      "name": "Morez Johnson Jr.",
+      "pos": [
+        "PF"
+      ],
+      "nbaTeam": "DAL",
+      "gp": 26,
+      "mpg": 18.7,
+      "fgPct": 0.437,
+      "fgm": 2.7,
+      "fga": 6.2,
+      "ftPct": 0.756,
+      "ftm": 1.2,
+      "fta": 1.6,
+      "tpm": 0.2,
+      "pts": 6.8,
+      "treb": 4.9,
+      "ast": 1.6,
+      "stl": 0.7,
+      "blk": 0.3,
+      "valueTotal": -4.07
+    },
+    {
+      "rank": 265,
+      "rankMove": 8,
+      "rankMoveSigned": true,
+      "name": "Collin Sexton",
       "pos": [
         "PG",
         "SG"
       ],
-      "nbaTeam": "CHA",
-      "gp": 15,
-      "mpg": 25,
-      "fgPct": 0.353,
-      "fgm": 2.7,
-      "fga": 7.7,
-      "ftPct": 0.842,
-      "ftm": 2.1,
-      "fta": 2.5,
-      "tpm": 0.8,
-      "pts": 8.4,
-      "treb": 2.7,
-      "ast": 4,
+      "nbaTeam": "LAL",
+      "gp": 27,
+      "mpg": 17.6,
+      "fgPct": 0.445,
+      "fgm": 3.6,
+      "fga": 8.1,
+      "ftPct": 0.743,
+      "ftm": 1.9,
+      "fta": 2.6,
+      "tpm": 0.9,
+      "pts": 10.1,
+      "treb": 1.9,
+      "ast": 2.3,
       "stl": 0.6,
-      "blk": 0.1,
-      "valueTotal": -3.76
+      "blk": 0.3,
+      "valueTotal": -4.08
     },
     {
-      "rank": 265,
-      "rankMove": -5,
+      "rank": 266,
+      "rankMove": -6,
       "rankMoveSigned": true,
       "name": "Allen Graves",
       "pos": [
@@ -6841,11 +6866,11 @@
       "ast": 0.7,
       "stl": 0.8,
       "blk": 0.3,
-      "valueTotal": -3.77
+      "valueTotal": -4.08
     },
     {
-      "rank": 266,
-      "rankMove": -2,
+      "rank": 267,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Ron Holland II",
       "pos": [
@@ -6867,12 +6892,12 @@
       "ast": 1.8,
       "stl": 0.7,
       "blk": 0.5,
-      "valueTotal": -3.81
+      "valueTotal": -4.12
     },
     {
-      "rank": 267,
-      "rankMove": 1,
-      "rankMoveSigned": true,
+      "rank": 268,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Mario Hezonja",
       "pos": [
         "SF",
@@ -6893,37 +6918,11 @@
       "ast": 1.5,
       "stl": 0.4,
       "blk": 0.1,
-      "valueTotal": -3.82
-    },
-    {
-      "rank": 268,
-      "rankMove": -3,
-      "rankMoveSigned": true,
-      "name": "Grant Williams",
-      "pos": [
-        "PF",
-        "C"
-      ],
-      "nbaTeam": "CHA",
-      "gp": 13,
-      "mpg": 21.3,
-      "fgPct": 0.425,
-      "fgm": 2.8,
-      "fga": 6.7,
-      "ftPct": 0.444,
-      "ftm": 0.3,
-      "fta": 0.7,
-      "tpm": 1.8,
-      "pts": 7.8,
-      "treb": 2.7,
-      "ast": 0.8,
-      "stl": 0.5,
-      "blk": 0.6,
-      "valueTotal": -3.82
+      "valueTotal": -4.13
     },
     {
       "rank": 269,
-      "rankMove": 9,
+      "rankMove": 10,
       "rankMoveSigned": true,
       "name": "Malik Monk",
       "pos": [
@@ -6945,11 +6944,63 @@
       "ast": 3.1,
       "stl": 0.5,
       "blk": 0.1,
-      "valueTotal": -3.83
+      "valueTotal": -4.15
     },
     {
       "rank": 270,
       "rankMove": -4,
+      "rankMoveSigned": true,
+      "name": "Grant Williams",
+      "pos": [
+        "PF",
+        "C"
+      ],
+      "nbaTeam": "CHA",
+      "gp": 14,
+      "mpg": 20.7,
+      "fgPct": 0.429,
+      "fgm": 2.8,
+      "fga": 6.5,
+      "ftPct": 0.444,
+      "ftm": 0.3,
+      "fta": 0.6,
+      "tpm": 1.7,
+      "pts": 7.6,
+      "treb": 2.6,
+      "ast": 0.8,
+      "stl": 0.5,
+      "blk": 0.6,
+      "valueTotal": -4.15
+    },
+    {
+      "rank": 271,
+      "rankMove": 14,
+      "rankMoveSigned": true,
+      "name": "Dennis Schröder",
+      "pos": [
+        "PG",
+        "SG"
+      ],
+      "nbaTeam": "CHA",
+      "gp": 16,
+      "mpg": 24.4,
+      "fgPct": 0.339,
+      "fgm": 2.6,
+      "fga": 7.6,
+      "ftPct": 0.85,
+      "ftm": 2.1,
+      "fta": 2.5,
+      "tpm": 0.8,
+      "pts": 8,
+      "treb": 2.5,
+      "ast": 4,
+      "stl": 0.7,
+      "blk": 0.1,
+      "valueTotal": -4.16
+    },
+    {
+      "rank": 272,
+      "rankMove": -7,
       "rankMoveSigned": true,
       "name": "Grant Nelson",
       "pos": [],
@@ -6968,11 +7019,11 @@
       "ast": 2.3,
       "stl": 0.4,
       "blk": 0.8,
-      "valueTotal": -3.85
+      "valueTotal": -4.16
     },
     {
-      "rank": 271,
-      "rankMove": -1,
+      "rank": 273,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Mitchell Robinson",
       "pos": [
@@ -6993,12 +7044,12 @@
       "ast": 0.7,
       "stl": 0.7,
       "blk": 1,
-      "valueTotal": -3.86
+      "valueTotal": -4.17
     },
     {
-      "rank": 272,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 274,
+      "rankMove": -2,
+      "rankMoveSigned": true,
       "name": "Kobe Sanders",
       "pos": [
         "SG",
@@ -7019,10 +7070,10 @@
       "ast": 1.7,
       "stl": 0.7,
       "blk": 0.1,
-      "valueTotal": -3.88
+      "valueTotal": -4.19
     },
     {
-      "rank": 273,
+      "rank": 275,
       "rankMove": 1,
       "rankMoveSigned": true,
       "name": "Andre Drummond",
@@ -7044,36 +7095,10 @@
       "ast": 0.9,
       "stl": 0.3,
       "blk": 0.7,
-      "valueTotal": -3.95
+      "valueTotal": -4.26
     },
     {
-      "rank": 274,
-      "rankMove": 7,
-      "rankMoveSigned": true,
-      "name": "Collin Sexton",
-      "pos": [
-        "PG",
-        "SG"
-      ],
-      "nbaTeam": "LAL",
-      "gp": 26,
-      "mpg": 17.4,
-      "fgPct": 0.445,
-      "fgm": 3.6,
-      "fga": 8,
-      "ftPct": 0.727,
-      "ftm": 1.8,
-      "fta": 2.5,
-      "tpm": 0.9,
-      "pts": 9.9,
-      "treb": 1.9,
-      "ast": 2.2,
-      "stl": 0.6,
-      "blk": 0.3,
-      "valueTotal": -3.96
-    },
-    {
-      "rank": 275,
+      "rank": 276,
       "rankMove": 1,
       "rankMoveSigned": true,
       "name": "Karlo Matkovic",
@@ -7096,11 +7121,11 @@
       "ast": 0.8,
       "stl": 0.5,
       "blk": 0.5,
-      "valueTotal": -3.96
+      "valueTotal": -4.28
     },
     {
-      "rank": 276,
-      "rankMove": -7,
+      "rank": 277,
+      "rankMove": -8,
       "rankMoveSigned": true,
       "name": "Miles McBride",
       "pos": [
@@ -7122,10 +7147,10 @@
       "ast": 1,
       "stl": 0.7,
       "blk": 0.3,
-      "valueTotal": -4
+      "valueTotal": -4.31
     },
     {
-      "rank": 277,
+      "rank": 278,
       "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Norchad Omier",
@@ -7145,33 +7170,7 @@
       "ast": 1.2,
       "stl": 0.5,
       "blk": 0.2,
-      "valueTotal": -4.03
-    },
-    {
-      "rank": 278,
-      "rankMove": -7,
-      "rankMoveSigned": true,
-      "name": "Tidjane Salaün",
-      "pos": [
-        "PF",
-        "C"
-      ],
-      "nbaTeam": "CHA",
-      "gp": 22,
-      "mpg": 13.2,
-      "fgPct": 0.494,
-      "fgm": 1.8,
-      "fga": 3.7,
-      "ftPct": 0.722,
-      "ftm": 0.6,
-      "fta": 0.8,
-      "tpm": 1.2,
-      "pts": 5.4,
-      "treb": 3.1,
-      "ast": 0.3,
-      "stl": 0.5,
-      "blk": 0.4,
-      "valueTotal": -4.05
+      "valueTotal": -4.34
     },
     {
       "rank": 279,
@@ -7196,11 +7195,11 @@
       "ast": 0.9,
       "stl": 0.4,
       "blk": 0.4,
-      "valueTotal": -4.09
+      "valueTotal": -4.41
     },
     {
       "rank": 280,
-      "rankMove": 7,
+      "rankMove": 8,
       "rankMoveSigned": true,
       "name": "Scotty Pippen Jr.",
       "pos": [
@@ -7221,11 +7220,11 @@
       "ast": 2,
       "stl": 0.8,
       "blk": 0.1,
-      "valueTotal": -4.12
+      "valueTotal": -4.43
     },
     {
       "rank": 281,
-      "rankMove": -4,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Anfernee Simons",
       "pos": [
@@ -7247,10 +7246,62 @@
       "ast": 1.1,
       "stl": 0.4,
       "blk": 0.1,
-      "valueTotal": -4.16
+      "valueTotal": -4.47
     },
     {
       "rank": 282,
+      "rankMove": null,
+      "rankMoveSigned": null,
+      "name": "Leonard Miller",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "CHI",
+      "gp": 16,
+      "mpg": 13.5,
+      "fgPct": 0.456,
+      "fgm": 2.3,
+      "fga": 4.9,
+      "ftPct": 0.778,
+      "ftm": 0.9,
+      "fta": 1.1,
+      "tpm": 0.4,
+      "pts": 5.8,
+      "treb": 3.2,
+      "ast": 1.1,
+      "stl": 0.4,
+      "blk": 0.6,
+      "valueTotal": -4.47
+    },
+    {
+      "rank": 283,
+      "rankMove": -3,
+      "rankMoveSigned": true,
+      "name": "Tidjane Salaün",
+      "pos": [
+        "PF",
+        "C"
+      ],
+      "nbaTeam": "CHA",
+      "gp": 23,
+      "mpg": 13.1,
+      "fgPct": 0.506,
+      "fgm": 1.8,
+      "fga": 3.6,
+      "ftPct": 0.722,
+      "ftm": 0.6,
+      "fta": 0.8,
+      "tpm": 1.2,
+      "pts": 5.4,
+      "treb": 3,
+      "ast": 0.3,
+      "stl": 0.5,
+      "blk": 0.3,
+      "valueTotal": -4.52
+    },
+    {
+      "rank": 284,
       "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Clint Capela",
@@ -7272,10 +7323,10 @@
       "ast": 1.1,
       "stl": 0.5,
       "blk": 0.7,
-      "valueTotal": -4.21
+      "valueTotal": -4.52
     },
     {
-      "rank": 283,
+      "rank": 285,
       "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Cormac Ryan",
@@ -7295,10 +7346,10 @@
       "ast": 0.5,
       "stl": 0.5,
       "blk": 0,
-      "valueTotal": -4.22
+      "valueTotal": -4.53
     },
     {
-      "rank": 284,
+      "rank": 286,
       "rankMove": 5,
       "rankMoveSigned": true,
       "name": "Herbert Jones",
@@ -7321,11 +7372,11 @@
       "ast": 1.5,
       "stl": 1.3,
       "blk": 0.3,
-      "valueTotal": -4.27
+      "valueTotal": -4.58
     },
     {
-      "rank": 285,
-      "rankMove": -3,
+      "rank": 287,
+      "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Jay Huff",
       "pos": [
@@ -7346,11 +7397,11 @@
       "ast": 0.6,
       "stl": 0.1,
       "blk": 0.5,
-      "valueTotal": -4.28
+      "valueTotal": -4.59
     },
     {
-      "rank": 286,
-      "rankMove": -3,
+      "rank": 288,
+      "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Jaylin Sellers",
       "pos": [],
@@ -7369,10 +7420,10 @@
       "ast": 1.9,
       "stl": 0.8,
       "blk": 0.1,
-      "valueTotal": -4.3
+      "valueTotal": -4.61
     },
     {
-      "rank": 287,
+      "rank": 289,
       "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Adem Bona",
@@ -7394,63 +7445,12 @@
       "ast": 0.7,
       "stl": 0.4,
       "blk": 0.9,
-      "valueTotal": -4.33
-    },
-    {
-      "rank": 288,
-      "rankMove": -2,
-      "rankMoveSigned": true,
-      "name": "Max Christie",
-      "pos": [
-        "SG",
-        "SF"
-      ],
-      "nbaTeam": "DAL",
-      "gp": 23,
-      "mpg": 16.2,
-      "fgPct": 0.398,
-      "fgm": 2,
-      "fga": 5.1,
-      "ftPct": 1,
-      "ftm": 0.5,
-      "fta": 0.5,
-      "tpm": 1.3,
-      "pts": 5.9,
-      "treb": 2.3,
-      "ast": 0.8,
-      "stl": 0.4,
-      "blk": 0.4,
-      "valueTotal": -4.36
-    },
-    {
-      "rank": 289,
-      "rankMove": 2,
-      "rankMoveSigned": true,
-      "name": "Morez Johnson Jr.",
-      "pos": [
-        "PF"
-      ],
-      "nbaTeam": "DAL",
-      "gp": 25,
-      "mpg": 18,
-      "fgPct": 0.427,
-      "fgm": 2.6,
-      "fga": 6,
-      "ftPct": 0.744,
-      "ftm": 1.2,
-      "fta": 1.6,
-      "tpm": 0.2,
-      "pts": 6.5,
-      "treb": 4.8,
-      "ast": 1.4,
-      "stl": 0.7,
-      "blk": 0.2,
-      "valueTotal": -4.37
+      "valueTotal": -4.64
     },
     {
       "rank": 290,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rankMove": 2,
+      "rankMoveSigned": true,
       "name": "Nikola Jovic",
       "pos": [
         "PF",
@@ -7471,11 +7471,37 @@
       "ast": 2.1,
       "stl": 0.3,
       "blk": 0.4,
-      "valueTotal": -4.44
+      "valueTotal": -4.76
     },
     {
       "rank": 291,
-      "rankMove": 9,
+      "rankMove": 2,
+      "rankMoveSigned": true,
+      "name": "Max Christie",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "nbaTeam": "DAL",
+      "gp": 24,
+      "mpg": 16,
+      "fgPct": 0.403,
+      "fgm": 2,
+      "fga": 5,
+      "ftPct": 0.929,
+      "ftm": 0.5,
+      "fta": 0.6,
+      "tpm": 1.3,
+      "pts": 5.8,
+      "treb": 2.3,
+      "ast": 0.8,
+      "stl": 0.4,
+      "blk": 0.4,
+      "valueTotal": -4.77
+    },
+    {
+      "rank": 292,
+      "rankMove": 10,
       "rankMoveSigned": true,
       "name": "Jaylon Tyson",
       "pos": [
@@ -7498,10 +7524,10 @@
       "ast": 2,
       "stl": 0.6,
       "blk": 0.3,
-      "valueTotal": -4.49
+      "valueTotal": -4.8
     },
     {
-      "rank": 292,
+      "rank": 293,
       "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Luke Kornet",
@@ -7523,10 +7549,36 @@
       "ast": 1.2,
       "stl": 0.2,
       "blk": 0.5,
-      "valueTotal": -4.52
+      "valueTotal": -4.84
     },
     {
-      "rank": 293,
+      "rank": 294,
+      "rankMove": -4,
+      "rankMoveSigned": true,
+      "name": "Marvin Bagley III",
+      "pos": [
+        "PF",
+        "C"
+      ],
+      "nbaTeam": "DEN",
+      "gp": 26,
+      "mpg": 12.7,
+      "fgPct": 0.557,
+      "fgm": 2.5,
+      "fga": 4.4,
+      "ftPct": 0.687,
+      "ftm": 0.8,
+      "fta": 1.2,
+      "tpm": 0.3,
+      "pts": 6.1,
+      "treb": 3.5,
+      "ast": 0.4,
+      "stl": 0.3,
+      "blk": 0.5,
+      "valueTotal": -4.84
+    },
+    {
+      "rank": 295,
       "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Gary Payton II",
@@ -7549,11 +7601,11 @@
       "ast": 0.9,
       "stl": 0.8,
       "blk": 0.1,
-      "valueTotal": -4.55
+      "valueTotal": -4.86
     },
     {
-      "rank": 294,
-      "rankMove": 8,
+      "rank": 296,
+      "rankMove": 7,
       "rankMoveSigned": true,
       "name": "Rudy Gobert",
       "pos": [
@@ -7574,10 +7626,10 @@
       "ast": 2,
       "stl": 0.7,
       "blk": 1.1,
-      "valueTotal": -4.61
+      "valueTotal": -4.92
     },
     {
-      "rank": 295,
+      "rank": 297,
       "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Baba Miller",
@@ -7599,10 +7651,10 @@
       "ast": 0.9,
       "stl": 0.4,
       "blk": 0.7,
-      "valueTotal": -4.62
+      "valueTotal": -4.93
     },
     {
-      "rank": 296,
+      "rank": 298,
       "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Jordan Walsh",
@@ -7625,10 +7677,10 @@
       "ast": 0.4,
       "stl": 0.6,
       "blk": 0.1,
-      "valueTotal": -4.67
+      "valueTotal": -4.98
     },
     {
-      "rank": 297,
+      "rank": 299,
       "rankMove": -5,
       "rankMoveSigned": true,
       "name": "Ryan Dunn",
@@ -7651,10 +7703,10 @@
       "ast": 1.1,
       "stl": 0.5,
       "blk": 0.4,
-      "valueTotal": -4.67
+      "valueTotal": -4.99
     },
     {
-      "rank": 298,
+      "rank": 300,
       "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Luke Kennard",
@@ -7677,10 +7729,10 @@
       "ast": 1.5,
       "stl": 0.3,
       "blk": 0,
-      "valueTotal": -4.69
+      "valueTotal": -5
     },
     {
-      "rank": 299,
+      "rank": 301,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Gradey Dick",
@@ -7703,10 +7755,10 @@
       "ast": 0.6,
       "stl": 0.5,
       "blk": 0.1,
-      "valueTotal": -4.7
+      "valueTotal": -5.01
     },
     {
-      "rank": 300,
+      "rank": 302,
       "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Braden Smith",
@@ -7728,10 +7780,10 @@
       "ast": 3,
       "stl": 0.8,
       "blk": 0.2,
-      "valueTotal": -4.72
+      "valueTotal": -5.03
     },
     {
-      "rank": 301,
+      "rank": 303,
       "rankMove": -5,
       "rankMoveSigned": true,
       "name": "AJ Green",
@@ -7755,10 +7807,10 @@
       "ast": 1.3,
       "stl": 0.1,
       "blk": 0.1,
-      "valueTotal": -4.72
+      "valueTotal": -5.04
     },
     {
-      "rank": 302,
+      "rank": 304,
       "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Keon Ellis",
@@ -7781,10 +7833,10 @@
       "ast": 1.6,
       "stl": 0.8,
       "blk": 0.5,
-      "valueTotal": -4.74
+      "valueTotal": -5.05
     },
     {
-      "rank": 303,
+      "rank": 305,
       "rankMove": 1,
       "rankMoveSigned": true,
       "name": "Tyler Kolek",
@@ -7807,38 +7859,12 @@
       "ast": 3.7,
       "stl": 0.4,
       "blk": 0.1,
-      "valueTotal": -4.81
+      "valueTotal": -5.13
     },
     {
-      "rank": 304,
-      "rankMove": -3,
+      "rank": 306,
+      "rankMove": 1,
       "rankMoveSigned": true,
-      "name": "Marvin Bagley III",
-      "pos": [
-        "PF",
-        "C"
-      ],
-      "nbaTeam": "DEN",
-      "gp": 25,
-      "mpg": 12.7,
-      "fgPct": 0.55,
-      "fgm": 2.4,
-      "fga": 4.4,
-      "ftPct": 0.688,
-      "ftm": 0.9,
-      "fta": 1.3,
-      "tpm": 0.3,
-      "pts": 6.1,
-      "treb": 3.5,
-      "ast": 0.4,
-      "stl": 0.3,
-      "blk": 0.4,
-      "valueTotal": -4.83
-    },
-    {
-      "rank": 305,
-      "rankMove": null,
-      "rankMoveSigned": null,
       "name": "Tyrese Proctor",
       "pos": [
         "PG",
@@ -7859,11 +7885,11 @@
       "ast": 2,
       "stl": 0.3,
       "blk": 0.1,
-      "valueTotal": -4.84
+      "valueTotal": -5.15
     },
     {
-      "rank": 306,
-      "rankMove": 1,
+      "rank": 307,
+      "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Emanuel Sharp",
       "pos": [
@@ -7884,10 +7910,36 @@
       "ast": 0.8,
       "stl": 0.8,
       "blk": 0.2,
-      "valueTotal": -4.87
+      "valueTotal": -5.18
     },
     {
-      "rank": 307,
+      "rank": 308,
+      "rankMove": -4,
+      "rankMoveSigned": true,
+      "name": "Jordan Hawkins",
+      "pos": [
+        "SG",
+        "SF"
+      ],
+      "nbaTeam": "CHI",
+      "gp": 17,
+      "mpg": 14.2,
+      "fgPct": 0.424,
+      "fgm": 2.5,
+      "fga": 5.8,
+      "ftPct": 0.9,
+      "ftm": 0.5,
+      "fta": 0.6,
+      "tpm": 1.2,
+      "pts": 6.6,
+      "treb": 1.3,
+      "ast": 1.1,
+      "stl": 0.5,
+      "blk": 0.2,
+      "valueTotal": -5.18
+    },
+    {
+      "rank": 309,
       "rankMove": 1,
       "rankMoveSigned": true,
       "name": "Ousmane Dieng",
@@ -7910,11 +7962,11 @@
       "ast": 2.7,
       "stl": 0.4,
       "blk": 0.3,
-      "valueTotal": -4.87
+      "valueTotal": -5.18
     },
     {
-      "rank": 308,
-      "rankMove": 4,
+      "rank": 310,
+      "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Svi Mykhailiuk",
       "pos": [
@@ -7936,36 +7988,11 @@
       "ast": 1.6,
       "stl": 0.5,
       "blk": 0,
-      "valueTotal": -4.88
+      "valueTotal": -5.19
     },
     {
-      "rank": 309,
-      "rankMove": 1,
-      "rankMoveSigned": true,
-      "name": "Zuby Ejiofor",
-      "pos": [
-        "PF"
-      ],
-      "nbaTeam": "ATL",
-      "gp": 20,
-      "mpg": 14.9,
-      "fgPct": 0.481,
-      "fgm": 2,
-      "fga": 4.1,
-      "ftPct": 0.621,
-      "ftm": 0.9,
-      "fta": 1.5,
-      "tpm": 0.6,
-      "pts": 5.4,
-      "treb": 3.7,
-      "ast": 1.2,
-      "stl": 0.4,
-      "blk": 0.4,
-      "valueTotal": -4.9
-    },
-    {
-      "rank": 310,
-      "rankMove": 3,
+      "rank": 311,
+      "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Craig Porter Jr.",
       "pos": [
@@ -7987,11 +8014,11 @@
       "ast": 1.7,
       "stl": 0.5,
       "blk": 0.4,
-      "valueTotal": -4.97
+      "valueTotal": -5.28
     },
     {
-      "rank": 311,
-      "rankMove": -5,
+      "rank": 312,
+      "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Trayce Jackson-Davis",
       "pos": [
@@ -8012,11 +8039,11 @@
       "ast": 0.5,
       "stl": 0.7,
       "blk": 0.5,
-      "valueTotal": -4.99
+      "valueTotal": -5.3
     },
     {
-      "rank": 312,
-      "rankMove": -3,
+      "rank": 313,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Thomas Bryant",
       "pos": [
@@ -8037,62 +8064,11 @@
       "ast": 0.5,
       "stl": 0.3,
       "blk": 0.3,
-      "valueTotal": -4.99
-    },
-    {
-      "rank": 313,
-      "rankMove": 1,
-      "rankMoveSigned": true,
-      "name": "RayJ Dennis",
-      "pos": [
-        "PG"
-      ],
-      "nbaTeam": "ATL",
-      "gp": 6,
-      "mpg": 7.9,
-      "fgPct": 0.409,
-      "fgm": 1.5,
-      "fga": 3.7,
-      "ftPct": 1,
-      "ftm": 0.8,
-      "fta": 0.8,
-      "tpm": 0.3,
-      "pts": 4.2,
-      "treb": 1.8,
-      "ast": 2,
-      "stl": 0.5,
-      "blk": 0.2,
-      "valueTotal": -5
+      "valueTotal": -5.3
     },
     {
       "rank": 314,
-      "rankMove": -3,
-      "rankMoveSigned": true,
-      "name": "Jordan Hawkins",
-      "pos": [
-        "SG",
-        "SF"
-      ],
-      "nbaTeam": "CHI",
-      "gp": 16,
-      "mpg": 14.5,
-      "fgPct": 0.417,
-      "fgm": 2.5,
-      "fga": 6,
-      "ftPct": 0.9,
-      "ftm": 0.6,
-      "fta": 0.6,
-      "tpm": 1.3,
-      "pts": 6.8,
-      "treb": 1.4,
-      "ast": 1.1,
-      "stl": 0.4,
-      "blk": 0.2,
-      "valueTotal": -5.01
-    },
-    {
-      "rank": 315,
-      "rankMove": 6,
+      "rankMove": 5,
       "rankMoveSigned": true,
       "name": "GG Jackson",
       "pos": [
@@ -8115,10 +8091,10 @@
       "ast": 1,
       "stl": 0.4,
       "blk": 0.4,
-      "valueTotal": -5.11
+      "valueTotal": -5.42
     },
     {
-      "rank": 316,
+      "rank": 315,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Steven Adams",
@@ -8140,36 +8116,10 @@
       "ast": 1,
       "stl": 0.4,
       "blk": 0.3,
-      "valueTotal": -5.12
+      "valueTotal": -5.43
     },
     {
-      "rank": 317,
-      "rankMove": null,
-      "rankMoveSigned": null,
-      "name": "Leonard Miller",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "CHI",
-      "gp": 15,
-      "mpg": 13.1,
-      "fgPct": 0.42,
-      "fgm": 1.9,
-      "fga": 4.6,
-      "ftPct": 0.778,
-      "ftm": 0.9,
-      "fta": 1.2,
-      "tpm": 0.4,
-      "pts": 5.2,
-      "treb": 3.1,
-      "ast": 1,
-      "stl": 0.3,
-      "blk": 0.5,
-      "valueTotal": -5.14
-    },
-    {
-      "rank": 318,
+      "rank": 316,
       "rankMove": 4,
       "rankMoveSigned": true,
       "name": "Nate Ament",
@@ -8191,11 +8141,11 @@
       "ast": 0.6,
       "stl": 0.4,
       "blk": 0.2,
-      "valueTotal": -5.18
+      "valueTotal": -5.49
     },
     {
-      "rank": 319,
-      "rankMove": -4,
+      "rank": 317,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Jevon Carter",
       "pos": [
@@ -8217,10 +8167,10 @@
       "ast": 1.6,
       "stl": 0.6,
       "blk": 0.1,
-      "valueTotal": -5.2
+      "valueTotal": -5.51
     },
     {
-      "rank": 320,
+      "rank": 318,
       "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Larry Nance Jr.",
@@ -8243,10 +8193,10 @@
       "ast": 0.6,
       "stl": 0.5,
       "blk": 0.2,
-      "valueTotal": -5.22
+      "valueTotal": -5.53
     },
     {
-      "rank": 321,
+      "rank": 319,
       "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Royce O'Neale",
@@ -8269,10 +8219,10 @@
       "ast": 0.7,
       "stl": 0.5,
       "blk": 0.1,
-      "valueTotal": -5.24
+      "valueTotal": -5.55
     },
     {
-      "rank": 322,
+      "rank": 320,
       "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Jordan McLaughlin",
@@ -8295,12 +8245,12 @@
       "ast": 1.5,
       "stl": 0.9,
       "blk": 0.1,
-      "valueTotal": -5.26
+      "valueTotal": -5.57
     },
     {
-      "rank": 323,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 321,
+      "rankMove": 1,
+      "rankMoveSigned": true,
       "name": "Jonathan Mogbo",
       "pos": [
         "PF",
@@ -8321,12 +8271,12 @@
       "ast": 0.8,
       "stl": 0.8,
       "blk": 0.4,
-      "valueTotal": -5.36
+      "valueTotal": -5.67
     },
     {
-      "rank": 324,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 322,
+      "rankMove": 1,
+      "rankMoveSigned": true,
       "name": "Jase Richardson",
       "pos": [
         "PG",
@@ -8347,12 +8297,37 @@
       "ast": 1.7,
       "stl": 0.7,
       "blk": 0.4,
-      "valueTotal": -5.36
+      "valueTotal": -5.67
     },
     {
-      "rank": 325,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 323,
+      "rankMove": -2,
+      "rankMoveSigned": true,
+      "name": "Nikola Vucevic",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "ORL",
+      "gp": 24,
+      "mpg": 14.1,
+      "fgPct": 0.364,
+      "fgm": 1.6,
+      "fga": 4.5,
+      "ftPct": 0.923,
+      "ftm": 0.5,
+      "fta": 0.5,
+      "tpm": 0.5,
+      "pts": 4.3,
+      "treb": 4.2,
+      "ast": 1.4,
+      "stl": 0.2,
+      "blk": 0.3,
+      "valueTotal": -5.67
+    },
+    {
+      "rank": 324,
+      "rankMove": 1,
+      "rankMoveSigned": true,
       "name": "James Wiseman",
       "pos": [
         "C"
@@ -8372,11 +8347,36 @@
       "ast": 0.4,
       "stl": 0.2,
       "blk": 0.8,
-      "valueTotal": -5.39
+      "valueTotal": -5.7
+    },
+    {
+      "rank": 325,
+      "rankMove": -1,
+      "rankMoveSigned": true,
+      "name": "Zuby Ejiofor",
+      "pos": [
+        "PF"
+      ],
+      "nbaTeam": "ATL",
+      "gp": 21,
+      "mpg": 15,
+      "fgPct": 0.472,
+      "fgm": 2,
+      "fga": 4.2,
+      "ftPct": 0.613,
+      "ftm": 0.9,
+      "fta": 1.5,
+      "tpm": 0.6,
+      "pts": 5.5,
+      "treb": 3.7,
+      "ast": 1.2,
+      "stl": 0.3,
+      "blk": 0.3,
+      "valueTotal": -5.76
     },
     {
       "rank": 326,
-      "rankMove": 10,
+      "rankMove": 9,
       "rankMoveSigned": true,
       "name": "Yanic Konan Niederhauser",
       "pos": [
@@ -8397,7 +8397,7 @@
       "ast": 0.3,
       "stl": 0.3,
       "blk": 1,
-      "valueTotal": -5.45
+      "valueTotal": -5.76
     },
     {
       "rank": 327,
@@ -8423,7 +8423,7 @@
       "ast": 0.8,
       "stl": 0.5,
       "blk": 0.4,
-      "valueTotal": -5.49
+      "valueTotal": -5.8
     },
     {
       "rank": 328,
@@ -8449,11 +8449,11 @@
       "ast": 1.6,
       "stl": 0.3,
       "blk": 0.2,
-      "valueTotal": -5.52
+      "valueTotal": -5.84
     },
     {
       "rank": 329,
-      "rankMove": 6,
+      "rankMove": 5,
       "rankMoveSigned": true,
       "name": "Dylan Cardwell",
       "pos": [
@@ -8475,7 +8475,7 @@
       "ast": 0.7,
       "stl": 0.4,
       "blk": 0.7,
-      "valueTotal": -5.56
+      "valueTotal": -5.87
     },
     {
       "rank": 330,
@@ -8500,7 +8500,7 @@
       "ast": 1.3,
       "stl": 0.2,
       "blk": 0.4,
-      "valueTotal": -5.59
+      "valueTotal": -5.9
     },
     {
       "rank": 331,
@@ -8526,7 +8526,7 @@
       "ast": 3.9,
       "stl": 0.3,
       "blk": 0.1,
-      "valueTotal": -5.59
+      "valueTotal": -5.91
     },
     {
       "rank": 332,
@@ -8552,12 +8552,12 @@
       "ast": 1,
       "stl": 0.5,
       "blk": 0.3,
-      "valueTotal": -5.6
+      "valueTotal": -5.91
     },
     {
       "rank": 333,
-      "rankMove": 1,
-      "rankMoveSigned": true,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Spencer Jones",
       "pos": [
         "SF",
@@ -8578,11 +8578,11 @@
       "ast": 0.6,
       "stl": 0.2,
       "blk": 0.5,
-      "valueTotal": -5.62
+      "valueTotal": -5.93
     },
     {
       "rank": 334,
-      "rankMove": -1,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Tobe Awaka",
       "pos": [],
@@ -8601,35 +8601,10 @@
       "ast": 0.8,
       "stl": 0.5,
       "blk": 0.8,
-      "valueTotal": -5.64
+      "valueTotal": -5.96
     },
     {
       "rank": 335,
-      "rankMove": -4,
-      "rankMoveSigned": true,
-      "name": "Nikola Vucevic",
-      "pos": [
-        "C"
-      ],
-      "nbaTeam": "ORL",
-      "gp": 23,
-      "mpg": 13.3,
-      "fgPct": 0.376,
-      "fgm": 1.7,
-      "fga": 4.4,
-      "ftPct": 0.923,
-      "ftm": 0.5,
-      "fta": 0.6,
-      "tpm": 0.5,
-      "pts": 4.3,
-      "treb": 4,
-      "ast": 1.2,
-      "stl": 0.1,
-      "blk": 0.3,
-      "valueTotal": -5.66
-    },
-    {
-      "rank": 336,
       "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Adou Thiero",
@@ -8652,10 +8627,10 @@
       "ast": 0.7,
       "stl": 0.6,
       "blk": 0.7,
-      "valueTotal": -5.66
+      "valueTotal": -5.97
     },
     {
-      "rank": 337,
+      "rank": 336,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Jose Alvarado",
@@ -8677,11 +8652,11 @@
       "ast": 1.7,
       "stl": 0.3,
       "blk": 0.2,
-      "valueTotal": -5.67
+      "valueTotal": -5.98
     },
     {
-      "rank": 338,
-      "rankMove": 3,
+      "rank": 337,
+      "rankMove": 4,
       "rankMoveSigned": true,
       "name": "Josh Okogie",
       "pos": [
@@ -8703,10 +8678,10 @@
       "ast": 1,
       "stl": 0.9,
       "blk": 0.2,
-      "valueTotal": -5.67
+      "valueTotal": -5.98
     },
     {
-      "rank": 339,
+      "rank": 338,
       "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Tre Johnson",
@@ -8730,11 +8705,11 @@
       "ast": 0.8,
       "stl": 0.5,
       "blk": 0,
-      "valueTotal": -5.68
+      "valueTotal": -5.99
     },
     {
-      "rank": 340,
-      "rankMove": -10,
+      "rank": 339,
+      "rankMove": -9,
       "rankMoveSigned": true,
       "name": "Ja'Kobi Gillespie",
       "pos": [
@@ -8755,7 +8730,32 @@
       "ast": 0.9,
       "stl": 0.8,
       "blk": 0.1,
-      "valueTotal": -5.69
+      "valueTotal": -6
+    },
+    {
+      "rank": 340,
+      "rankMove": -2,
+      "rankMoveSigned": true,
+      "name": "RayJ Dennis",
+      "pos": [
+        "PG"
+      ],
+      "nbaTeam": "ATL",
+      "gp": 7,
+      "mpg": 8,
+      "fgPct": 0.393,
+      "fgm": 1.6,
+      "fga": 4,
+      "ftPct": 1,
+      "ftm": 0.7,
+      "fta": 0.7,
+      "tpm": 0.4,
+      "pts": 4.3,
+      "treb": 1.6,
+      "ast": 1.9,
+      "stl": 0.4,
+      "blk": 0.1,
+      "valueTotal": -6.03
     },
     {
       "rank": 341,
@@ -8782,11 +8782,11 @@
       "ast": 1.1,
       "stl": 0.4,
       "blk": 0.1,
-      "valueTotal": -5.75
+      "valueTotal": -6.06
     },
     {
       "rank": 342,
-      "rankMove": 11,
+      "rankMove": 12,
       "rankMoveSigned": true,
       "name": "Mason Plumlee",
       "pos": [
@@ -8807,7 +8807,7 @@
       "ast": 0.5,
       "stl": 0.5,
       "blk": 0.5,
-      "valueTotal": -5.75
+      "valueTotal": -6.06
     },
     {
       "rank": 343,
@@ -8833,7 +8833,7 @@
       "ast": 0.8,
       "stl": 0.4,
       "blk": 0.1,
-      "valueTotal": -5.79
+      "valueTotal": -6.1
     },
     {
       "rank": 344,
@@ -8858,11 +8858,11 @@
       "ast": 0.6,
       "stl": 0.6,
       "blk": 0.2,
-      "valueTotal": -5.82
+      "valueTotal": -6.13
     },
     {
       "rank": 345,
-      "rankMove": 6,
+      "rankMove": 7,
       "rankMoveSigned": true,
       "name": "Jarace Walker",
       "pos": [
@@ -8884,7 +8884,7 @@
       "ast": 1.6,
       "stl": 0.4,
       "blk": 0.4,
-      "valueTotal": -5.83
+      "valueTotal": -6.14
     },
     {
       "rank": 346,
@@ -8907,7 +8907,7 @@
       "ast": 1.4,
       "stl": 0.4,
       "blk": 0.1,
-      "valueTotal": -5.84
+      "valueTotal": -6.16
     },
     {
       "rank": 347,
@@ -8932,7 +8932,7 @@
       "ast": 1.6,
       "stl": 0.2,
       "blk": 0.2,
-      "valueTotal": -5.86
+      "valueTotal": -6.17
     },
     {
       "rank": 348,
@@ -8957,11 +8957,11 @@
       "ast": 0.6,
       "stl": 0.1,
       "blk": 0.3,
-      "valueTotal": -5.86
+      "valueTotal": -6.17
     },
     {
       "rank": 349,
-      "rankMove": 5,
+      "rankMove": 6,
       "rankMoveSigned": true,
       "name": "Georges Niang",
       "pos": [
@@ -8982,7 +8982,7 @@
       "ast": 1.3,
       "stl": 0.4,
       "blk": 0.1,
-      "valueTotal": -5.89
+      "valueTotal": -6.21
     },
     {
       "rank": 350,
@@ -9007,7 +9007,7 @@
       "ast": 1,
       "stl": 0.3,
       "blk": 0.4,
-      "valueTotal": -5.91
+      "valueTotal": -6.22
     },
     {
       "rank": 351,
@@ -9033,11 +9033,37 @@
       "ast": 0.9,
       "stl": 0.4,
       "blk": 0.3,
-      "valueTotal": -5.94
+      "valueTotal": -6.25
     },
     {
       "rank": 352,
-      "rankMove": -6,
+      "rankMove": -1,
+      "rankMoveSigned": true,
+      "name": "Jarred Vanderbilt",
+      "pos": [
+        "PF",
+        "C"
+      ],
+      "nbaTeam": "LAL",
+      "gp": 20,
+      "mpg": 10.6,
+      "fgPct": 0.737,
+      "fgm": 0.7,
+      "fga": 1,
+      "ftPct": 0.111,
+      "ftm": 0.1,
+      "fta": 0.5,
+      "tpm": 0,
+      "pts": 1.5,
+      "treb": 3.4,
+      "ast": 0.9,
+      "stl": 0.7,
+      "blk": 0.3,
+      "valueTotal": -6.25
+    },
+    {
+      "rank": 353,
+      "rankMove": -7,
       "rankMoveSigned": true,
       "name": "Jaylen Clark",
       "pos": [
@@ -9059,11 +9085,11 @@
       "ast": 0.9,
       "stl": 0.9,
       "blk": 0.1,
-      "valueTotal": -5.94
+      "valueTotal": -6.25
     },
     {
-      "rank": 353,
-      "rankMove": -6,
+      "rank": 354,
+      "rankMove": -7,
       "rankMoveSigned": true,
       "name": "Jabari Walker",
       "pos": [
@@ -9084,10 +9110,10 @@
       "ast": 0.8,
       "stl": 0.3,
       "blk": 0,
-      "valueTotal": -5.94
+      "valueTotal": -6.25
     },
     {
-      "rank": 354,
+      "rank": 355,
       "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Myron Gardner",
@@ -9110,10 +9136,10 @@
       "ast": 0.7,
       "stl": 0.2,
       "blk": 0.4,
-      "valueTotal": -5.95
+      "valueTotal": -6.26
     },
     {
-      "rank": 355,
+      "rank": 356,
       "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Ryan Nembhard",
@@ -9135,10 +9161,10 @@
       "ast": 2.5,
       "stl": 0.5,
       "blk": 0.1,
-      "valueTotal": -6.01
+      "valueTotal": -6.32
     },
     {
-      "rank": 356,
+      "rank": 357,
       "rankMove": 1,
       "rankMoveSigned": true,
       "name": "Dru Smith",
@@ -9161,10 +9187,10 @@
       "ast": 1.8,
       "stl": 0.9,
       "blk": 0.1,
-      "valueTotal": -6.03
+      "valueTotal": -6.34
     },
     {
-      "rank": 357,
+      "rank": 358,
       "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Hannes Steinbach",
@@ -9186,10 +9212,10 @@
       "ast": 0.6,
       "stl": 0.1,
       "blk": 0.4,
-      "valueTotal": -6.09
+      "valueTotal": -6.4
     },
     {
-      "rank": 358,
+      "rank": 359,
       "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Chaney Johnson",
@@ -9211,10 +9237,10 @@
       "ast": 0.8,
       "stl": 0.4,
       "blk": 0.4,
-      "valueTotal": -6.1
+      "valueTotal": -6.41
     },
     {
-      "rank": 359,
+      "rank": 360,
       "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Elijah Harkless",
@@ -9237,36 +9263,11 @@
       "ast": 2.5,
       "stl": 0.6,
       "blk": 0.1,
-      "valueTotal": -6.11
-    },
-    {
-      "rank": 360,
-      "rankMove": 2,
-      "rankMoveSigned": true,
-      "name": "Dailyn Swain",
-      "pos": [
-        "SF"
-      ],
-      "nbaTeam": "CHI",
-      "gp": 8,
-      "mpg": 9.9,
-      "fgPct": 0.423,
-      "fgm": 1.4,
-      "fga": 3.3,
-      "ftPct": 1,
-      "ftm": 0.4,
-      "fta": 0.4,
-      "tpm": 0.4,
-      "pts": 3.5,
-      "treb": 1.4,
-      "ast": 1.6,
-      "stl": 0.4,
-      "blk": 0.1,
-      "valueTotal": -6.12
+      "valueTotal": -6.42
     },
     {
       "rank": 361,
-      "rankMove": 2,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Sion James",
       "pos": [
@@ -9288,11 +9289,11 @@
       "ast": 2.2,
       "stl": 0.5,
       "blk": 0,
-      "valueTotal": -6.13
+      "valueTotal": -6.44
     },
     {
       "rank": 362,
-      "rankMove": -7,
+      "rankMove": -6,
       "rankMoveSigned": true,
       "name": "LJ Cryer",
       "pos": [
@@ -9313,11 +9314,11 @@
       "ast": 1.5,
       "stl": 0.1,
       "blk": 0,
-      "valueTotal": -6.14
+      "valueTotal": -6.45
     },
     {
       "rank": 363,
-      "rankMove": -4,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Ben Saraf",
       "pos": [
@@ -9338,7 +9339,7 @@
       "ast": 1,
       "stl": 0,
       "blk": 0.5,
-      "valueTotal": -6.18
+      "valueTotal": -6.5
     },
     {
       "rank": 364,
@@ -9363,10 +9364,35 @@
       "ast": 1.3,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -6.2
+      "valueTotal": -6.51
     },
     {
       "rank": 365,
+      "rankMove": -2,
+      "rankMoveSigned": true,
+      "name": "Zach Collins",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "CHI",
+      "gp": 16,
+      "mpg": 11.4,
+      "fgPct": 0.4,
+      "fgm": 1.5,
+      "fga": 3.8,
+      "ftPct": 1,
+      "ftm": 0.2,
+      "fta": 0.2,
+      "tpm": 0.5,
+      "pts": 3.7,
+      "treb": 2.3,
+      "ast": 1,
+      "stl": 0.2,
+      "blk": 0.3,
+      "valueTotal": -6.51
+    },
+    {
+      "rank": 366,
       "rankMove": 6,
       "rankMoveSigned": true,
       "name": "Nikola Topic",
@@ -9388,11 +9414,34 @@
       "ast": 1.1,
       "stl": 0.4,
       "blk": 0,
-      "valueTotal": -6.24
+      "valueTotal": -6.55
     },
     {
-      "rank": 366,
-      "rankMove": 2,
+      "rank": 367,
+      "rankMove": -1,
+      "rankMoveSigned": true,
+      "name": "Jayson Kent",
+      "pos": [],
+      "nbaTeam": "POR",
+      "gp": 17,
+      "mpg": 14.7,
+      "fgPct": 0.38,
+      "fgm": 1.8,
+      "fga": 4.6,
+      "ftPct": 0.571,
+      "ftm": 0.2,
+      "fta": 0.4,
+      "tpm": 1.4,
+      "pts": 5.1,
+      "treb": 2.1,
+      "ast": 0.4,
+      "stl": 0.5,
+      "blk": 0,
+      "valueTotal": -6.62
+    },
+    {
+      "rank": 368,
+      "rankMove": 1,
       "rankMoveSigned": true,
       "name": "Khris Middleton",
       "pos": [
@@ -9414,36 +9463,36 @@
       "ast": 1.2,
       "stl": 0.6,
       "blk": 0,
-      "valueTotal": -6.32
+      "valueTotal": -6.63
     },
     {
-      "rank": 367,
-      "rankMove": -3,
+      "rank": 369,
+      "rankMove": 8,
       "rankMoveSigned": true,
-      "name": "Zach Collins",
+      "name": "Dailyn Swain",
       "pos": [
-        "C"
+        "SF"
       ],
       "nbaTeam": "CHI",
-      "gp": 15,
-      "mpg": 11.1,
-      "fgPct": 0.386,
-      "fgm": 1.5,
-      "fga": 3.8,
-      "ftPct": 1,
-      "ftm": 0.2,
-      "fta": 0.2,
-      "tpm": 0.4,
-      "pts": 3.5,
-      "treb": 2.4,
-      "ast": 1.1,
-      "stl": 0.2,
-      "blk": 0.3,
-      "valueTotal": -6.34
+      "gp": 9,
+      "mpg": 9.7,
+      "fgPct": 0.407,
+      "fgm": 1.2,
+      "fga": 3,
+      "ftPct": 0.857,
+      "ftm": 0.7,
+      "fta": 0.8,
+      "tpm": 0.3,
+      "pts": 3.4,
+      "treb": 1.2,
+      "ast": 1.6,
+      "stl": 0.4,
+      "blk": 0.1,
+      "valueTotal": -6.74
     },
     {
-      "rank": 368,
-      "rankMove": 4,
+      "rank": 370,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Tacko Fall",
       "pos": [],
@@ -9462,12 +9511,12 @@
       "ast": 0.1,
       "stl": 0,
       "blk": 0.8,
-      "valueTotal": -6.44
+      "valueTotal": -6.75
     },
     {
-      "rank": 369,
-      "rankMove": 1,
-      "rankMoveSigned": true,
+      "rank": 371,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Oscar Tshiebwe",
       "pos": [
         "PF",
@@ -9488,11 +9537,11 @@
       "ast": 0.8,
       "stl": 0.3,
       "blk": 0.3,
-      "valueTotal": -6.47
+      "valueTotal": -6.78
     },
     {
-      "rank": 370,
-      "rankMove": -3,
+      "rank": 372,
+      "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Jordan Clarkson",
       "pos": [
@@ -9514,36 +9563,10 @@
       "ast": 0.4,
       "stl": 0.2,
       "blk": 0.2,
-      "valueTotal": -6.48
+      "valueTotal": -6.79
     },
     {
-      "rank": 371,
-      "rankMove": 2,
-      "rankMoveSigned": true,
-      "name": "Jarred Vanderbilt",
-      "pos": [
-        "PF",
-        "C"
-      ],
-      "nbaTeam": "LAL",
-      "gp": 19,
-      "mpg": 10.6,
-      "fgPct": 0.737,
-      "fgm": 0.7,
-      "fga": 1,
-      "ftPct": 0.111,
-      "ftm": 0.1,
-      "fta": 0.5,
-      "tpm": 0,
-      "pts": 1.5,
-      "treb": 3.3,
-      "ast": 0.8,
-      "stl": 0.5,
-      "blk": 0.3,
-      "valueTotal": -6.49
-    },
-    {
-      "rank": 372,
+      "rank": 373,
       "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Gary Trent Jr.",
@@ -9566,12 +9589,12 @@
       "ast": 0.6,
       "stl": 0.8,
       "blk": 0,
-      "valueTotal": -6.5
+      "valueTotal": -6.81
     },
     {
-      "rank": 373,
-      "rankMove": 1,
-      "rankMoveSigned": true,
+      "rank": 374,
+      "rankMove": null,
+      "rankMoveSigned": null,
       "name": "Olivier-Maxence Prosper",
       "pos": [
         "SF",
@@ -9593,10 +9616,10 @@
       "ast": 0.5,
       "stl": 0.2,
       "blk": 0.1,
-      "valueTotal": -6.51
+      "valueTotal": -6.82
     },
     {
-      "rank": 374,
+      "rank": 375,
       "rankMove": -8,
       "rankMoveSigned": true,
       "name": "Malachi Smith",
@@ -9616,12 +9639,12 @@
       "ast": 0.6,
       "stl": 0.6,
       "blk": 0.1,
-      "valueTotal": -6.51
+      "valueTotal": -6.83
     },
     {
-      "rank": 375,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 376,
+      "rankMove": -1,
+      "rankMoveSigned": true,
       "name": "Jahmai Mashack",
       "pos": [
         "PG",
@@ -9643,12 +9666,12 @@
       "ast": 1.2,
       "stl": 0.7,
       "blk": 0.3,
-      "valueTotal": -6.55
+      "valueTotal": -6.86
     },
     {
-      "rank": 376,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rank": 377,
+      "rankMove": -1,
+      "rankMoveSigned": true,
       "name": "Simone Fontecchio",
       "pos": [
         "SF",
@@ -9669,10 +9692,10 @@
       "ast": 0.6,
       "stl": 0.1,
       "blk": 0.3,
-      "valueTotal": -6.56
+      "valueTotal": -6.87
     },
     {
-      "rank": 377,
+      "rank": 378,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Micah Peavy",
@@ -9695,35 +9718,12 @@
       "ast": 0.5,
       "stl": 0.6,
       "blk": 0.2,
-      "valueTotal": -6.61
-    },
-    {
-      "rank": 378,
-      "rankMove": 2,
-      "rankMoveSigned": true,
-      "name": "Jayson Kent",
-      "pos": [],
-      "nbaTeam": "POR",
-      "gp": 16,
-      "mpg": 14.4,
-      "fgPct": 0.384,
-      "fgm": 1.8,
-      "fga": 4.6,
-      "ftPct": 0.571,
-      "ftm": 0.3,
-      "fta": 0.4,
-      "tpm": 1.3,
-      "pts": 5.1,
-      "treb": 1.9,
-      "ast": 0.4,
-      "stl": 0.4,
-      "blk": 0,
-      "valueTotal": -6.62
+      "valueTotal": -6.93
     },
     {
       "rank": 379,
-      "rankMove": null,
-      "rankMoveSigned": null,
+      "rankMove": 1,
+      "rankMoveSigned": true,
       "name": "Mohamed Diawara",
       "pos": [
         "PF"
@@ -9743,7 +9743,7 @@
       "ast": 1.1,
       "stl": 0.1,
       "blk": 0.3,
-      "valueTotal": -6.69
+      "valueTotal": -7.01
     },
     {
       "rank": 380,
@@ -9768,11 +9768,11 @@
       "ast": 0.2,
       "stl": 0.2,
       "blk": 0.3,
-      "valueTotal": -6.7
+      "valueTotal": -7.01
     },
     {
       "rank": 381,
-      "rankMove": -3,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Zack Austin",
       "pos": [],
@@ -9791,7 +9791,7 @@
       "ast": 0.3,
       "stl": 0.3,
       "blk": 0.3,
-      "valueTotal": -6.74
+      "valueTotal": -7.05
     },
     {
       "rank": 382,
@@ -9817,7 +9817,7 @@
       "ast": 0.3,
       "stl": 0.3,
       "blk": 0,
-      "valueTotal": -6.76
+      "valueTotal": -7.07
     },
     {
       "rank": 383,
@@ -9843,7 +9843,7 @@
       "ast": 1.6,
       "stl": 0.7,
       "blk": 0.1,
-      "valueTotal": -6.76
+      "valueTotal": -7.08
     },
     {
       "rank": 384,
@@ -9868,7 +9868,7 @@
       "ast": 0.8,
       "stl": 0.3,
       "blk": 0.1,
-      "valueTotal": -6.77
+      "valueTotal": -7.08
     },
     {
       "rank": 385,
@@ -9894,7 +9894,7 @@
       "ast": 0.6,
       "stl": 0.2,
       "blk": 0.2,
-      "valueTotal": -6.78
+      "valueTotal": -7.09
     },
     {
       "rank": 386,
@@ -9920,7 +9920,7 @@
       "ast": 0.9,
       "stl": 0.4,
       "blk": 0.2,
-      "valueTotal": -6.8
+      "valueTotal": -7.11
     },
     {
       "rank": 387,
@@ -9945,7 +9945,7 @@
       "ast": 0.4,
       "stl": 0.1,
       "blk": 0,
-      "valueTotal": -6.88
+      "valueTotal": -7.19
     },
     {
       "rank": 388,
@@ -9971,7 +9971,7 @@
       "ast": 1.1,
       "stl": 0.3,
       "blk": 0,
-      "valueTotal": -6.89
+      "valueTotal": -7.21
     },
     {
       "rank": 389,
@@ -9997,37 +9997,11 @@
       "ast": 1,
       "stl": 0.2,
       "blk": 0.2,
-      "valueTotal": -6.95
+      "valueTotal": -7.26
     },
     {
       "rank": 390,
-      "rankMove": 2,
-      "rankMoveSigned": true,
-      "name": "Jaylin Williams",
-      "pos": [
-        "PF",
-        "C"
-      ],
-      "nbaTeam": "OKC",
-      "gp": 12,
-      "mpg": 17.3,
-      "fgPct": 0.191,
-      "fgm": 0.8,
-      "fga": 3.9,
-      "ftPct": 0.7,
-      "ftm": 0.6,
-      "fta": 0.8,
-      "tpm": 0.7,
-      "pts": 2.8,
-      "treb": 4.1,
-      "ast": 1.4,
-      "stl": 0.4,
-      "blk": 0.2,
-      "valueTotal": -6.96
-    },
-    {
-      "rank": 391,
-      "rankMove": -4,
+      "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Will Riley",
       "pos": [
@@ -10049,7 +10023,33 @@
       "ast": 0.5,
       "stl": 0.3,
       "blk": 0.1,
-      "valueTotal": -6.96
+      "valueTotal": -7.27
+    },
+    {
+      "rank": 391,
+      "rankMove": 1,
+      "rankMoveSigned": true,
+      "name": "Jaylin Williams",
+      "pos": [
+        "PF",
+        "C"
+      ],
+      "nbaTeam": "OKC",
+      "gp": 12,
+      "mpg": 17.3,
+      "fgPct": 0.191,
+      "fgm": 0.8,
+      "fga": 3.9,
+      "ftPct": 0.7,
+      "ftm": 0.6,
+      "fta": 0.8,
+      "tpm": 0.7,
+      "pts": 2.8,
+      "treb": 4.1,
+      "ast": 1.4,
+      "stl": 0.4,
+      "blk": 0.2,
+      "valueTotal": -7.27
     },
     {
       "rank": 392,
@@ -10074,11 +10074,11 @@
       "ast": 1.8,
       "stl": 0.4,
       "blk": 0.2,
-      "valueTotal": -6.97
+      "valueTotal": -7.28
     },
     {
       "rank": 393,
-      "rankMove": 6,
+      "rankMove": 5,
       "rankMoveSigned": true,
       "name": "Ernest Udeh Jr.",
       "pos": [
@@ -10099,7 +10099,7 @@
       "ast": 0,
       "stl": 1,
       "blk": 0,
-      "valueTotal": -7.12
+      "valueTotal": -7.43
     },
     {
       "rank": 394,
@@ -10125,7 +10125,7 @@
       "ast": 0.3,
       "stl": 0.5,
       "blk": 0.1,
-      "valueTotal": -7.14
+      "valueTotal": -7.46
     },
     {
       "rank": 395,
@@ -10151,7 +10151,7 @@
       "ast": 0.3,
       "stl": 0.2,
       "blk": 0.1,
-      "valueTotal": -7.15
+      "valueTotal": -7.46
     },
     {
       "rank": 396,
@@ -10174,11 +10174,11 @@
       "ast": 0.6,
       "stl": 0.2,
       "blk": 0.5,
-      "valueTotal": -7.18
+      "valueTotal": -7.49
     },
     {
       "rank": 397,
-      "rankMove": 3,
+      "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Chris Youngblood",
       "pos": [
@@ -10199,7 +10199,7 @@
       "ast": 0.6,
       "stl": 0.3,
       "blk": 0.1,
-      "valueTotal": -7.2
+      "valueTotal": -7.51
     },
     {
       "rank": 398,
@@ -10225,36 +10225,11 @@
       "ast": 0.3,
       "stl": 0,
       "blk": 0.3,
-      "valueTotal": -7.23
+      "valueTotal": -7.54
     },
     {
       "rank": 399,
-      "rankMove": -2,
-      "rankMoveSigned": true,
-      "name": "Marcus Sasser",
-      "pos": [
-        "PG"
-      ],
-      "nbaTeam": "DAL",
-      "gp": 15,
-      "mpg": 12.7,
-      "fgPct": 0.39,
-      "fgm": 1.5,
-      "fga": 3.9,
-      "ftPct": 0.833,
-      "ftm": 0.3,
-      "fta": 0.4,
-      "tpm": 0.7,
-      "pts": 4.1,
-      "treb": 0.9,
-      "ast": 1.3,
-      "stl": 0.1,
-      "blk": 0.1,
-      "valueTotal": -7.24
-    },
-    {
-      "rank": 400,
-      "rankMove": 6,
+      "rankMove": 7,
       "rankMoveSigned": true,
       "name": "Kyle Filipowski",
       "pos": [
@@ -10276,11 +10251,11 @@
       "ast": 1,
       "stl": 0.3,
       "blk": 0.1,
-      "valueTotal": -7.27
+      "valueTotal": -7.58
     },
     {
-      "rank": 401,
-      "rankMove": 2,
+      "rank": 400,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Bryce Hopkins",
       "pos": [
@@ -10301,11 +10276,11 @@
       "ast": 0.3,
       "stl": 0.2,
       "blk": 0,
-      "valueTotal": -7.28
+      "valueTotal": -7.6
     },
     {
-      "rank": 402,
-      "rankMove": 5,
+      "rank": 401,
+      "rankMove": 6,
       "rankMoveSigned": true,
       "name": "Dalen Terry",
       "pos": [
@@ -10327,10 +10302,10 @@
       "ast": 0.5,
       "stl": 0.5,
       "blk": 0,
-      "valueTotal": -7.29
+      "valueTotal": -7.61
     },
     {
-      "rank": 403,
+      "rank": 402,
       "rankMove": -5,
       "rankMoveSigned": true,
       "name": "Ron Harper Jr.",
@@ -10352,11 +10327,36 @@
       "ast": 0.4,
       "stl": 0.3,
       "blk": 0.1,
-      "valueTotal": -7.3
+      "valueTotal": -7.61
+    },
+    {
+      "rank": 403,
+      "rankMove": -2,
+      "rankMoveSigned": true,
+      "name": "Marcus Sasser",
+      "pos": [
+        "PG"
+      ],
+      "nbaTeam": "DAL",
+      "gp": 16,
+      "mpg": 12,
+      "fgPct": 0.39,
+      "fgm": 1.4,
+      "fga": 3.7,
+      "ftPct": 0.833,
+      "ftm": 0.3,
+      "fta": 0.4,
+      "tpm": 0.6,
+      "pts": 3.8,
+      "treb": 0.9,
+      "ast": 1.3,
+      "stl": 0.1,
+      "blk": 0.1,
+      "valueTotal": -7.61
     },
     {
       "rank": 404,
-      "rankMove": -3,
+      "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Quinten Post",
       "pos": [
@@ -10377,7 +10377,7 @@
       "ast": 0.3,
       "stl": 0.3,
       "blk": 0.1,
-      "valueTotal": -7.31
+      "valueTotal": -7.62
     },
     {
       "rank": 405,
@@ -10400,7 +10400,7 @@
       "ast": 0.1,
       "stl": 0.4,
       "blk": 0.1,
-      "valueTotal": -7.31
+      "valueTotal": -7.63
     },
     {
       "rank": 406,
@@ -10426,7 +10426,7 @@
       "ast": 0.7,
       "stl": 0.1,
       "blk": 0,
-      "valueTotal": -7.39
+      "valueTotal": -7.7
     },
     {
       "rank": 407,
@@ -10452,7 +10452,7 @@
       "ast": 0.6,
       "stl": 0.2,
       "blk": 0.1,
-      "valueTotal": -7.44
+      "valueTotal": -7.75
     },
     {
       "rank": 408,
@@ -10477,7 +10477,7 @@
       "ast": 1,
       "stl": 0.6,
       "blk": 0,
-      "valueTotal": -7.53
+      "valueTotal": -7.84
     },
     {
       "rank": 409,
@@ -10503,34 +10503,11 @@
       "ast": 0.6,
       "stl": 0.3,
       "blk": 0,
-      "valueTotal": -7.53
+      "valueTotal": -7.85
     },
     {
       "rank": 410,
-      "rankMove": null,
-      "rankMoveSigned": null,
-      "name": "Nick Martinelli",
-      "pos": [],
-      "nbaTeam": "LAC",
-      "gp": 8,
-      "mpg": 5.1,
-      "fgPct": 0.529,
-      "fgm": 1.1,
-      "fga": 2.1,
-      "ftPct": 1,
-      "ftm": 0.1,
-      "fta": 0.1,
-      "tpm": 0.3,
-      "pts": 2.6,
-      "treb": 1.8,
-      "ast": 0.6,
-      "stl": 0,
-      "blk": 0,
-      "valueTotal": -7.55
-    },
-    {
-      "rank": 411,
-      "rankMove": -2,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Jalen Pickett",
       "pos": [
@@ -10552,7 +10529,30 @@
       "ast": 1.1,
       "stl": 0.3,
       "blk": 0,
-      "valueTotal": -7.55
+      "valueTotal": -7.87
+    },
+    {
+      "rank": 411,
+      "rankMove": -1,
+      "rankMoveSigned": true,
+      "name": "Nick Martinelli",
+      "pos": [],
+      "nbaTeam": "LAC",
+      "gp": 8,
+      "mpg": 5.1,
+      "fgPct": 0.529,
+      "fgm": 1.1,
+      "fga": 2.1,
+      "ftPct": 1,
+      "ftm": 0.1,
+      "fta": 0.1,
+      "tpm": 0.3,
+      "pts": 2.6,
+      "treb": 1.8,
+      "ast": 0.6,
+      "stl": 0,
+      "blk": 0,
+      "valueTotal": -7.87
     },
     {
       "rank": 412,
@@ -10578,7 +10578,7 @@
       "ast": 0.6,
       "stl": 0.4,
       "blk": 0.3,
-      "valueTotal": -7.59
+      "valueTotal": -7.9
     },
     {
       "rank": 413,
@@ -10604,7 +10604,7 @@
       "ast": 0.6,
       "stl": 0.4,
       "blk": 0,
-      "valueTotal": -7.61
+      "valueTotal": -7.93
     },
     {
       "rank": 414,
@@ -10629,7 +10629,7 @@
       "ast": 0.9,
       "stl": 0.2,
       "blk": 0.1,
-      "valueTotal": -7.63
+      "valueTotal": -7.94
     },
     {
       "rank": 415,
@@ -10654,7 +10654,7 @@
       "ast": 0.3,
       "stl": 0,
       "blk": 0.4,
-      "valueTotal": -7.63
+      "valueTotal": -7.95
     },
     {
       "rank": 416,
@@ -10680,7 +10680,7 @@
       "ast": 0.1,
       "stl": 0.3,
       "blk": 0.1,
-      "valueTotal": -7.64
+      "valueTotal": -7.95
     },
     {
       "rank": 417,
@@ -10706,7 +10706,7 @@
       "ast": 0.4,
       "stl": 0.4,
       "blk": 0.1,
-      "valueTotal": -7.65
+      "valueTotal": -7.96
     },
     {
       "rank": 418,
@@ -10731,11 +10731,34 @@
       "ast": 0.2,
       "stl": 0.2,
       "blk": 0.3,
-      "valueTotal": -7.65
+      "valueTotal": -7.97
     },
     {
       "rank": 419,
-      "rankMove": 24,
+      "rankMove": 12,
+      "rankMoveSigned": true,
+      "name": "Nate Bittle",
+      "pos": [],
+      "nbaTeam": "TOR",
+      "gp": 4,
+      "mpg": 8.6,
+      "fgPct": 0.222,
+      "fgm": 0.5,
+      "fga": 2.3,
+      "ftPct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpm": 0.3,
+      "pts": 1.3,
+      "treb": 1,
+      "ast": 0.5,
+      "stl": 0.3,
+      "blk": 0.5,
+      "valueTotal": -7.97
+    },
+    {
+      "rank": 420,
+      "rankMove": 23,
       "rankMoveSigned": true,
       "name": "Kon Knueppel",
       "pos": [
@@ -10757,30 +10780,7 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -7.66
-    },
-    {
-      "rank": 420,
-      "rankMove": 11,
-      "rankMoveSigned": true,
-      "name": "Nate Bittle",
-      "pos": [],
-      "nbaTeam": "TOR",
-      "gp": 4,
-      "mpg": 8.6,
-      "fgPct": 0.222,
-      "fgm": 0.5,
-      "fga": 2.3,
-      "ftPct": 0,
-      "ftm": 0,
-      "fta": 0,
-      "tpm": 0.3,
-      "pts": 1.3,
-      "treb": 1,
-      "ast": 0.5,
-      "stl": 0.3,
-      "blk": 0.5,
-      "valueTotal": -7.66
+      "valueTotal": -7.97
     },
     {
       "rank": 421,
@@ -10805,7 +10805,7 @@
       "ast": 0.4,
       "stl": 0.2,
       "blk": 0.1,
-      "valueTotal": -7.68
+      "valueTotal": -8
     },
     {
       "rank": 422,
@@ -10831,7 +10831,7 @@
       "ast": 0.1,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -7.69
+      "valueTotal": -8
     },
     {
       "rank": 423,
@@ -10854,7 +10854,7 @@
       "ast": 0.8,
       "stl": 0.3,
       "blk": 0.1,
-      "valueTotal": -7.7
+      "valueTotal": -8.01
     },
     {
       "rank": 424,
@@ -10879,11 +10879,11 @@
       "ast": 0.2,
       "stl": 0.1,
       "blk": 0.1,
-      "valueTotal": -7.74
+      "valueTotal": -8.05
     },
     {
       "rank": 425,
-      "rankMove": 8,
+      "rankMove": 7,
       "rankMoveSigned": true,
       "name": "Lawson Lovering",
       "pos": [],
@@ -10902,7 +10902,7 @@
       "ast": 0.3,
       "stl": 0.3,
       "blk": 0.3,
-      "valueTotal": -7.75
+      "valueTotal": -8.06
     },
     {
       "rank": 426,
@@ -10927,7 +10927,7 @@
       "ast": 0.3,
       "stl": 0.3,
       "blk": 0.3,
-      "valueTotal": -7.76
+      "valueTotal": -8.07
     },
     {
       "rank": 427,
@@ -10953,7 +10953,7 @@
       "ast": 0.8,
       "stl": 0.5,
       "blk": 0.1,
-      "valueTotal": -7.77
+      "valueTotal": -8.08
     },
     {
       "rank": 428,
@@ -10979,7 +10979,7 @@
       "ast": 0.6,
       "stl": 0.2,
       "blk": 0.1,
-      "valueTotal": -7.78
+      "valueTotal": -8.09
     },
     {
       "rank": 429,
@@ -11004,7 +11004,7 @@
       "ast": 0.8,
       "stl": 0.1,
       "blk": 0.1,
-      "valueTotal": -7.8
+      "valueTotal": -8.11
     },
     {
       "rank": 430,
@@ -11027,7 +11027,7 @@
       "ast": 0.5,
       "stl": 0.2,
       "blk": 0.1,
-      "valueTotal": -7.8
+      "valueTotal": -8.12
     },
     {
       "rank": 431,
@@ -11050,7 +11050,7 @@
       "ast": 0.2,
       "stl": 0.1,
       "blk": 0.1,
-      "valueTotal": -7.9
+      "valueTotal": -8.21
     },
     {
       "rank": 432,
@@ -11076,7 +11076,7 @@
       "ast": 1.1,
       "stl": 0.4,
       "blk": 0,
-      "valueTotal": -7.9
+      "valueTotal": -8.21
     },
     {
       "rank": 433,
@@ -11102,7 +11102,7 @@
       "ast": 0,
       "stl": 0,
       "blk": 0.1,
-      "valueTotal": -7.94
+      "valueTotal": -8.26
     },
     {
       "rank": 434,
@@ -11128,7 +11128,7 @@
       "ast": 0.7,
       "stl": 0.2,
       "blk": 0.2,
-      "valueTotal": -7.94
+      "valueTotal": -8.26
     },
     {
       "rank": 435,
@@ -11153,7 +11153,7 @@
       "ast": 0,
       "stl": 0.1,
       "blk": 0.1,
-      "valueTotal": -8.01
+      "valueTotal": -8.32
     },
     {
       "rank": 436,
@@ -11179,7 +11179,7 @@
       "ast": 0.5,
       "stl": 0.4,
       "blk": 0.2,
-      "valueTotal": -8.02
+      "valueTotal": -8.34
     },
     {
       "rank": 437,
@@ -11202,7 +11202,7 @@
       "ast": 0.8,
       "stl": 0.4,
       "blk": 0,
-      "valueTotal": -8.02
+      "valueTotal": -8.34
     },
     {
       "rank": 438,
@@ -11228,11 +11228,11 @@
       "ast": 1.3,
       "stl": 0.3,
       "blk": 0.3,
-      "valueTotal": -8.03
+      "valueTotal": -8.34
     },
     {
       "rank": 439,
-      "rankMove": -7,
+      "rankMove": -6,
       "rankMoveSigned": true,
       "name": "Karim Lopez",
       "pos": [
@@ -11253,7 +11253,7 @@
       "ast": 0,
       "stl": 0,
       "blk": 0.3,
-      "valueTotal": -8.03
+      "valueTotal": -8.35
     },
     {
       "rank": 440,
@@ -11276,7 +11276,7 @@
       "ast": 1.8,
       "stl": 0.3,
       "blk": 0,
-      "valueTotal": -8.09
+      "valueTotal": -8.4
     },
     {
       "rank": 441,
@@ -11302,7 +11302,7 @@
       "ast": 0.1,
       "stl": 0,
       "blk": 0.3,
-      "valueTotal": -8.14
+      "valueTotal": -8.45
     },
     {
       "rank": 442,
@@ -11328,7 +11328,7 @@
       "ast": 0.2,
       "stl": 0,
       "blk": 0.2,
-      "valueTotal": -8.14
+      "valueTotal": -8.45
     },
     {
       "rank": 443,
@@ -11353,36 +11353,11 @@
       "ast": 0.1,
       "stl": 0,
       "blk": 0.1,
-      "valueTotal": -8.2
+      "valueTotal": -8.51
     },
     {
       "rank": 444,
-      "rankMove": 1,
-      "rankMoveSigned": true,
-      "name": "Tony Bradley",
-      "pos": [
-        "C"
-      ],
-      "nbaTeam": "UTA",
-      "gp": 9,
-      "mpg": 9.4,
-      "fgPct": 0.5,
-      "fgm": 0.8,
-      "fga": 1.6,
-      "ftPct": 0.5,
-      "ftm": 0.4,
-      "fta": 0.9,
-      "tpm": 0,
-      "pts": 2,
-      "treb": 3.3,
-      "ast": 0.2,
-      "stl": 0.1,
-      "blk": 0.1,
-      "valueTotal": -8.22
-    },
-    {
-      "rank": 445,
-      "rankMove": -5,
+      "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Taurean Prince",
       "pos": [
@@ -11404,36 +11379,61 @@
       "ast": 0.3,
       "stl": 0.7,
       "blk": 0,
-      "valueTotal": -8.22
+      "valueTotal": -8.53
+    },
+    {
+      "rank": 445,
+      "rankMove": null,
+      "rankMoveSigned": null,
+      "name": "Tony Bradley",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "UTA",
+      "gp": 9,
+      "mpg": 9.4,
+      "fgPct": 0.5,
+      "fgm": 0.8,
+      "fga": 1.6,
+      "ftPct": 0.5,
+      "ftm": 0.4,
+      "fta": 0.9,
+      "tpm": 0,
+      "pts": 2,
+      "treb": 3.3,
+      "ast": 0.2,
+      "stl": 0.1,
+      "blk": 0.1,
+      "valueTotal": -8.53
     },
     {
       "rank": 446,
-      "rankMove": 1,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Cameron Carr",
       "pos": [
         "SG"
       ],
       "nbaTeam": "LAL",
-      "gp": 8,
-      "mpg": 5.9,
-      "fgPct": 0.421,
+      "gp": 9,
+      "mpg": 6.1,
+      "fgPct": 0.391,
       "fgm": 1,
-      "fga": 2.4,
+      "fga": 2.6,
       "ftPct": 1,
-      "ftm": 0.3,
-      "fta": 0.3,
+      "ftm": 0.2,
+      "fta": 0.2,
       "tpm": 0.4,
-      "pts": 2.6,
-      "treb": 0.8,
+      "pts": 2.7,
+      "treb": 0.9,
       "ast": 0.1,
       "stl": 0.1,
       "blk": 0,
-      "valueTotal": -8.23
+      "valueTotal": -8.6
     },
     {
       "rank": 447,
-      "rankMove": 1,
+      "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Alex Morales",
       "pos": [],
@@ -11452,36 +11452,11 @@
       "ast": 0.6,
       "stl": 0.2,
       "blk": 0,
-      "valueTotal": -8.3
+      "valueTotal": -8.61
     },
     {
       "rank": 448,
-      "rankMove": -2,
-      "rankMoveSigned": true,
-      "name": "Moussa Cisse",
-      "pos": [
-        "C"
-      ],
-      "nbaTeam": "DAL",
-      "gp": 15,
-      "mpg": 4.4,
-      "fgPct": 0.667,
-      "fgm": 0.4,
-      "fga": 0.6,
-      "ftPct": 0.625,
-      "ftm": 0.3,
-      "fta": 0.5,
-      "tpm": 0,
-      "pts": 1.1,
-      "treb": 1.2,
-      "ast": 0.1,
-      "stl": 0.1,
-      "blk": 0.2,
-      "valueTotal": -8.31
-    },
-    {
-      "rank": 449,
-      "rankMove": 7,
+      "rankMove": 8,
       "rankMoveSigned": true,
       "name": "Johni Broome",
       "pos": [
@@ -11502,11 +11477,11 @@
       "ast": 0,
       "stl": 0.2,
       "blk": 0,
-      "valueTotal": -8.33
+      "valueTotal": -8.65
     },
     {
-      "rank": 450,
-      "rankMove": -1,
+      "rank": 449,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Drew Peterson",
       "pos": [],
@@ -11525,11 +11500,11 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -8.38
+      "valueTotal": -8.69
     },
     {
-      "rank": 451,
-      "rankMove": -1,
+      "rank": 450,
+      "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Malik Dia",
       "pos": [],
@@ -11548,10 +11523,10 @@
       "ast": 0.5,
       "stl": 0,
       "blk": 0.5,
-      "valueTotal": -8.38
+      "valueTotal": -8.69
     },
     {
-      "rank": 452,
+      "rank": 451,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "John Tonje",
@@ -11571,11 +11546,11 @@
       "ast": 0.5,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -8.4
+      "valueTotal": -8.71
     },
     {
-      "rank": 453,
-      "rankMove": 2,
+      "rank": 452,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Rasheer Fleming",
       "pos": [
@@ -11597,10 +11572,10 @@
       "ast": 0.1,
       "stl": 0.3,
       "blk": 0.2,
-      "valueTotal": -8.41
+      "valueTotal": -8.72
     },
     {
-      "rank": 454,
+      "rank": 453,
       "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Dorian Finney-Smith",
@@ -11623,10 +11598,10 @@
       "ast": 0.3,
       "stl": 0.4,
       "blk": 0,
-      "valueTotal": -8.42
+      "valueTotal": -8.73
     },
     {
-      "rank": 455,
+      "rank": 454,
       "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Ben Sheppard",
@@ -11649,11 +11624,11 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -8.42
+      "valueTotal": -8.74
     },
     {
-      "rank": 456,
-      "rankMove": 2,
+      "rank": 455,
+      "rankMove": 3,
       "rankMoveSigned": true,
       "name": "Alpha Diallo",
       "pos": [],
@@ -11672,11 +11647,36 @@
       "ast": 0.6,
       "stl": 0.2,
       "blk": 0.2,
-      "valueTotal": -8.45
+      "valueTotal": -8.77
+    },
+    {
+      "rank": 456,
+      "rankMove": -2,
+      "rankMoveSigned": true,
+      "name": "Moussa Cisse",
+      "pos": [
+        "C"
+      ],
+      "nbaTeam": "DAL",
+      "gp": 16,
+      "mpg": 4.7,
+      "fgPct": 0.467,
+      "fgm": 0.4,
+      "fga": 0.9,
+      "ftPct": 0.6,
+      "ftm": 0.4,
+      "fta": 0.6,
+      "tpm": 0,
+      "pts": 1.3,
+      "treb": 1.5,
+      "ast": 0.1,
+      "stl": 0.1,
+      "blk": 0.2,
+      "valueTotal": -8.8
     },
     {
       "rank": 457,
-      "rankMove": -3,
+      "rankMove": -4,
       "rankMoveSigned": true,
       "name": "PJ Hall",
       "pos": [
@@ -11697,7 +11697,7 @@
       "ast": 1.5,
       "stl": 0,
       "blk": 0.5,
-      "valueTotal": -8.51
+      "valueTotal": -8.83
     },
     {
       "rank": 458,
@@ -11722,7 +11722,7 @@
       "ast": 0.4,
       "stl": 0.1,
       "blk": 0,
-      "valueTotal": -8.54
+      "valueTotal": -8.85
     },
     {
       "rank": 459,
@@ -11748,7 +11748,7 @@
       "ast": 0.1,
       "stl": 0.1,
       "blk": 0,
-      "valueTotal": -8.57
+      "valueTotal": -8.88
     },
     {
       "rank": 460,
@@ -11774,7 +11774,7 @@
       "ast": 0.4,
       "stl": 0.2,
       "blk": 0.1,
-      "valueTotal": -8.58
+      "valueTotal": -8.9
     },
     {
       "rank": 461,
@@ -11797,7 +11797,7 @@
       "ast": 0.3,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -8.63
+      "valueTotal": -8.94
     },
     {
       "rank": 462,
@@ -11820,7 +11820,7 @@
       "ast": 0.3,
       "stl": 0.7,
       "blk": 0,
-      "valueTotal": -8.65
+      "valueTotal": -8.96
     },
     {
       "rank": 463,
@@ -11845,7 +11845,7 @@
       "ast": 0.5,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -8.72
+      "valueTotal": -9.04
     },
     {
       "rank": 464,
@@ -11871,7 +11871,7 @@
       "ast": 1,
       "stl": 0.3,
       "blk": 0,
-      "valueTotal": -8.73
+      "valueTotal": -9.04
     },
     {
       "rank": 465,
@@ -11897,7 +11897,7 @@
       "ast": 0,
       "stl": 0,
       "blk": 0.1,
-      "valueTotal": -8.74
+      "valueTotal": -9.05
     },
     {
       "rank": 466,
@@ -11922,7 +11922,7 @@
       "ast": 0.5,
       "stl": 0.1,
       "blk": 0,
-      "valueTotal": -8.75
+      "valueTotal": -9.06
     },
     {
       "rank": 467,
@@ -11949,7 +11949,7 @@
       "ast": 0.5,
       "stl": 0.3,
       "blk": 0,
-      "valueTotal": -8.85
+      "valueTotal": -9.16
     },
     {
       "rank": 468,
@@ -11975,7 +11975,7 @@
       "ast": 0.1,
       "stl": 0.3,
       "blk": 0.1,
-      "valueTotal": -8.86
+      "valueTotal": -9.17
     },
     {
       "rank": 469,
@@ -12001,11 +12001,11 @@
       "ast": 0.3,
       "stl": 0.3,
       "blk": 0,
-      "valueTotal": -8.87
+      "valueTotal": -9.19
     },
     {
       "rank": 470,
-      "rankMove": 3,
+      "rankMove": 4,
       "rankMoveSigned": true,
       "name": "Alex Karaban",
       "pos": [
@@ -12026,10 +12026,36 @@
       "ast": 0.3,
       "stl": 0.2,
       "blk": 0,
-      "valueTotal": -9.02
+      "valueTotal": -9.34
     },
     {
       "rank": 471,
+      "rankMove": -1,
+      "rankMoveSigned": true,
+      "name": "Jalen Wilson",
+      "pos": [
+        "SF",
+        "PF"
+      ],
+      "nbaTeam": "ATL",
+      "gp": 2,
+      "mpg": 4.2,
+      "fgPct": 0.333,
+      "fgm": 0.5,
+      "fga": 1.5,
+      "ftPct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "tpm": 0.5,
+      "pts": 1.5,
+      "treb": 0.5,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "valueTotal": -9.35
+    },
+    {
+      "rank": 472,
       "rankMove": 5,
       "rankMoveSigned": true,
       "name": "Drake Powell",
@@ -12052,10 +12078,10 @@
       "ast": 1.2,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.07
+      "valueTotal": -9.38
     },
     {
-      "rank": 472,
+      "rank": 473,
       "rankMove": 2,
       "rankMoveSigned": true,
       "name": "Tyler Bilodeau",
@@ -12077,10 +12103,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.13
+      "valueTotal": -9.44
     },
     {
-      "rank": 473,
+      "rank": 474,
       "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Felix Okpara",
@@ -12102,10 +12128,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.14
+      "valueTotal": -9.45
     },
     {
-      "rank": 474,
+      "rank": 475,
       "rankMove": -3,
       "rankMoveSigned": true,
       "name": "Riley Minix",
@@ -12125,10 +12151,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.16
+      "valueTotal": -9.48
     },
     {
-      "rank": 475,
+      "rank": 476,
       "rankMove": -3,
       "rankMoveSigned": true,
       "name": "John Ukomadu",
@@ -12148,10 +12174,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0.5,
-      "valueTotal": -9.17
+      "valueTotal": -9.49
     },
     {
-      "rank": 476,
+      "rank": 477,
       "rankMove": 1,
       "rankMoveSigned": true,
       "name": "Caleb Love",
@@ -12174,10 +12200,10 @@
       "ast": 0.3,
       "stl": 0.2,
       "blk": 0,
-      "valueTotal": -9.18
+      "valueTotal": -9.49
     },
     {
-      "rank": 477,
+      "rank": 478,
       "rankMove": -2,
       "rankMoveSigned": true,
       "name": "Jonas Aidoo",
@@ -12197,10 +12223,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.23
+      "valueTotal": -9.54
     },
     {
-      "rank": 478,
+      "rank": 479,
       "rankMove": 6,
       "rankMoveSigned": true,
       "name": "Rocco Zikarsky",
@@ -12220,10 +12246,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.23
+      "valueTotal": -9.54
     },
     {
-      "rank": 479,
+      "rank": 480,
       "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Anthony Gill",
@@ -12246,10 +12272,10 @@
       "ast": 0.1,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.25
+      "valueTotal": -9.56
     },
     {
-      "rank": 480,
+      "rank": 481,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "AJ Johnson",
@@ -12272,10 +12298,10 @@
       "ast": 0.6,
       "stl": 0.1,
       "blk": 0.1,
-      "valueTotal": -9.28
+      "valueTotal": -9.59
     },
     {
-      "rank": 481,
+      "rank": 482,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "David Jones Garcia",
@@ -12297,10 +12323,10 @@
       "ast": 0,
       "stl": 0.3,
       "blk": 0,
-      "valueTotal": -9.31
+      "valueTotal": -9.62
     },
     {
-      "rank": 482,
+      "rank": 483,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Tyler Nickel",
@@ -12322,10 +12348,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.32
+      "valueTotal": -9.64
     },
     {
-      "rank": 483,
+      "rank": 484,
       "rankMove": -4,
       "rankMoveSigned": true,
       "name": "Maliq Brown",
@@ -12347,10 +12373,10 @@
       "ast": 0.3,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.36
+      "valueTotal": -9.67
     },
     {
-      "rank": 484,
+      "rank": 485,
       "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Keshad Johnson",
@@ -12373,10 +12399,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.39
+      "valueTotal": -9.71
     },
     {
-      "rank": 485,
+      "rank": 486,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Jae'Sean Tate",
@@ -12400,10 +12426,10 @@
       "ast": 0.3,
       "stl": 0.1,
       "blk": 0,
-      "valueTotal": -9.43
+      "valueTotal": -9.75
     },
     {
-      "rank": 486,
+      "rank": 487,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Cody Williams",
@@ -12426,10 +12452,10 @@
       "ast": 0.1,
       "stl": 0.1,
       "blk": 0.1,
-      "valueTotal": -9.5
+      "valueTotal": -9.81
     },
     {
-      "rank": 487,
+      "rank": 488,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Blake Wesley",
@@ -12452,10 +12478,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.6
+      "valueTotal": -9.91
     },
     {
-      "rank": 488,
+      "rank": 489,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Jaden Akins",
@@ -12475,10 +12501,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.64
+      "valueTotal": -9.96
     },
     {
-      "rank": 489,
+      "rank": 490,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Harrison Ingram",
@@ -12500,10 +12526,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.64
+      "valueTotal": -9.96
     },
     {
-      "rank": 490,
+      "rank": 491,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Drew Timme",
@@ -12526,10 +12552,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.64
+      "valueTotal": -9.96
     },
     {
-      "rank": 491,
+      "rank": 492,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Reece Beekman",
@@ -12551,10 +12577,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.64
+      "valueTotal": -9.96
     },
     {
-      "rank": 492,
+      "rank": 493,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Kobe Bufkin",
@@ -12577,10 +12603,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.64
+      "valueTotal": -9.96
     },
     {
-      "rank": 493,
+      "rank": 494,
       "rankMove": 1,
       "rankMoveSigned": true,
       "name": "Amari Williams",
@@ -12600,10 +12626,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.64
+      "valueTotal": -9.96
     },
     {
-      "rank": 494,
+      "rank": 495,
       "rankMove": -1,
       "rankMoveSigned": true,
       "name": "Chris Mañon",
@@ -12623,10 +12649,10 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -9.65
+      "valueTotal": -9.96
     },
     {
-      "rank": 495,
+      "rank": 496,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Isaiah Evans",
@@ -12648,10 +12674,10 @@
       "ast": 0.2,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -10.13
+      "valueTotal": -10.44
     },
     {
-      "rank": 496,
+      "rank": 497,
       "rankMove": null,
       "rankMoveSigned": null,
       "name": "Tre Donaldson",
@@ -12673,33 +12699,7 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -10.25
-    },
-    {
-      "rank": 497,
-      "rankMove": null,
-      "rankMoveSigned": null,
-      "name": "Jalen Wilson",
-      "pos": [
-        "SF",
-        "PF"
-      ],
-      "nbaTeam": "ATL",
-      "gp": 1,
-      "mpg": 2.8,
-      "fgPct": 0,
-      "fgm": 0,
-      "fga": 1,
-      "ftPct": 0,
-      "ftm": 0,
-      "fta": 0,
-      "tpm": 0,
-      "pts": 0,
-      "treb": 0,
-      "ast": 0,
-      "stl": 0,
-      "blk": 0,
-      "valueTotal": -10.51
+      "valueTotal": -10.56
     },
     {
       "rank": 498,
@@ -12722,7 +12722,7 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -10.82
+      "valueTotal": -11.13
     },
     {
       "rank": 499,
@@ -12747,7 +12747,7 @@
       "ast": 0,
       "stl": 0,
       "blk": 0,
-      "valueTotal": -13.09
+      "valueTotal": -13.41
     }
   ]
 }
