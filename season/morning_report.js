@@ -81,8 +81,10 @@ function buildScorer() {
     ft: { m: mean(pool.map(ftI)), s: sd(pool.map(ftI)) }
   };
   for (const c of COUNT) stats[c] = { m: mean(pool.map(p => p[c])), s: sd(pool.map(p => p[c])) };
-  return line => ((fgI(line) - stats.fg.m) / stats.fg.s) + ((ftI(line) - stats.ft.m) / stats.ft.s) +
+  const score = line => ((fgI(line) - stats.fg.m) / stats.fg.s) + ((ftI(line) - stats.ft.m) / stats.ft.s) +
     COUNT.reduce((s, c) => s + ((line[c] || 0) - stats[c].m) / stats[c].s, 0);
+  // Exposed so callers can weigh single categories on the same scale (season/live.js)
+  return Object.assign(score, { stats, fgAvg, ftAvg });
 }
 
 // Box-score lines for games played between two snapshots (season totals differenced)
@@ -548,4 +550,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { dueQuestions, buildScorer, gameLines, activeLineups, mondayOf };
+module.exports = { dueQuestions, buildScorer, gameLines, activeLineups, mondayOf, ESPN_TEAM, INACTIVE_SLOTS };
