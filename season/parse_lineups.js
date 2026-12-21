@@ -66,8 +66,8 @@ function parseLineupText(text) {
     } else if (GAME_RE.test(line) && player) {
       player.gameToday = line;
     } else {
-      // A label pasted ahead of the first team name ("Tentative rosters: vincemvpcarter")
-      newBlock(blocks.length ? line : line.replace(/^(?:tentative\s+)?(?:rosters?|lineups?)\s*:\s*/i, ''));
+      // A label pasted ahead of the first team name ("Tentative rosters: X", "Rosters for this week: X")
+      newBlock(blocks.length ? line : line.replace(/^(?:tentative\s+)?(?:rosters?|lineups?)(?:\s+for\s+this\s+week)?\s*:\s*/i, ''));
       player = null;
     }
   }

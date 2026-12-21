@@ -200,8 +200,11 @@ async function main() {
   }
   const lineupFiles = datedFiles(path.join(__dirname, 'lineups'));
   const active = activeLineups(league, lineupFiles.length ? readJson(lineupFiles[lineupFiles.length - 1]) : null, projByName);
+  // Last night's games count for the lineup locked that week: on a Monday that is last week's, not today's new one
+  const lastGameDay = addDays(cur.asOf, -1);
+  const recapFile = lineupFiles.filter(f => mondayOf(path.basename(f, '.json')) <= mondayOf(lastGameDay)).pop();
   const activeKey = new Map();
-  for (const [team, a] of active) for (const r of a.players) activeKey.set(normName(r.name), team);
+  for (const [team, a] of recapFile ? activeLineups(league, readJson(recapFile), projByName) : active) for (const r of a.players) activeKey.set(normName(r.name), team);
 
   const injFiles = datedFiles(path.join(__dirname, 'injuries'));
   const injBy = new Map((injFiles.length ? readJson(injFiles[injFiles.length - 1]).players : []).map(p => [normName(p.name), p]));
