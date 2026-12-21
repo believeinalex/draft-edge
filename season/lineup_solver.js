@@ -32,7 +32,7 @@ const CATS = ['fgPct', 'ftPct', 'tpm', 'pts', 'treb', 'ast', 'stl', 'blk'];
 const COUNT = ['tpm', 'pts', 'treb', 'ast', 'stl', 'blk'];
 const SLOTS = ['PG', 'SG', 'SF', 'PF', 'C'];
 const ESPN_TEAM = { WAS: 'WSH', SAS: 'SA', NOP: 'NO', NYK: 'NY', GSW: 'GS', UTA: 'UTAH', PHO: 'PHX' };
-const PLAY_WEIGHT = { O: 0, D: 0, INJ: 0, SUSP: 0, Q: 0.5, GTD: 0.5, DTD: 0.5, P: 0.9 };
+const PLAY_WEIGHT = { O: 0, OFS: 0, D: 0, INJ: 0, SUSP: 0, Q: 0.5, GTD: 0.5, DTD: 0.5, P: 0.9 };
 // Game-to-game coefficient of variation of each counting stat (roughly Poisson-like for the rare ones)
 const CV = { tpm: 0.7, pts: 0.35, treb: 0.4, ast: 0.45, stl: 0.8, blk: 0.9 };
 

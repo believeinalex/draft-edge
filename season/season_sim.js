@@ -138,7 +138,8 @@ function simulateSeason(o) {
     for (const k of SK) mult[k] = s * (1 + 0.05 * randn());
     let injw = 0;
     const st = p0.status;
-    if (st === 'O' || st === 'INJ' || st === 'SUSP') injw = p0.ret ? Math.max(0, (new Date(p0.ret + 'T12:00:00Z') - todayMs) / (7 * DAY)) : 1.5;
+    if (st === 'OFS') injw = 99; // out for the season
+    else if (st === 'O' || st === 'INJ' || st === 'SUSP') injw = p0.ret ? Math.max(0, (new Date(p0.ret + 'T12:00:00Z') - todayMs) / (7 * DAY)) : 1.5;
     else if (st === 'Q' || st === 'GTD' || st === 'DTD') injw = rng() < 0.5 ? 0.4 : 0;
     else if (st === 'P') injw = rng() < 0.1 ? 0.3 : 0;
     return { p: p0, mult, injw };

@@ -32,7 +32,7 @@ const REPORT_DIR = path.join(ROOT, 'reports');
 const COUNT = ['tpm', 'pts', 'treb', 'ast', 'stl', 'blk'];
 const ESPN_TEAM = { WAS: 'WSH', SAS: 'SA', NOP: 'NO', NYK: 'NY', GSW: 'GS', UTA: 'UTAH', PHO: 'PHX' };
 // Share of a game a player is expected to play, by Yahoo injury status
-const PLAY_WEIGHT = { O: 0, D: 0, INJ: 0, SUSP: 0, Q: 0.5, GTD: 0.5, DTD: 0.5, P: 0.9 };
+const PLAY_WEIGHT = { O: 0, OFS: 0, D: 0, INJ: 0, SUSP: 0, Q: 0.5, GTD: 0.5, DTD: 0.5, P: 0.9 };
 const INACTIVE_SLOTS = new Set(['BN', 'IL', 'IL+', 'NA']);
 
 const readJson = p => JSON.parse(fs.readFileSync(p, 'utf8'));
