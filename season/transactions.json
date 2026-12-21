@@ -2458,9 +2458,97 @@
       "drop": []
     },
     {
-      "date": "2026-12-20 10:00",
+      "date": "2026-12-20 18:02",
+      "type": "add_drop",
+      "team": "Grilled Teampura",
+      "add": [
+        {
+          "name": "Nikola Vučević",
+          "nbaTeam": "ORL",
+          "pos": [
+            "C"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": []
+    },
+    {
+      "date": "2026-12-20 18:15",
+      "type": "add_drop",
+      "team": "Fishy Achilles",
+      "add": [
+        {
+          "name": "Bennett Stirtz",
+          "nbaTeam": "OKC",
+          "pos": [
+            "PG"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": [
+        {
+          "name": "Nic Claxton",
+          "nbaTeam": "CHI",
+          "pos": [
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20 20:45",
+      "type": "add_drop",
+      "team": "Shut Up and Jam Gaiden",
+      "add": [],
+      "drop": [
+        {
+          "name": "Goga Bitadze",
+          "nbaTeam": "ORL",
+          "pos": [
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20 21:43",
+      "type": "add_drop",
+      "team": "Super Maru",
+      "add": [],
+      "drop": [
+        {
+          "name": "Jalen Williams",
+          "nbaTeam": "OKC",
+          "pos": [
+            "SF",
+            "PF"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20 21:47",
+      "type": "add_drop",
+      "team": "Super Maru",
+      "add": [
+        {
+          "name": "Ja'Kobe Walter",
+          "nbaTeam": "TOR",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": []
+    },
+    {
+      "date": "2026-12-20 22:19",
       "type": "trade",
-      "note": "Time approximate (not shown); user reported the trade 2026-12-20. Wagler for Scheierman, roughly even on projections (z -3.63 vs -3.21).",
+      "note": "Wagler for Scheierman, roughly even on projections (z -3.63 vs -3.21).",
       "moves": [
         {
           "name": "Keaton Wagler",
@@ -2478,6 +2566,31 @@
             "SF"
           ],
           "to": "Shut Up and Jam Gaiden"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20 23:47",
+      "type": "add_drop",
+      "team": "Billy Hoyle's Boy-les",
+      "add": [
+        {
+          "name": "Baba Miller",
+          "nbaTeam": "LAC",
+          "pos": [
+            "PF"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": [
+        {
+          "name": "Danny Wolf",
+          "nbaTeam": "BKN",
+          "pos": [
+            "PF",
+            "C"
+          ]
         }
       ]
     }
