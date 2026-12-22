@@ -382,6 +382,8 @@ async function main() {
       try { sched.set(d, await tonightsSchedule(d)); } catch (e) { sched.set(d, new Set()); warn.push(`Couldn't load the ${d} schedule, so end of week is understated: ${e.message}`); }
     }
     const injNow = new Map([...injBy].map(([k, p]) => [k, p.status]));
+    // A "Rest" tag is a one-night load-management call, not an injury: it only costs tonight's game
+    const restOnly = new Set([...injBy].filter(([, p]) => /^\s*rest\s*$/i.test(p.note || '')).map(([k]) => k));
     // ESPN expected-return dates (latest digest) let an "out" player count again once he's due back
     const newsFiles = datedFiles(path.join(__dirname, 'news'));
     const retDate = new Map();
@@ -392,6 +394,7 @@ async function main() {
     }
     // Share of a game expected on day d: injury weight, but an out player counts at 0.7 from his ESPN return date
     const playWeight = (k, d) => {
+      if (restOnly.has(k) && d > today) return 1;
       const w = PLAY_WEIGHT[injNow.get(k)] ?? 1;
       return w === 0 && retDate.has(k) && d >= retDate.get(k) ? 0.7 : w;
     };
@@ -521,7 +524,7 @@ async function main() {
       const left = movesLeft(league, readJson(path.join(__dirname, 'transactions.json')).transactions);
       const res = simulateSeason({
         N: simN, today, schedule, players: PLAYERS, stats: cur.players, score,
-        injuries: new Map([...injBy].map(([k, p]) => [k, p.status])), returns,
+        injuries: new Map([...injBy].filter(([, p]) => !/^\s*rest\s*$/i.test(p.note || '')).map(([k, p]) => [k, p.status])), returns,
         teams: standingsJson.teams.map(st => {
           const t = findTeam(league, st.name);
           const a = active.get(t.name);

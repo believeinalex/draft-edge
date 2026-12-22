@@ -168,12 +168,17 @@ function main() {
     return Object.fromEntries(KEYS.map(x => [x, w * (s[x] || 0) + (1 - w) * (p[x] || 0)]));
   };
   const injFile = datedFiles(path.join(__dirname, 'injuries')).pop();
-  const injBy = new Map(injFile ? readJson(injFile).players.map(p => [normName(p.name), p.status]) : []);
+  const injPlayers = injFile ? readJson(injFile).players : [];
+  const injBy = new Map(injPlayers.map(p => [normName(p.name), p.status]));
+  // A "Rest" tag is a one-night load-management call, not an injury: it never carries into a new week
+  const restOnly = new Set(injPlayers.filter(p => /^\s*rest\s*$/i.test(p.note || '')).map(p => normName(p.name)));
+  const injDate = injFile ? path.basename(injFile, '.json') : '';
   const newsFile = datedFiles(path.join(__dirname, 'news')).pop();
   const retBy = new Map();
   if (newsFile) for (const i of readJson(newsFile).injuries || []) if (i.returnDate) retBy.set(normName(i.name), i.returnDate.slice(0, 10));
   const weight = (name, d) => {
     const k = normName(name);
+    if (restOnly.has(k) && d > injDate) return 1;
     const w = PLAY_WEIGHT[injBy.get(k)] ?? 1;
     return w === 0 && retBy.has(k) && d >= retBy.get(k) ? 0.7 : w;
   };
