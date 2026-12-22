@@ -712,4 +712,70 @@
     });
     el.replaceChildren(grid);
   });
+
+  // ---------- the perfect draft
+  dash.draw('perfectline', (el) => {
+    const D = rows('perfect'); if (!D) { el.textContent = 'Not available in this build.'; return; }
+    const r = D[0], p = P(), lead = [...r.teams].sort((a, b) => b.points - a.points)[0], mine = r.teams.find((t) => t.team === p.team);
+    const short = r.cats.filter((c) => c.points < r.teams.length).map((c) => CL[c.cat]);
+    const list = short.length > 1 ? short.slice(0, -1).join(', ') + ' and ' + short[short.length - 1] : short[0];
+    el.textContent = 'It would have ' + num(r.points) + ' of ' + r.maxPoints + ' possible roto points for $' + r.spent + (short.length ? ', falling short of first only in ' + list : ', first in every category') + '. ' +
+      lead.team + ' leads the real league with ' + num(lead.points) + (mine && mine !== lead ? '; ' + mine.team + (mine.team.endsWith('s') ? ' have ' : ' has ') + num(mine.points) : '') + '.';
+  });
+  dash.draw('perfectroster', (el) => {
+    const D = rows('perfect'); if (!D) return placeholder(el);
+    const p = P(), mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    const out = [];
+    [['Starters', D[0].roster.filter((x) => x.slot !== 'BN')], ['Bench', D[0].roster.filter((x) => x.slot === 'BN')]].forEach(([title, list]) => {
+      out.push(mk('div', 'pd-h', title + ' · $' + d3.sum(list, (x) => x.price)));
+      const grid = mk('div', 'bg-grid');
+      list.forEach((x) => {
+        const card = mk('div', 'bg-card' + (isHi(x.draftedBy, p) ? ' hi' : '')), shot = mk('div', 'bg-shot'), l = x.line;
+        const initials = x.player.split(/\s+/).map((w) => w[0]).slice(0, 2).join('');
+        if (x.espnId) {
+          const img = document.createElement('img');
+          img.alt = x.player; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer';
+          img.src = 'https://a.espncdn.com/i/headshots/nba/players/full/' + x.espnId + '.png';
+          img.onerror = () => { shot.replaceChildren(document.createTextNode(initials)); };
+          shot.appendChild(img);
+        } else shot.textContent = initials;
+        const body = mk('div', 'bg-body'), line = mk('div', 'bg-line');
+        [[l.pts, 'pts'], [l.treb, 'reb'], [l.ast, 'ast'], [l.tpm, '3pm'], [l.stl, 'stl'], [l.blk, 'blk']].forEach(([v, lab], i) => {
+          if (i) line.append(document.createTextNode(' · '));
+          const s = mk('span'); s.append(mk('b', null, String(v)), document.createTextNode(' ' + lab)); line.append(s);
+        });
+        body.append(mk('div', 'bg-team', 'Drafted by ' + x.draftedBy), mk('div', 'bg-player', x.player),
+          mk('div', 'bg-meta', (x.slot === 'BN' ? '' : x.slot + ' slot · ') + x.pos.join('/') + ' · ' + x.nbaTeam + ' · ' + x.gp + ' gp'), line,
+          mk('div', 'bg-meta', l.fgm + '-' + l.fga + ' FG · ' + l.ftm + '-' + l.fta + ' FT'));
+        card.append(shot, body, mk('div', 'pd-price', '$' + x.price));
+        card.title = x.player + ', $' + x.price + ', drafted by ' + x.draftedBy;
+        grid.appendChild(card);
+      });
+      out.push(grid);
+    });
+    el.replaceChildren(...out);
+  });
+  dash.draw('perfectcats', (el) => {
+    const D = rows('perfect'); if (!D) return placeholder(el);
+    const r = D[0], p = P(), f = frame(el), w = Math.max(300, el.clientWidth), rowH = 34, lab = 44, valW = 104, h = 18 + r.cats.length * rowH;
+    const svg = mkSvg(el, w, h, 'Strip chart of the perfect draft against the real teams in each category');
+    svg.append('text').attr('x', w - 4).attr('y', 11).attr('text-anchor', 'end').text('Total (roto pts)');
+    r.cats.forEach((c, i) => {
+      const y = 18 + i * rowH + rowH / 2, x = d3.scaleLinear().domain(d3.extent(r.teams.map((t) => t[c.cat]).concat(c.total))).range([lab + 8, w - valW - 10]);
+      svg.append('line').attr('x1', lab + 8).attr('x2', w - valW - 10).attr('y1', y).attr('y2', y).attr('stroke', GRID);
+      svg.append('text').attr('x', 0).attr('y', y + 4).attr('class', 'cv-lab').text(CL[c.cat]);
+      svg.append('text').attr('x', w - 4).attr('y', y + 4).attr('text-anchor', 'end').attr('class', 'cv-lab').text(valFmt(c.cat, c.total) + ' (' + num(c.points) + ')');
+      [...r.teams].sort((a, b) => isHi(a.team, p) - isHi(b.team, p)).forEach((t) => {
+        const hi = isHi(t.team, p);
+        svg.append('circle').attr('cx', x(t[c.cat])).attr('cy', y).attr('r', hi ? 5.5 : 4).attr('fill', teamColor(t.team, p)).attr('fill-opacity', hi ? 1 : 0.5).attr('stroke', 'var(--color-bg)');
+      });
+      const s = 7, px = x(c.total);
+      svg.append('path').attr('d', `M${px},${y - s}L${px + s},${y}L${px},${y + s}L${px - s},${y}Z`).attr('fill', 'var(--color-fg)').attr('stroke', 'var(--color-bg)').attr('stroke-width', 1.5);
+      const mine = r.teams.find((t) => t.team === p.team), cmp = p.compare && r.teams.find((t) => t.team === p.compare);
+      const lines = [CL[c.cat], 'Perfect draft: ' + valFmt(c.cat, c.total) + ' (' + num(c.points) + ' pts)', 'Best real team: ' + valFmt(c.cat, c.best) + ', ' + c.bestTeam]
+        .concat([mine, cmp].filter(Boolean).map((t) => t.team + ': ' + valFmt(c.cat, t[c.cat])));
+      svg.append('rect').attr('x', 0).attr('y', y - rowH / 2).attr('width', w).attr('height', rowH).attr('fill', 'transparent').on('pointermove', (ev) => f.show(lines, ev)).on('pointerleave', f.hide);
+    });
+    teamLegend(el, p, [{ color: 'var(--color-fg)', label: 'The perfect draft (diamond)' }]);
+  });
 })();

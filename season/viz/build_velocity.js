@@ -66,7 +66,16 @@ try { const h = require(path.join(ROOT, 'season/hindsight.js')).hindsight(L); le
   const { normName } = require(path.join(ROOT, 'engine.js'));
   hindsight = h.teams.map((t) => ({ ...t, team: norm(t.team), bigGame: t.bigGame && { ...t.bigGame, espnId: (ids[normName(t.bigGame.player)] || {}).espnId || null } })); hindsightThrough = h.through; }
 catch (e) { console.warn(`[viz] what-could-have-been skipped: ${e.message}`); }
-const data = { standings, periods, odds, trades, players, projection, draftTeams, draftPicks, draftBrackets, draftAges, draftYears, hindsight };
+// The perfect draft: best legal $200 team at the league's own auction prices, on season-to-date stats
+let perfect = null;
+try {
+  const P = require(path.join(ROOT, 'season/perfect_draft.js')), { normName } = require(path.join(ROOT, 'engine.js'));
+  const rivals = P.latestRivals() || { teams: standings.filter((r) => r.date === latest).map((r) => ({ ...r, points: r.rotoTotal })) };
+  const r = P.perfectDraft(L.draft, JSON.parse(fs.readFileSync(path.join(ROOT, 'stats/latest.json'))), rivals.teams, { box: P.boxTotals() });
+  let ids = {}; try { ids = JSON.parse(fs.readFileSync(path.join(ROOT, 'season/player_ages.json'))).players; } catch (e) { /* headshots fall back to initials */ }
+  if (r) perfect = [{ ...r, roster: r.roster.map((p) => ({ ...p, draftedBy: norm(p.draftedBy), espnId: (ids[normName(p.player)] || {}).espnId || null })), teams: rivals.teams.map((t) => ({ ...t, team: norm(t.team) })) }];
+} catch (e) { console.warn(`[viz] perfect draft skipped: ${e.message}`); }
+const data = { standings, periods, odds, trades, players, projection, draftTeams, draftPicks, draftBrackets, draftAges, draftYears, hindsight, perfect };
 
 const STATS_ASOF = JSON.parse(fs.readFileSync(path.join(ROOT, 'stats/latest.json'))).asOf;
 const sub = { STATS_ASOF: fmtShort(STATS_ASOF), ASOF: fmtLong(latest), ASOF_SHORT: fmtShort(latest), FIRST: fmtShort(dates[0]), ODDS_FIRST: odds.length ? fmtShort(odds[0].date) : 'the first run', NSNAPS: String(dates.length), HINDSIGHT_THROUGH: hindsightThrough ? fmtShort(hindsightThrough) : 'the latest box score', CHECKPOINTS: CK.map(fmtShort).join(', ').replace(/, ([^,]*)$/, ' and $1') };

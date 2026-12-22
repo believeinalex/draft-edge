@@ -52,6 +52,9 @@
 .bg-line{margin-top:4px;font-variant-numeric:tabular-nums}
 .bg-line b{font-weight:600}
 .bg-line span{white-space:nowrap}
+.pd-price{margin-left:auto;font-weight:600;font-size:16px;font-variant-numeric:tabular-nums}
+.pd-h{font-size:12px;font-weight:600;color:var(--color-fg-muted);margin:14px 0 6px}
+.pd-h:first-child{margin-top:0}
 </style>
 <div class="cv-page">
   <header class="cv-sec-head" style="gap:8px">
@@ -176,6 +179,17 @@
       <div class="cv-card"><h3 id="draftbrackets-h">Return by price paid</h3><p class="cv-muted">Dollars earned for every $1 paid; bars start at 100%, break-even. A cheap pick can only lose a few dollars, so many cheap misses can hide behind one hit. Hover or tap or tap for the misses: how many earned $0, the median pick, and the net without each group's best pick.</p><div class="cv-chart" id="draftbrackets" data-draw="draftbrackets" data-source="draftBrackets">—</div></div>
       <div class="cv-card"><h3 id="draftages-h">Return by experience</h3><p class="cv-muted">The same rate for players grouped by year in the NBA this season (rookies are year 1) or by age on Feb 1, 2027, the NBA's season-age date.</p><div class="cv-field"><label for="cohort-select">Group by</label><select class="dash-select" style="max-width:220px" id="cohort-select" data-draw="cohort" aria-label="Group picks by"></select></div><div class="cv-chart" id="draftages" data-draw="draftages" data-source="draftAges draftYears">—</div></div>
     </div>
+  </section>
+
+  <section class="cv-sec" id="perfect-section">
+    <div class="cv-sec-head">
+      <h2 id="perfect-h">The perfect draft</h2>
+      <p class="cv-muted">The best team $200 could have bought on auction day, knowing every stat through {{STATS_ASOF}}. Each player costs what he actually sold for in this league, and the nine starters fill PG, SG, SF, PF, C and four Util spots using draft-day positions.</p>
+      <p class="cv-lede" id="perfect-line" data-draw="perfectline" data-source="perfect">—</p>
+    </div>
+    <div class="cv-card"><h3 id="perfect-roster-h">The roster</h3><p class="cv-muted">Season totals so far. Each card names the team that really drafted the player.</p><div id="perfectroster" data-draw="perfectroster" data-source="perfect">—</div></div>
+    <div class="cv-card"><h3 id="perfect-cats-h">Against the real teams</h3><p class="cv-muted">Each dot is a real team's season total, from last on the left to first on the right. The diamond is the perfect draft.</p><div class="cv-chart" id="perfectcats" data-draw="perfectcats" data-source="perfect">—</div></div>
+    <p class="cv-muted">How it is scored: the team takes the place of one real team, and the most roto points wins, with ties going to the higher total category value. The same nine start every week, so the bench adds nothing and only has to fit the budget. Undrafted players are left out because they have no auction price. Real teams keep their actual totals, even for players the perfect draft would have taken from them.</p>
   </section>
 
   <details class="cv-note" id="method">

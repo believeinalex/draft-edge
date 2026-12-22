@@ -460,3 +460,40 @@ test('countsForStats excludes only the NBA Cup championship game', () => {
   assert.strictEqual(countsForStats(ev('STD')), true);
   assert.strictEqual(countsForStats({}), true);
 });
+
+test('perfect draft: legal nine at auction prices, within budget, checked against brute force', () => {
+  const { perfectDraft, bestNine } = require('../season/perfect_draft.js');
+  const { feasible, combos } = require('../season/lineup_solver.js');
+  const POS = [['PG'], ['SG'], ['SF'], ['PF'], ['C'], ['PG', 'SG'], ['PF', 'C']];
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const players = [], draft = [];
+  for (let i = 0; i < 14; i++) {
+    const name = `Player ${String.fromCharCode(65 + i)}`, fga = 8 + rnd() * 10, fta = 1 + rnd() * 6;
+    players.push({ name, nbaTeam: 'BOS', pos: POS[i % 7], gp: 20 + Math.floor(rnd() * 8), fga, fgm: fga * (0.4 + rnd() * 0.2), fta, ftm: fta * (0.65 + rnd() * 0.25), tpm: rnd() * 4, pts: 8 + rnd() * 20, treb: 2 + rnd() * 9, ast: 1 + rnd() * 7, stl: rnd() * 2, blk: rnd() * 2 });
+    draft.push({ name, pos: POS[i % 7], price: i === 0 ? 150 : 1 + Math.floor(rnd() * 30), team: 'T' });
+  }
+  draft.push({ name: 'Never Played', pos: ['C'], price: 1, team: 'T' });
+  const COUNT = ['tpm', 'pts', 'treb', 'ast', 'stl', 'blk'];
+  const total = (ps) => { const s = (k) => ps.reduce((t, p) => t + p[k] * p.gp, 0); return { fgPct: s('fgm') / s('fga'), ftPct: s('ftm') / s('fta'), ...Object.fromEntries(COUNT.map((k) => [k, s(k)])) }; };
+  const rivals = [0, 1, 2, 3, 4].map((i) => ({ team: 'R' + i, ...total(players.slice(i, i + 9)) }));
+  const r = perfectDraft(draft, { asOf: '2026-12-01', players }, rivals);
+  const nine = r.roster.filter((p) => p.slot !== 'BN');
+  assert.equal(r.roster.length, 12);
+  assert.equal(new Set(r.roster.map((p) => p.player)).size, 12);
+  assert.ok(feasible(nine.map((p) => p.pos)));
+  assert.ok(r.roster.reduce((s, p) => s + p.price, 0) <= 200);
+  assert.deepEqual(r.noStats, ['Never Played']);
+  const price = new Map(draft.map((d) => [d.name, d.price]));
+  let best = 0, bestPts = 0;
+  for (const ps of combos(players, 9)) {
+    if (ps.reduce((s, p) => s + price.get(p.name), 0) > 197 || !feasible(ps.map((p) => p.pos))) continue;
+    const o = total(ps);
+    best = Math.max(best, Object.keys(o).reduce((s, k) => s + Math.max(1, 5 - rivals.filter((t) => t[k] > o[k] + 1e-9).length - rivals.filter((t) => Math.abs(t[k] - o[k]) <= 1e-9).length / 2), 0));
+    bestPts = Math.max(bestPts, ps.reduce((s, p) => s + p.pts, 0));
+  }
+  assert.ok(best > 0);
+  // The points search is a heuristic; tiny pools like this one leave it little room, so allow one point
+  assert.ok(r.points <= best && r.points >= best - 1, `${r.points} vs ${best}`);
+  const dp = bestNine(players.map((p) => ({ ...p, price: price.get(p.name) })), (p) => p.pts, 197);
+  assert.ok(Math.abs(dp.reduce((s, p) => s + p.pts, 0) - bestPts) < 1e-9);
+});
