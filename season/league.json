@@ -11,10 +11,10 @@
   "generatedFrom": "season/draft_2026-10-18.txt",
   "transactionsApplied": 124,
   "asOf": "2026-12-20 23:47",
-  "statsAsOf": "2026-12-24",
+  "statsAsOf": "2026-12-25",
   "lineupAsOf": "2026-12-22",
   "standingsAsOf": "2026-12-21",
-  "injuriesAsOf": "2026-12-24",
+  "injuriesAsOf": "2026-12-25",
   "teams": [
     {
       "name": "Shut Up and Jam Gaiden",
@@ -56,7 +56,7 @@
             "rank": 2
           },
           "injury": {
-            "status": "Q",
+            "status": "O",
             "note": "Quadriceps"
           },
           "thisWeek": {
@@ -177,7 +177,10 @@
             "valueTotal": 3.02,
             "rank": 64
           },
-          "injury": null,
+          "injury": {
+            "status": "Q",
+            "note": "Ankle"
+          },
           "thisWeek": {
             "slot": "PG",
             "status": "O",
@@ -2037,7 +2040,10 @@
             "valueTotal": -1.52,
             "rank": 187
           },
-          "injury": null,
+          "injury": {
+            "status": "O",
+            "note": "Abdomen"
+          },
           "thisWeek": {
             "slot": "IL",
             "status": "Q",
@@ -2795,7 +2801,10 @@
             "valueTotal": 0.17,
             "rank": 137
           },
-          "injury": null,
+          "injury": {
+            "status": "O",
+            "note": "Ankle"
+          },
           "thisWeek": {
             "slot": "BN",
             "status": "O",
@@ -6340,7 +6349,7 @@
             "rank": 33
           },
           "injury": {
-            "status": "O",
+            "status": "P",
             "note": "Back"
           },
           "thisWeek": {
@@ -6492,7 +6501,10 @@
             "valueTotal": -3.73,
             "rank": 253
           },
-          "injury": null,
+          "injury": {
+            "status": "O",
+            "note": "Personal"
+          },
           "thisWeek": {
             "slot": "PF",
             "status": null,
@@ -7952,10 +7964,7 @@
             "valueTotal": 0.57,
             "rank": 126
           },
-          "injury": {
-            "status": "O",
-            "note": "Ankle"
-          },
+          "injury": null,
           "thisWeek": {
             "slot": "IL",
             "status": "O",
@@ -8351,7 +8360,10 @@
             "valueTotal": 12.25,
             "rank": 5
           },
-          "injury": null,
+          "injury": {
+            "status": "Q",
+            "note": "Elbow"
+          },
           "thisWeek": {
             "slot": "PG",
             "status": null,
@@ -8732,7 +8744,10 @@
             "valueTotal": -1.23,
             "rank": 181
           },
-          "injury": null,
+          "injury": {
+            "status": "Q",
+            "note": "Foot"
+          },
           "thisWeek": {
             "slot": "Util",
             "status": null,
