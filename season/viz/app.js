@@ -712,4 +712,158 @@
     });
     el.replaceChildren(grid);
   });
+
+  // ---------- injuries (one hue throughout: darker or longer = more value out)
+  const namesLine = (label, ns, max) => (ns.length ? label + ': ' + ns.slice(0, max).join(', ') + (ns.length > max ? ' +' + (ns.length - max) + ' more' : '') : '');
+
+  dash.draw('injtop', (el) => {
+    const D = rows('injTop'); if (!D) return placeholder(el);
+    const f = frame(el);
+    const R = D.map((r) => ({ d: pd(r.date), out: r.out, maybe: r.maybe, a: r.out.length, b: r.out.length + r.maybe.length }));
+    const w = Math.max(280, el.clientWidth), h = 260, m = { l: 40, r: 44, t: 12, b: 28 };
+    const svg = mkSvg(el, w, h, 'Area chart of the share of the preseason top 100 players who are out or questionable each day');
+    const x = d3.scaleUtc().domain(d3.extent(R, (r) => r.d)).range([m.l, w - m.r]);
+    const y = d3.scaleLinear().domain([0, d3.max(R, (r) => r.b) || 1]).nice().range([h - m.b, m.t]);
+    y.ticks(5).forEach((v) => {
+      svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(v)).attr('y2', y(v)).attr('stroke', GRID);
+      svg.append('text').attr('x', m.l - 6).attr('y', y(v) + 4).attr('text-anchor', 'end').attr('class', 'cv-tick').text(v + '%');
+    });
+    thin(R.map((r) => r.d), x).forEach((d) => svg.append('text').attr('x', x(d)).attr('y', h - 8).attr('text-anchor', 'middle').attr('class', 'cv-tick').text(fd(d)));
+    const area = (lo, hi) => d3.area().x((r) => x(r.d)).y0((r) => y(lo(r))).y1((r) => y(hi(r)))(R);
+    svg.append('path').attr('d', area((r) => r.a, (r) => r.b)).attr('fill', NEG).attr('fill-opacity', 0.22);
+    svg.append('path').attr('d', area(() => 0, (r) => r.a)).attr('fill', NEG).attr('fill-opacity', 0.55);
+    svg.append('path').attr('d', d3.line().x((r) => x(r.d)).y((r) => y(r.a))(R)).attr('fill', 'none').attr('stroke', NEG).attr('stroke-width', 2).attr('stroke-linejoin', 'round');
+    const last = R[R.length - 1];
+    svg.append('circle').attr('cx', x(last.d)).attr('cy', y(last.a)).attr('r', 4).attr('fill', NEG).attr('stroke', 'var(--color-bg)').attr('stroke-width', 2);
+    svg.append('text').attr('x', x(last.d) + 8).attr('y', y(last.a) + 4).attr('class', 'cv-lab hi').text(last.a + '%');
+    const cross = svg.append('line').attr('y1', m.t).attr('y2', h - m.b).attr('stroke', AXIS).attr('opacity', 0);
+    svg.append('rect').attr('x', m.l).attr('y', 0).attr('width', w - m.l - m.r).attr('height', h).attr('fill', 'transparent')
+      .on('pointermove', (ev) => {
+        const [px] = d3.pointer(ev), r = R.reduce((a, b) => (Math.abs(x(b.d) - px) < Math.abs(x(a.d) - px) ? b : a));
+        cross.attr('x1', x(r.d)).attr('x2', x(r.d)).attr('opacity', 1);
+        f.show([fd(r.d) + ': ' + r.a + '% out, ' + r.maybe.length + '% questionable', namesLine('Biggest names out', r.out, 6), namesLine('Questionable', r.maybe, 4)].filter(Boolean), ev);
+      })
+      .on('pointerleave', () => { cross.attr('opacity', 0); f.hide(); });
+    legend(el, [{ color: 'rgba(212,98,43,.65)', label: 'Out' }, { color: 'rgba(212,98,43,.25)', label: 'Questionable or doubtful' }]);
+  });
+
+  dash.draw('injnow', (el) => {
+    const D = rows('injNow'); if (!D) return placeholder(el);
+    const p = P(), f = frame(el);
+    const T = [...D].sort((a, b) => b.out - a.out || b.maybe - a.maybe);
+    const w = Math.max(280, el.clientWidth), lab = Math.min(170, Math.round(w * 0.38)), valW = 40, rowH = 24, m = { t: 4, b: 20 };
+    const h = m.t + T.length * rowH + m.b;
+    const svg = mkSvg(el, w, h, 'Bar chart of the share of each team\'s roster value that is out or questionable today');
+    const x = d3.scaleLinear().domain([0, 1]).range([lab, w - valW]);
+    [0, 0.25, 0.5, 0.75, 1].forEach((v) => {
+      svg.append('line').attr('x1', x(v)).attr('x2', x(v)).attr('y1', m.t).attr('y2', h - m.b).attr('stroke', v === 0 ? AXIS : GRID);
+      svg.append('text').attr('x', x(v)).attr('y', h - 6).attr('text-anchor', 'middle').attr('class', 'cv-tick').text(pct(v));
+    });
+    const list = (ps) => ps.map((q) => q.player + ' $' + q.value);
+    T.forEach((r, i) => {
+      const y0 = m.t + i * rowH, hi = isHi(r.team, p), g = svg.append('g');
+      g.append('rect').attr('x', 0).attr('y', y0).attr('width', w).attr('height', rowH).attr('fill', 'transparent');
+      g.append('text').attr('x', lab - 8).attr('y', y0 + rowH / 2 + 4).attr('text-anchor', 'end').attr('class', hi ? 'cv-lab hi' : 'cv-lab').text(trunc(r.team, Math.floor(lab / (hi ? 7.4 : 6.6))));
+      const wOut = x(r.out) - x(0), wMay = x(r.maybe) - x(0), gap = wOut > 2 && wMay > 2 ? 2 : 0;
+      if (wOut > 0) g.append('rect').attr('x', x(0)).attr('y', y0 + 5).attr('width', Math.max(1, wOut)).attr('height', rowH - 10).attr('rx', 3).attr('fill', NEG).attr('fill-opacity', 0.85);
+      if (wMay > 0) g.append('rect').attr('x', x(r.out) + gap).attr('y', y0 + 5).attr('width', Math.max(1, wMay - gap)).attr('height', rowH - 10).attr('rx', 3).attr('fill', NEG).attr('fill-opacity', 0.3);
+      g.append('circle').attr('cx', x(r.top.share)).attr('cy', y0 + rowH / 2).attr('r', 4).attr('fill', 'var(--color-bg)').attr('stroke', 'var(--color-fg)').attr('stroke-width', 1.5);
+      g.append('text').attr('x', w - valW + 8).attr('y', y0 + rowH / 2 + 4).attr('class', 'cv-cell').text(pct(r.out));
+      if (hi) svg.append('rect').attr('x', 0.5).attr('y', y0).attr('width', w - 1).attr('height', rowH).attr('rx', 4).attr('fill', 'none').attr('stroke', teamColor(r.team, p)).attr('stroke-width', 1.5).style('pointer-events', 'none');
+      g.on('pointermove', (ev) => f.show([r.team, pct(r.out) + ' of $' + r.total + ' roster value out' + (r.maybe ? ', ' + pct(r.maybe) + ' questionable' : ''),
+        namesLine('Out', list(r.outPlayers), 6) || 'Nobody out', namesLine('Questionable', list(r.maybePlayers), 4), 'Top player: ' + r.top.player + ', ' + pct(r.top.share) + ' of value'].filter(Boolean), ev)).on('pointerleave', f.hide);
+    });
+    legend(el, [{ color: 'rgba(212,98,43,.85)', label: 'Out' }, { color: 'rgba(212,98,43,.3)', label: 'Questionable or doubtful' }, { color: 'var(--color-fg)', label: 'Top player\'s share (hollow)' }]);
+  });
+
+  dash.draw('injluck', (el) => {
+    const D = rows('injSeason'), S = rows('standings'); if (!D || !S) return placeholder(el);
+    const p = P(), f = frame(el), st = new Map(latestOf(S).map((r) => [r.team, r]));
+    const R = D.filter((r) => st.has(r.team)).map((r) => ({ team: r.team, v: r.outToStandings, pts: st.get(r.team).rotoTotal, rank: st.get(r.team).rotoRank }));
+    const w = Math.max(280, el.clientWidth), h = 400, m = { l: 36, r: 14, t: 14, b: 40 };
+    const svg = mkSvg(el, w, h, 'Scatter plot of season-average roster value lost to injury against current roto points, one dot per team');
+    const x = d3.scaleLinear().domain([0, d3.max(R, (r) => r.v) || 0.1]).nice().range([m.l + 6, w - m.r]);
+    const y = d3.scaleLinear().domain(d3.extent(R, (r) => r.pts)).nice().range([h - m.b, m.t]);
+    x.ticks(5).forEach((v) => {
+      svg.append('line').attr('x1', x(v)).attr('x2', x(v)).attr('y1', m.t).attr('y2', h - m.b).attr('stroke', GRID);
+      svg.append('text').attr('x', x(v)).attr('y', h - m.b + 15).attr('text-anchor', 'middle').attr('class', 'cv-tick').text(pct(v));
+    });
+    y.ticks(5).forEach((v) => {
+      svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(v)).attr('y2', y(v)).attr('stroke', GRID);
+      svg.append('text').attr('x', m.l - 6).attr('y', y(v) + 4).attr('text-anchor', 'end').attr('class', 'cv-tick').text(v);
+    });
+    svg.append('text').attr('x', (m.l + w - m.r) / 2).attr('y', h - 5).attr('text-anchor', 'middle').attr('class', 'cv-tick').text('Average share of roster value out');
+    const mx = d3.mean(R, (r) => r.v), my = d3.mean(R, (r) => r.pts);
+    svg.append('line').attr('x1', x(mx)).attr('x2', x(mx)).attr('y1', m.t).attr('y2', h - m.b).attr('stroke', AXIS).attr('stroke-dasharray', '4 3');
+    svg.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(my)).attr('y2', y(my)).attr('stroke', AXIS).attr('stroke-dasharray', '4 3');
+    // Label where there is room, followed teams first; the rest are on hover
+    const boxes = R.map((r) => [x(r.v) - 7, y(r.pts) - 7, x(r.v) + 7, y(r.pts) + 7]);
+    const order = [...R].sort((a, b) => isHi(b.team, p) - isHi(a.team, p) || Math.abs(b.v - mx) - Math.abs(a.v - mx));
+    order.forEach((r) => {
+      const hi = isHi(r.team, p), t = trunc(r.team, hi ? 26 : 20), tw = Array.from(t).length * (hi ? 7 : 6.3), cx = x(r.v), cy = y(r.pts), own = boxes[R.indexOf(r)];
+      const spots = [[cx + 9, cy + 4, 'start'], [cx - 9, cy + 4, 'end'], [cx, cy - 10, 'middle'], [cx, cy + 18, 'middle'], [m.l + 4, cy - 12, 'start'], [m.l + 4, cy + 20, 'start']];
+      for (const [tx, ty, an] of spots) {
+        const x0 = an === 'start' ? tx : an === 'end' ? tx - tw : tx - tw / 2, b = [x0, ty - 10, x0 + tw, ty + 3];
+        if (b[0] < m.l || b[2] > w || b[1] < 0 || b[3] > h - m.b) continue;
+        if (boxes.some((o) => o !== own && b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1])) continue;
+        boxes.push(b);
+        svg.append('text').attr('x', tx).attr('y', ty).attr('text-anchor', an).attr('class', hi ? 'cv-lab hi' : 'cv-tick').text(t);
+        break;
+      }
+    });
+    [...R].sort((a, b) => isHi(a.team, p) - isHi(b.team, p)).forEach((r) => {
+      const g = svg.append('g');
+      g.append('circle').attr('cx', x(r.v)).attr('cy', y(r.pts)).attr('r', 13).attr('fill', 'transparent');
+      g.append('circle').attr('cx', x(r.v)).attr('cy', y(r.pts)).attr('r', isHi(r.team, p) ? 7 : 5).attr('fill', teamColor(r.team, p)).attr('stroke', 'var(--color-panel)').attr('stroke-width', 2);
+      g.on('pointermove', (ev) => f.show([r.team, num(r.pts) + ' roto points (' + ord(r.rank) + ')', pct(r.v) + ' of roster value out on an average day (league ' + pct(mx) + ')'], ev)).on('pointerleave', f.hide);
+    });
+    teamLegend(el, p, [{ color: AXIS, label: 'League average', dash: true }]);
+  });
+
+  dash.draw('injheat', (el) => {
+    const D = rows('injWeekly'), S = rows('injSeason'); if (!D || !S) return placeholder(el);
+    const p = P(), f = frame(el), weeks = [...new Set(D.map((r) => r.week))].sort(), avg = new Map(S.map((r) => [r.team, r.out]));
+    const teams = [...avg.keys()].sort((a, b) => avg.get(b) - avg.get(a)), by = new Map(D.map((r) => [r.team + '|' + r.week, r]));
+    const w = Math.max(300, el.clientWidth), lab = Math.min(200, Math.round(w * 0.28)), ext = 40, rowH = 24, hd = 26, cw = (w - lab - ext) / weeks.length;
+    const h = hd + teams.length * rowH + 4, every = Math.ceil(42 / cw);
+    const svg = mkSvg(el, w, h, 'Heatmap of the average share of each team\'s roster value that was out, by week');
+    weeks.forEach((k, i) => { if (i % every === 0 && (cw >= 42 || i < weeks.length - 1)) svg.append('text').attr('x', lab + cw * (i + 0.5)).attr('y', 16).attr('text-anchor', 'middle').attr('class', 'cv-tick').text(fd(pd(k))); });
+    svg.append('text').attr('x', w - ext / 2).attr('y', 16).attr('text-anchor', 'middle').attr('class', 'cv-h').text('Avg');
+    teams.forEach((t, r) => {
+      const y0 = hd + r * rowH, hi = isHi(t, p);
+      svg.append('text').attr('x', lab - 8).attr('y', y0 + 15).attr('text-anchor', 'end').attr('class', hi ? 'cv-lab hi' : 'cv-lab').text(trunc(t, Math.floor(lab / (hi ? 7.8 : 7.2))));
+      weeks.forEach((k, i) => {
+        const c = by.get(t + '|' + k); if (!c) return;
+        const g = svg.append('g');
+        g.append('rect').attr('x', lab + i * cw + 1).attr('y', y0).attr('width', Math.max(2, cw - 2)).attr('height', rowH - 2).attr('rx', 3).attr('fill', NEG).attr('fill-opacity', 0.05 + 0.75 * Math.min(1, c.out / 0.8));
+        if (cw >= 26) g.append('text').attr('x', lab + cw * (i + 0.5)).attr('y', y0 + 15).attr('text-anchor', 'middle').attr('class', 'cv-cell').text(Math.round(c.out * 100));
+        g.on('pointermove', (ev) => f.show([t, 'Week of ' + fd(pd(k)) + (c.days < 7 ? ' (' + c.days + ' days of reports)' : '') + ': ' + pct(c.out) + ' out', namesLine('Most value lost', c.who, 4) || 'Nobody of value out'], ev)).on('pointerleave', f.hide);
+      });
+      svg.append('text').attr('x', w - ext / 2).attr('y', y0 + 15).attr('text-anchor', 'middle').attr('class', 'cv-cell').text(pct(avg.get(t)));
+      if (hi) svg.append('rect').attr('x', 0.5).attr('y', y0 - 1).attr('width', w - 1).attr('height', rowH).attr('rx', 4).attr('fill', 'none').attr('stroke', teamColor(t, p)).attr('stroke-width', 1.5).style('pointer-events', 'none');
+    });
+  });
+
+  dash.draw('injcostly', (el) => {
+    const D = rows('injCostly'); if (!D) return placeholder(el);
+    const p = P(), mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    const grid = mk('div', 'bg-grid');
+    D.forEach((c) => {
+      const card = mk('div', 'bg-card' + (isHi(c.owner, p) ? ' hi' : '')), shot = mk('div', 'bg-shot'), initials = c.player.split(/\s+/).map((s) => s[0]).slice(0, 2).join('');
+      if (c.espnId) {
+        const img = document.createElement('img');
+        img.alt = c.player; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer';
+        img.src = 'https://a.espncdn.com/i/headshots/nba/players/full/' + c.espnId + '.png';
+        img.onerror = () => { shot.replaceChildren(document.createTextNode(initials)); };
+        shot.appendChild(img);
+      } else shot.textContent = initials;
+      const body = mk('div', 'bg-body'), line = mk('div', 'bg-line');
+      line.append(mk('b', null, '$' + c.value), document.createTextNode(' value · '), mk('b', null, String(c.days)), document.createTextNode(' of ' + c.of + ' days out'));
+      body.append(mk('div', 'bg-team', c.owner || 'Free agent'), mk('div', 'bg-player', c.player), line,
+        mk('div', 'bg-meta', (c.current ? 'Out now' + (c.note ? ' (' + c.note.toLowerCase() + ')' : '') : 'Last out ' + fd(pd(c.last))) + (c.paid != null ? ' · drafted for $' + c.paid : '')));
+      card.append(shot, body);
+      grid.appendChild(card);
+    });
+    el.replaceChildren(grid);
+  });
 })();

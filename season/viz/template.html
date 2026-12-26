@@ -136,6 +136,20 @@
     <div class="cv-card"><h3 id="contrib-h">Who carries each category</h3><p class="cv-muted">Share of the team's season total by player. FG% and FT% show share of attempts. Totals use today's roster for the whole season, so they include games played before a player joined.</p><div class="cv-chart" id="contrib" data-draw="contrib" data-source="players">—</div></div>
   </section>
 
+  <section class="cv-sec" id="injury-section">
+    <div class="cv-sec-head">
+      <h2 id="injury-h">Injuries</h2>
+      <p class="cv-muted">From Yahoo's injury report, saved every morning from {{INJ_FROM}} to {{INJ_ASOF}}. Out means listed as out with an injury or illness; rest, personal absences and suspensions don't count. A player's value is his preseason per-game projection turned into draft dollars by rank, so a star counts for a lot and a replacement-level player counts for $0.</p>
+    </div>
+    <div class="cv-card"><h3 id="injtop-h">How much of the top 100 is hurt</h3><p class="cv-muted">Share of the preseason top 100 players on each day's report. Using the preseason list keeps hurt players in the count after they slide down the current rankings.</p><div class="cv-chart" id="injtop" data-draw="injtop" data-source="injTop">—</div></div>
+    <div class="cv-two">
+      <div class="cv-card"><h3 id="injnow-h">Roster value hurt right now</h3><p class="cv-muted">Share of each team's roster value that is out, with the questionable share in the lighter shade. The hollow mark is how much of the team rides on its single most valuable player.</p><div class="cv-chart" id="injnow" data-draw="injnow" data-source="injNow">—</div></div>
+      <div class="cv-card"><h3 id="injluck-h">Injury luck vs roto points</h3><p class="cv-muted">Right means more value lost to injury over the season so far. High means more roto points. Upper right is winning despite injuries; lower left is healthy but behind.</p><div class="cv-chart" id="injluck" data-draw="injluck" data-source="injSeason standings">—</div></div>
+    </div>
+    <div class="cv-card"><h3 id="injheat-h">Value out by week</h3><p class="cv-muted">Average share of each team's roster value that was out, by week starting Monday, using the roster it had each day. Darker is worse. Sorted by season average.</p><div class="cv-chart" id="injheat" data-draw="injheat" data-source="injWeekly injSeason">—</div></div>
+    <div class="cv-card"><h3 id="injcostly-h">Most expensive absences</h3><p class="cv-muted">Players ranked by preseason value × days out since {{INJ_FROM}}, whoever had them at the time. The team shown is the current owner.</p><div id="injcostly" data-draw="injcostly" data-source="injCostly">—</div></div>
+  </section>
+
   <section class="cv-sec" id="hindsight-section">
     <div class="cv-sec-head">
       <h2 id="hindsight-h">What could have been</h2>
