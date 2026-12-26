@@ -1,0 +1,11 @@
+# Morning editorial — 2026-12-26
+
+Christmas belonged to Victor Wembanyama: 41 points, 13 rebounds, two blocks and a 19-of-22 night at the line as the Spurs beat the Knicks. By the per-game model it was slightly *below* projection (-1.5), mostly from 10-of-24 shooting, which shows how high Wemby's bar sits. Finn's VJ Edgecombe chipped in 21 on 8-of-12, while Shai Gilgeous-Alexander's 38-7-3-3 lifted Bitsketball's top-third odds two points. For Shut Up and Jam, only Bam played, and his 3-of-10 night (-13.2) was the third-worst line in the league.
+
+The race is tight between your two teams: Finn is at 85 and in second, you're at 84.5 and Billy is at 93.5. Your steals race with Billy is now an exact tie, worth half a point each. FG% is a dead heat too: you're .0001 ahead of the tinkerballers after taking that point back. Finn picked up a points spot but gave back an assist point, and now trails Grilled by three assists. By Sunday the projection has Billy 92, Finn 85, you 84. Billy still leads the title odds 42% to your 37%, and Finn's top-third chance rose to 67%.
+
+The headlines are all about health. ESPN ruled Garland out for Saturday and says he could miss more time. Luka's next chance is Sunday against Memphis. A Heavy.com headline says Mark Daigneault shared "good news" on Chet Holmgren's return; the Thunder's original timeline (8-10 weeks from late October) points to about now, but I couldn't confirm the details. ClutchPoints reports Wembanyama had an ankle scare during his 41-point night. He isn't on any injury list, but it's worth a look Sunday.
+
+Strategy for the Dec 28 lock: this is the weekend to set it, so check everything with `npm run lineup`. For you, the questions are Garland (use `--bench` if he's still out Sunday), whether Franz (Dec 29) and Chet are worth a partial week, and whether Kris Murray earns Bey's spot. For Finn, Keaton Wagler is expected to start while Garland is out (ESPN), which makes him a real option for Finn's lineup, and da Silva's role is due to shrink once Franz and Banchero return. That's the open question due Monday.
+
+Tonight's eight games include six of yours and four of Finn's. Watch the Grizzlies–Clippers game without Garland. Wagler's minutes there are the clearest early signal for Finn's Monday decision.
