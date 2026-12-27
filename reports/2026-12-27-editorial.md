@@ -1,0 +1,11 @@
+# Morning editorial — 2026-12-27
+
+Cooper Flagg had the line of the night, 41 points and 15 assists on 15-of-16 at the line, and it pushed Billy up to 95. For our two teams it was a quiet Saturday. Shut Up and Jam went +4.0 against projection: Saddiq Bey had 17 and 8, and Immanuel Quickley added four steals despite a 7-of-22 night. Jalen Suggs went 2-of-15 but chipped in four steals too. Finn went +7.0, led by Trae Young's 10 assists and four steals.
+
+The bad shooting cost you on FG%, which dropped two spots, from 10 points to 8. You're now 83, Finn is 85.5 and Billy 95. The steals were the bright spot: you're 12th in that category again, eight clear of Billy. Your other tight race is 3PM, seven behind New Day. Finn is in a dead heat for assists with Grilled (exactly tied) and is one steal ahead of vincemvpcarter. Billy's title odds rose to 43% against your 35%, and Finn's top-third chance is up to 68%.
+
+The injury news hits both teams tonight. Wembanyama sprained his left ankle on Christmas when Karl-Anthony Towns stepped into his landing space (ESPN), and the Spurs list him as doubtful against Atlanta. His next chance after that is Tuesday at Memphis. Luka is also doubtful (ESPN calls a second straight absence likely), and Garland is questionable. One correction from yesterday: I called Franz Wagner a partial week, which was wrong. Orlando doesn't play Monday, so if he's back on ESPN's Dec 29 date he gets a full four-game week.
+
+Tonight's the Sunday lock check, so run `npm run lineup` again after tonight's games and injury news. This morning's solver run is a first look. For you, it's 83.7 expected points with Luka, Quickley, Franz, Bridges, Bam, Suggs, Maluach, Bey and Scheierman, with Garland and Chet benched. Reed or Sharpe for Maluach is nearly a wash (-0.04 and -0.08). For Finn, it's 85.8 with Wembanyama at C on 2.8 expected games. Wagler for Hart is only -0.14, so Garland's status will decide that one. If Wemby's ankle turns into a multi-game absence, rerun with `--bench "Victor Wembanyama"` before locking.
+
+Tomorrow the open question on da Silva comes due, and Franz's return will be the first real test of it. Twelve games tonight; enjoy the last night of a long holiday week.
