@@ -2593,6 +2593,114 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-21 21:08",
+      "type": "add_drop",
+      "team": "Cole is like that",
+      "add": [],
+      "drop": [
+        {
+          "name": "Naji Marshall",
+          "nbaTeam": "DAL",
+          "pos": [
+            "SG",
+            "SF",
+            "PF"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23 23:42",
+      "type": "add_drop",
+      "team": "the tinkerballers 🧚🏼‍♀️🌸🎀",
+      "add": [
+        {
+          "name": "Sam Merrill",
+          "nbaTeam": "CLE",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": []
+    },
+    {
+      "date": "2026-12-25 23:03",
+      "type": "trade",
+      "note": "Reverses the Dec 20 trade: Scheierman back to Finn, Wagler back to Shut Up and Jam Gaiden.",
+      "moves": [
+        {
+          "name": "Baylor Scheierman",
+          "nbaTeam": "BOS",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "to": "Finn will turn Bert into bacon"
+        },
+        {
+          "name": "Keaton Wagler",
+          "nbaTeam": "LAC",
+          "pos": [
+            "SG"
+          ],
+          "to": "Shut Up and Jam Gaiden"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26 11:35",
+      "type": "add_drop",
+      "team": "Fishy Achilles",
+      "add": [
+        {
+          "name": "Ryan Kalkbrenner",
+          "nbaTeam": "CHA",
+          "pos": [
+            "C"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": [
+        {
+          "name": "Bennett Stirtz",
+          "nbaTeam": "OKC",
+          "pos": [
+            "PG"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28 05:34",
+      "type": "add_drop",
+      "team": "Grilled Teampura",
+      "add": [
+        {
+          "name": "Tobias Harris",
+          "nbaTeam": "SAS",
+          "pos": [
+            "PF"
+          ],
+          "via": "FA"
+        }
+      ],
+      "drop": [
+        {
+          "name": "Alex Caruso",
+          "nbaTeam": "OKC",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "status": "Q"
+        }
+      ]
     }
   ]
 }
