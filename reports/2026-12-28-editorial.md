@@ -1,0 +1,11 @@
+# Morning editorial — 2026-12-28
+
+Tyrese Maxey won Sunday night with 39 points and seven threes for Grilled, but the better news was closer to home. Shut Up and Jam finished the week strong: Paul Reed went 15-11 with three blocks, and Bam Adebayo bounced back with 26 and 10 on 9-of-14. That was +14.4 for the night. Finn's side went +10.1, behind Brandon Miller's 33 and Trae Young's 24 and 13. Miller's nights are why the Mitchell trade has stopped bleeding: the FOMO gap is down to 88 from a peak of 97.
+
+The week ends with Billy at 92, Finn 86 and you 84. Your FG% recovered a point after Bam's efficient night, and your steals point is holding. Billy's title odds rose to 47%, yours held at 35%, and Finn's top-third chance is up to 70%. Billy's injury list also grew: Naz Reid, Brandon Ingram, Baba Miller and Kyshawn George are all out. That's worth watching over the next few weeks.
+
+Today is lock day, so here's what the solver says (`npm run lineup`, run this morning). Yours: Luka, Quickley, Franz, Bridges, Bam, Garland, Suggs, Bey and Scheierman, for 84.4 expected points. Luka, Garland and Franz each project for 2.8 of 4 games, since ESPN has all three due back this week. The one real decision is Garland. Starting Maluach instead is only 0.3 points worse (84.1). If you want to be pessimistic about the ankle, as you usually prefer, that's a cheap hedge. Kris Murray picked up a back injury and stays on the bench. For Finn: Trae, Hart, Braun, Miller, Wembanyama, Edgecombe, Tre Jones, Amen and da Silva, for 86.2 expected. Keaton Wagler for Hart is an exact coin flip (-0.00). Wemby is a start even after reports that he called these the worst sprains of his life (EssentiallySports). Benching him entirely only drops Finn to 83.8, so even a game or two from him is worth the risk.
+
+The da Silva open question came due today and got pushed a week. Franz and Banchero are both expected back Tuesday, and next Monday will show whether da Silva keeps his starting minutes. One housekeeping item: once you've locked, paste this week's Yahoo rosters so the daily projections use the right lineups.
+
+Four games tonight, but no Orlando, Lakers, Clippers or Spurs. Our injured stars are all aiming for Tuesday, so the week really starts then.
