@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 11 (Besperris): small sell high; expects top 50 with Jaylen Brown back; Besperris calls it close to even money, so no urgency for Finn. Dec 11 (Lloyd): a quiet 7-point night in 30 minutes, played while sick (per Nick Nurse); his production has dipped over the last two weeks but "he's exceeded my expectations." Nov 25: top 40 over two weeks with Embiid and Jaylen Brown out. Brown is still out, which keeps his volume up. For Finn: hold and keep starting him.
+Dec 28 (Lloyd): out of his slump with a good shooting night, "so that's good to see." Embiid is back and Jaylen Brown is playing, so his usage no longer has their absences behind it. Besperris (Dec 11) expected top 50 even with Brown back. For Finn: hold and keep starting him.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: shooting, minutes
+- **Stat:** 37 min, 16-5-4, 4 threes, 1 stl, 1 blk, 6/11 FG. [55:11]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

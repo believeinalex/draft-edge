@@ -2,11 +2,18 @@
 
 ## Current take
 
-Dec 17 (Lloyd): the Hachimura/Jones/Dunn trade opens a starting spot that could go to Wagler or Max Strus; Lloyd "doesn't mind" a flyer but expects you'll "probably be disappointed." He has yet to play 30 minutes in a game. Earlier: Lloyd called him a free-throw-driven line and not a 12-team player unless he reaches 30 minutes (Nov 16, Dec 11). For Shut Up and Jam: a speculative add; keep him only if the minutes jump to 30+ after the trade. He hurts FG%.
+Dec 28 (Lloyd): easily his best numbers, but benched at halftime for Jalen Pickett and not needed in 12-team leagues; "with Garland out, like maybe there's some hope." Ingram and Baba Miller should be back soon. Box scores show 28, 31, 17 and 24 minutes in his last four games. For Shut Up and Jam: a bench stash tied to Garland's absence; he hurts FG%.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role, usage, shooting
+- **Reported:** Second straight start, but Jalen Pickett started the second half in his place. [55:49]
+- **Stat:** 24 min, 19-5-5, 4 threes, 6/17 FG on 33% usage. [56:03]
+- **Analysis:** The benching wasn't because he played poorly. "I don't think that you need to be rostering him necessarily in 12 team leagues." [55:56-56:12]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

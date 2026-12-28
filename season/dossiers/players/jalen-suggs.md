@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): another bad shooting night (16% FG, 5 turnovers), but "you still have to hold him," and Lloyd doesn't expect Kevin Porter Jr. to take his minutes. Dec 11 (Lloyd): borderline in 12-team category leagues. For Shut Up and Jam: a drop candidate at the next lock only if a clearly better add is there; check `npm run lineup` first.
+Dec 28 (Lloyd): lower usage this time but he "added the three steals"; "pretty good," just not as good as his recent run. That is warmer than Dec 11 (borderline in 12-team category leagues) and Dec 17 ("you still have to hold him"). For Shut Up and Jam: start him; the steals carry him when the shot doesn't.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: usage, defense
+- **Stat:** 31 min, 9-2-3, 3 stl, 1 blk, 1/6 threes. [23:04]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

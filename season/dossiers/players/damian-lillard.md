@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11: out, no timeframe. Nov 25: 29 pts, 6 ast, 2 stl, 10/10 FT but 35% FG; top 40 over last two weeks. Recovering after bad FT games.
+Dec 28: still out (calf). Lloyd notes a cryptic Instagram story that might hint at a return soon; nothing confirmed.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Speculation:** Posted "cryptic I'm back sort of type Instagram stories, meaning maybe he's returning soon. I don't know." [39:59]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

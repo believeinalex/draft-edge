@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): efficiency below last season's. Dec 11 (Besperris): buy low again; expects top 6 or better as one of FG%, FT% or steals recovers. Dec 11 (Lloyd): first round maybe, not top 7. Nov 25: Shai 32-3-5, 5/7 FT, 2 blk; 26th. Lloyd: a bit of a buy low but unlikely to land him for a top 20 player. Elite volume. Nov 16 (Lloyd): 22nd; a buy-low. Besperris (Nov 19): a buy low; expects top-5 by January as his twos and free throws recover.
+Dec 28: sat out Dec 27; Yahoo moved him from out to questionable (ankle) on Dec 28. Dec 17 (Lloyd): efficiency below last season's. Dec 11 (Besperris): buy low again; expects top 6 or better as one of FG%, FT% or steals recovers. Dec 11 (Lloyd): first round maybe, not top 7. Nov 25: Shai 32-3-5, 5/7 FT, 2 blk; 26th. Lloyd: a bit of a buy low but unlikely to land him for a top 20 player. Elite volume. Nov 16 (Lloyd): 22nd; a buy-low. Besperris (Nov 19): a buy low; expects top-5 by January as his twos and free throws recover.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out against Houston. [1:29]
+- **Analysis:** Lloyd doesn't expect all of OKC's Sunday absences to continue. [2:59]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

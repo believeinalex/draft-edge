@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): back to 19 reserve minutes; "feel very okay about dropping" him. This supersedes the Dec 11 hold-while-Draymond-is-out view. For Finn: a drop at the next Monday lock.
+Dec 28 (Lloyd): "a disaster": two straight games of 5 or 6 minutes. Lloyd would hold only through Monday Dec 28, when Draymond Green and Horford should be out, "and then it's a clear" drop. For Finn: a bench player this week and the first cut once Monday's game is played, for the next lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: minutes, role
+- **Stat:** 6 min, 2-2. [53:03]
+- **Analysis:** Hold for Monday because of the absences, then drop. [53:12-53:31]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

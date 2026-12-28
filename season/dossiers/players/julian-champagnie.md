@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd: stream only (Oct 22, Nov 5). Nov 16 (Lloyd): stream only; very over-rostered.
+Dec 28 (Lloyd): opinion unchanged: streamable. Lloyd: stream only (Oct 22, Nov 5). Nov 16 (Lloyd): stream only; very over-rostered.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** 23 min in a blowout, 11-8, 3 threes. [37:17]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): 15-7 but fewer minutes than Oso Ighodaro, a new wrinkle; Lloyd is still not dropping him. Dec 11 (Lloyd): an easy 12-team category hold after 28 minutes. That reversed his November drop calls. December box scores: 8.1 pts, 8.3 reb, 57% FG, few blocks. For Shut Up and Jam: hold, but watch whether Ighodaro keeps taking minutes.
+Dec 28: Lloyd didn't discuss him, only the Suns' four quality games in six nights. Box scores show 22, 23, 17 and 18 minutes in his last four games, against 25, 23, 27 and 29 for Ighodaro. Dec 17 (Lloyd): not dropping him, but Ighodaro's minutes are "an interesting little switch." For Shut Up and Jam: a schedule play this week with a shrinking role.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Suns play four quality games in the next six nights (Dec 28-Jan 2), by Lloyd's count; he named Goodwin and Gillespie, not Maluach. [1:02:48]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

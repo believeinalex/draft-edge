@@ -2,11 +2,18 @@
 
 ## Current take
 
-Dec 11 mailbag (Lloyd): hold; starter at 30 minutes, top-90 upside soon and a top-70 stretch likely around Feb-Mar. Dec 11 (Lloyd): add; usage real, shooting not. Nov 25: bad game (6-2-1 stl in 23 min, foul trouble); Lloyd said give him 2-3 weeks and hold. Lloyd: his favourite of the rookie guards, though not starting; hold through Thanksgiving despite the Nets' 2-game week 4.
+Dec 28 (Lloyd): keep holding; "close to a top 100 guy rest of season." Minutes were limited on the back-to-back from an injury Lloyd says is three months old.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: minutes, outlook
+- **Reported:** Played both ends of a back-to-back on a minutes limit. [23:54]
+- **Stat:** 28 min, 10-2-5 with a three, a steal and a block, 3/8 FG. [25:02]
+- **Analysis:** "We're not that worried about it." [25:09]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

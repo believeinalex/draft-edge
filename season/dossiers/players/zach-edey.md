@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): a must add at 26 minutes. Nov 25: Edey played 9 min with ankle soreness (7-4, 2 blk, 21 fantasy points). Lloyd wouldn't drop; thinks Memphis is being cautious and it may be a Thanksgiving rest. Lloyd expected his minutes to ramp up (Oct 22) and saw signs on Nov 4 (25 min). Season check (HTB through Nov 5): 20.7 mpg, 8.1 reb, 1.6 blk, 55.3% FG, 141st. A buy-low target in the Edey open questions (Nov 9) if Drew will sell at his current rank.
+Dec 28 (Lloyd): holding him through a two-game week; the minutes and usage are both coming up, which is "incredibly useful."
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: minutes, schedule
+- **Stat:** 23 min on a back-to-back, 12-11, 3 blk on 17% usage. [58:54]
+- **Analysis:** "I'm just not going to drop him." [59:31]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

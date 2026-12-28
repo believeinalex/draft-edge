@@ -2,11 +2,18 @@
 
 ## Current take
 
-Lloyd: good peripherals, shaky two-point shooting. Old Man Squad buy low that hit: 16th over the last week (Nov 19).
+Dec 28 (Lloyd): still a bit of a buy low. Back in the starting lineup with Kris Murray out, and the minutes (27, up from about 21) should keep rising.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: minutes, role
+- **Reported:** Started with Kris Murray out. [58:08]
+- **Stat:** 27 min, 14-2-3, no steals or blocks. [58:24]
+- **Analysis:** "It'll keep going up. He's still a bit of a buy low." Don't drop him for schedule reasons. [58:35, 1:02:23]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

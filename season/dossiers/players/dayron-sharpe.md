@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): another big 34-minute game (9-10-6, steal, block); one of the season's best surprise stories. Dec 11 (Lloyd): still holding; the risk is a rumoured Randle-for-Sabonis trade that would cut his minutes, which Lloyd says not to act on. For Shut Up and Jam: hold as a rebounds, steals and blocks piece.
+Dec 28 (Lloyd): "a real surprise"; very good again with strong shooting, though no steals or blocks. Dec 11 (Lloyd): the risk was a rumoured Randle-for-Sabonis trade that would cut his minutes. For Shut Up and Jam: hold as a rebounds and FG% piece.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 28 min, 11-8-6, 5/6 FG, no steals or blocks. [25:26]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

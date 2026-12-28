@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): a streamer, not an add.
+Dec 28 (Lloyd): more minutes if Kuminga misses time, still "just deep league stuff." Dec 17 (Lloyd): a streamer, not an add.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 23 min, 5-11, 1 blk. [50:05]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

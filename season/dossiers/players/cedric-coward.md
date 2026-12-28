@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Besperris): pulled from the sell list after the Jerome injury; safer floor. Dec 11 mailbag (Lloyd): more usage, less efficiency with Jerome out; keep over a Markkanen swap. Nov 25: 14-10 with steal and block; Lloyd expects some cooling. Lloyd is bullish.
+Dec 28 (Lloyd): not his best night. Dec 11 (Besperris): pulled from the sell list after the Jerome injury; safer floor. Dec 11 mailbag (Lloyd): more usage, less efficiency with Jerome out; keep over a Markkanen swap. Nov 25: 14-10 with steal and block; Lloyd expects some cooling. Lloyd is bullish.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: shooting
+- **Stat:** 33 min, 16-5-1, 5/16 FG. [59:39]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

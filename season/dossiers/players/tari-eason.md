@@ -4,11 +4,17 @@
 
 ## Current take
 
-Nov 25: bench role, 15 min, 7-2; needs an injury to start; Lloyd says only hold if team is flying. Lloyd (Nov 15 recap): a one-game spike.
+Dec 28 (Lloyd): holding for now, but a back-of-roster player who needs an absence to push up. Nov 25: bench role, 15 min, 7-2; needs an injury to start; Lloyd says only hold if team is flying. Lloyd (Nov 15 recap): a one-game spike.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role, usage
+- **Stat:** 25 min, 11-7, 3 stl, 4/5 FG on 15% usage. [6:03]
+- **Analysis:** When Houston is healthy he needs "something a little random" to deliver good numbers. [6:12]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

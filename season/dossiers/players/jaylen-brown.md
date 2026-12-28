@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11: still out. Nov 25: left again with hamstring tightness after one game back; imaging done; Lloyd expects zero of the next four games. Strong. Nov 16 (Lloyd): top-40 pace despite lower usage. Besperris (Nov 19): a trade chip for Miller or Lendeborg.
+Dec 28 (Lloyd): "a gigantic" buy low: 189th over two weeks, still coming back from the hamstring and playing poorly on top of it.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: trade, outlook
+- **Stat:** 31 min, 12-8, 2 stl, 4/13 FG. [54:39]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

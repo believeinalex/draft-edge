@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): 32 minutes as a starter, 9-9 and a block on bad shooting; Lloyd sees more fantasy upside in him than in Tristan da Silva. Dec 11 (Lloyd): starting in a double-big look, useful for rebounds, blocks and FG% builds. December box scores: 8.3 pts, 7.7 reb, 1.7 blk, 55% FG. For Shut Up and Jam: a blocks and rebounds piece while Orlando's forwards are out.
+Dec 28: out for the season (Lloyd mentions it; Yahoo lists OFS, pectoral). Shut Up and Jam dropped him Dec 20.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Ruled out for the season, per Lloyd's aside on Vučević. [22:42]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

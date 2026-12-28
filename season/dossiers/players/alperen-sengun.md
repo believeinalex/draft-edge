@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: another triple-double (23-11-11, 50 FP) with no defense; as expected. Lloyd: top 10 so far; the benching worry hasn't happened. Nov 16 (Lloyd): fine. Besperris (Nov 19): sell high; FT% (74% vs a 69% career norm) and FG% should regress.
+Dec 28 (Lloyd): a top-15 player who "really has taken a step up." Nov 25: another triple-double (23-11-11, 50 FP) with no defense; as expected. Lloyd: top 10 so far; the benching worry hasn't happened. Nov 16 (Lloyd): fine. Besperris (Nov 19): sell high; FT% (74% vs a 69% career norm) and FG% should regress.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 40 min, 36-18-4, 2 stl, 2 blk, 9/10 FT, 13/27 FG. [4:20]
+- **Analysis:** "He has been excellent this season." [4:32]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

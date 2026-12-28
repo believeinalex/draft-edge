@@ -4,11 +4,18 @@
 
 ## Current take
 
-Dec 17 (Lloyd): only 21 minutes in a blowout; the minutes problem continues. Dec 11 (Besperris): doesn't expect him to reach the top 30; listed as an 80-90 range player. Dec 11 (Lloyd): only 27 minutes (12-8, 2 stl, 1 ast); "frustrated and confused." The minutes drop (about five fewer than last season, with VanVleet back) is the problem. Nov 25 had been better (36 min, 18-10-4). Besperris (Nov 19) expected a 40-50 finish. For Finn: still his biggest underperformer against projection. Hold rather than sell at the bottom, but stop expecting the draft-day ranking while VanVleet is healthy.
+Dec 28 (Lloyd): "absolutely" a disappointment; usage is way down, minutes are down about seven a game by his count, and the steals and blocks haven't come up. He worries something unexplained is behind it. Dec 17 and Dec 11 (Lloyd) raised the same minutes problem; Besperris (Dec 11) puts him in the 80-90 range. For Finn: still start him, but stop expecting the draft-day ranking while VanVleet is healthy; don't sell at the bottom.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: minutes, usage, defense
+- **Stat:** 32 min, 11-10-2, 1 stl, 3/6 FG, 5/6 FT. He fouled out, per the box score; Lloyd doesn't mention it. [4:53]
+- **Stat:** Lloyd says he is hitting about 40% of his threes this season. [5:00]
+- **Analysis:** "I'm a little worried that there is something that is causing some of this problem." He calls Durant and Thompson his two miscalculations. [5:00-5:16]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

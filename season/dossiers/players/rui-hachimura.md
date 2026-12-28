@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): traded to Denver; may start there eventually but not a 12-team player. Lloyd: playing well. Nov 16 (Lloyd): reverses 'playing well'; now a drop.
+Dec 28: still out ill; Derrick Jones Jr. started in his place. Dec 17 (Lloyd): traded to Denver; may start there eventually but not a 12-team player. Lloyd: playing well. Nov 16 (Lloyd): reverses 'playing well'; now a drop.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out against Indiana with an illness (the captions garble the name; ESPN and Yahoo list Hachimura's illness). [46:20-46:30]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

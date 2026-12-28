@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd went from a hold (Oct 22) to drop (Nov 5). Nov 16 (Lloyd): big game, small role.
+Dec 28: sat out Dec 27 on a back-to-back. Lloyd went from a hold (Oct 22) to drop (Nov 5). Nov 16 (Lloyd): big game, small role.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: rest
+- **Reported:** Out against Philadelphia on a back-to-back. [55:33]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

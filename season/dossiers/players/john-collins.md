@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): still expects him to be a drop once Detroit is healthy. Dec 11 (Lloyd): hold for now; loses value when Duren and Reed return. Lloyd: drop.
+Dec 28 (Lloyd): out (Yahoo lists his ankle) and likely to miss "a period of time"; Lloyd expects Duren back first. Fine to drop if you lack an injury slot, since he doesn't see a 12-team player anyway.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out against Portland. [41:59]
+- **Speculation:** "It does look like Johnny is going to be out for a period of time." [41:59]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

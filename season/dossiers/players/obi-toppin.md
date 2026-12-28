@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd (Nov 7): a week-4 streamer and priority add in category leagues (10-and-6 with good percentages, 4 games). Earlier call was drop. Nov 16 (Lloyd): reverses his Nov 7 week-4 streamer/priority-add call; now a drop.
+Dec 28 (Lloyd): a good start in a blowout with regulars out; not reading anything into it. Lloyd (Nov 7): a week-4 streamer and priority add in category leagues (10-and-6 with good percentages, 4 games). Earlier call was drop. Nov 16 (Lloyd): reverses his Nov 7 week-4 streamer/priority-add call; now a drop.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** Started: 23 min, 13-4-2, 3 threes, 4/5 FG. [44:25]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

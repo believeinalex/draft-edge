@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Besperris): sell high; steals and FT% unsustainable. Lloyd: not 12-team. Nov 16 (Lloyd): drop in 10-team leagues.
+Dec 28 (Lloyd): a couple of poor games recently, and this wasn't great for scoring. Dec 11 (Besperris): sell high; steals and FT% unsustainable. Lloyd: not 12-team. Nov 16 (Lloyd): drop in 10-team leagues.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 27 min, 11-7-5, 2 threes, 1 blk. [38:32]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

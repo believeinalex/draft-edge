@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd (Nov 7): long-term center of the future, but expect a three-way split with Lopez and Jackson after the broken foot; don't rush. Nov 16 (Lloyd): return may be this week.
+Dec 28 (Lloyd): benched for Brook Lopez, which "puts a bit of a dampener" on rostering him.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role, minutes
+- **Stat:** 13 min off the bench, 9-2. [57:12]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

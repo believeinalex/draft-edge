@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): back with 42 points; Lloyd expects him to sit one game of the coming back-to-back this week. Otherwise the best player in fantasy. Nov 16 (Lloyd): the FT% may be a real improvement. Expect some rest days on back-to-backs.
+Dec 28 (Lloyd): "out again," no timeline given; Yahoo and ESPN list a quadriceps injury with no confirmed return. Otherwise the best player in fantasy. For Shut Up and Jam: confirm his status before the Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out against Memphis. [1:00:08]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

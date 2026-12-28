@@ -2,11 +2,18 @@
 
 ## Current take
 
-Fringe; Jenkins's rotation is unsettled. Nov 16 (Lloyd): one big game; not a pickup.
+Dec 28 (Lloyd): a big game straight from outside the rotation; five steals is a fluke and he'd be "very reluctant to add him."
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role
+- **Reported:** Back in the rotation after being out of it. [18:53]
+- **Stat:** 26 min off the bench, 16-4-6, 5 stl (43 fantasy points). [19:21]
+- **Analysis:** "His role is absolutely nothing that's consistent." Kuzma, Jaquez and Dieng were also out. [19:30]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

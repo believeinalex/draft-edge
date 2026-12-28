@@ -2,11 +2,17 @@
 
 ## Current take
 
-Fine. Besperris (Nov 19): will rest a lot; a chip for Miller or Lendeborg.
+Dec 28 (Lloyd): out with back soreness; he doesn't expect significant missed time. Fine. Besperris (Nov 19): will rest a lot; a chip for Miller or Lendeborg.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Ruled out against the Clippers with back soreness; Dominick Barlow started. [53:51]
+- **Analysis:** "I don't think LeBron is missing significant time here." [54:31]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

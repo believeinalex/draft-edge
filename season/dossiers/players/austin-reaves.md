@@ -2,11 +2,17 @@
 
 ## Current take
 
-Fine. Nov 16 (Lloyd): still out with no timeline (heel on the injury report).
+Dec 28 (Lloyd): looked likely to sit with an illness, then scored 40; not quite at first-round value on the season.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Reported:** Played after an illness put him in doubt. [1:00:08]
+- **Stat:** 36 min, 40-3-9, 4 threes, 14/22 FG. [1:00:17]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

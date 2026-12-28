@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Besperris): small buy low on FT% recovery (79.8% now). Nov 25: Donovan: 30-4-4, 4 stl, 2 blk; 30th on the season, 25th last two weeks. Strong.
+Dec 28 (Lloyd): very good, though still behind Harden in season value. Dec 11 (Besperris): small buy low on FT% recovery (79.8% now). Nov 25: Donovan: 30-4-4, 4 stl, 2 blk; 30th on the season, 25th last two weeks. Strong.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 37 min, 34-4-5, 5 threes, 14/24 FG. [16:26]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

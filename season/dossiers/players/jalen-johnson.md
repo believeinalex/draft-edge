@@ -2,11 +2,17 @@
 
 ## Current take
 
-Missed the Nov 4 game. Nov 16 (Lloyd): buy low relative to a second-round value. Besperris (Nov 19) agrees with Lloyd: a buy low whose FG% (and 18% from three) should rebound to third-round value; pay a third-rounder.
+Dec 28: still out. Missed the Nov 4 game. Nov 16 (Lloyd): buy low relative to a second-round value. Besperris (Nov 19) agrees with Lloyd: a buy low whose FG% (and 18% from three) should rebound to third-round value; pay a third-rounder.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out at San Antonio. [34:36]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: shooting, outlook, trade

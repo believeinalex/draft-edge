@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): top 35 season; Duren return a question. Lloyd: not a disaster.
+Dec 28 (Lloyd): minutes back up to 37 after an oddly limited game; bad shooting. Dec 11 (Lloyd): top 35 season; Duren return a question. Lloyd: not a disaster.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** 37 min, 10-15-9, 1 stl, 2 blk, 3/13 FG. [42:28]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

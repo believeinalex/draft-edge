@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): luxury stash. Lloyd (Nov 7): possible week-4 return; cuts into Cardwell, not Sabonis. Nov 16 (Lloyd): not a stash.
+Dec 28 (Lloyd): "only a luxury"; nothing unless Sabonis is out. Dec 11 (Lloyd): luxury stash. Lloyd (Nov 7): possible week-4 return; cuts into Cardwell, not Sabonis. Nov 16 (Lloyd): not a stash.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 18 min, 6-5-3. [9:32]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

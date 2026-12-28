@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd faded him (Oct 22) and still expects low usage (Nov 5), with good rebounds and defensive stats. Season check (HTB through Nov 5): 29.1 mpg, 12.2 pts, 8.4 reb, 0.7 blk, 99th. A rebounds target, not a big blocks fix (Okongwu open question, Nov 9). Nov 16 (Lloyd): big minutes; a sell-high candidate.
+Dec 28 (Lloyd): fine. Lloyd faded him (Oct 22) and still expects low usage (Nov 5), with good rebounds and defensive stats. Season check (HTB through Nov 5): 29.1 mpg, 12.2 pts, 8.4 reb, 0.7 blk, 99th. A rebounds target, not a big blocks fix (Okongwu open question, Nov 9). Nov 16 (Lloyd): big minutes; a sell-high candidate.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 25 min, 12-9-3, no steals or blocks. [35:58]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

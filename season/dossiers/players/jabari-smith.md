@@ -2,11 +2,18 @@
 
 ## Current take
 
-Dec 11 (Besperris): still a sell high; percentages should slide him into the 60s. Nov 25: 13-4, 2 threes, 2 blk; 141st last two weeks, 88th season; Lloyd expects further drop. Lloyd: expected regression came. Nov 16 (Lloyd): regression arrived, as predicted. Besperris (Nov 19): still a sell high for a top-60 return; 197th over the last week.
+Dec 28 (Lloyd): "too good to drop but not good enough to be good"; 94th on the season, 146th over two weeks. Dec 11 (Besperris): still a sell high; percentages should slide him into the 60s. Nov 25: 13-4, 2 threes, 2 blk; 141st last two weeks, 88th season; Lloyd expects further drop. Lloyd: expected regression came. Nov 16 (Lloyd): regression arrived, as predicted. Besperris (Nov 19): still a sell high for a top-60 return; 197th over the last week.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role
+- **Reported:** Returned to the starting lineup after a one-game absence; Marcus Smart went back to the bench. [3:54]
+- **Stat:** 29 min, 13-3, 2 threes. [4:01]
+- **Analysis:** He was one of the biggest red-flag sell-highs ever after his hot start, and has now settled where expected. [4:01]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

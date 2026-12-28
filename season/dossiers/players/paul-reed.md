@@ -4,11 +4,18 @@
 
 ## Current take
 
-Dec 17 (Lloyd): still out; Duren is back on a minutes limit. Once Reed returns, his role is behind Duren, and Lloyd still expects Collins to lose value. Nov 9 (Lloyd): must-roster only while Duren was out. For Shut Up and Jam: hold until his return; check the injury report before the Monday lock.
+Dec 28 (Lloyd): "a clear must roster player until it becomes the case that he isn't." He started with Collins and Duren both out. The risk is Duren, whom Lloyd expects back before Collins; when Duren is healthy Reed goes behind him. For Shut Up and Jam: start him while both are out; check Duren's status before each Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role, minutes, defense
+- **Reported:** Started, with John Collins out. [42:12]
+- **Stat:** 26 min, 15-11, 2 stl, 3 blk, 7/11 FG on 20% usage (43 fantasy points). [42:12-42:19]
+- **Analysis:** "He's a must roster player now." [42:28]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

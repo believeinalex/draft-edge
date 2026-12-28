@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): not rosterable. Dec 11 (Lloyd): "not a 12-team league guy": usage and minutes down over the last week or two (11-5, 3 threes, 4 stl in an OT game). Note the trade after the game: Trey Murphy (who was taking his shots) leaves, but Michael Porter Jr. arrives in the same frontcourt; Lloyd didn't say what it does to Bey. Earlier: points-only, "no faith" (Nov 9). For Finn: a drop candidate at the next Monday lock; give it a game or two to see the post-trade role first.
+Dec 28: Lloyd didn't discuss him, only the Pelicans' four quality games in six nights. Dec 17 and Dec 11 (Lloyd): not a 12-team player. Shut Up and Jam added him Dec 19 after Finn dropped him. For Shut Up and Jam: the four-game week is the case for him; the role is the case against.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Pelicans play four quality games in the next six nights (Dec 28-Jan 2), by Lloyd's count; he named Queen and Missi, not Bey. [1:02:39]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

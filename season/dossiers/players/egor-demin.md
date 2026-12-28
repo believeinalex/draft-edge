@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): drop; Poole trade kills him. Lloyd (Nov 7): likely back in week 4 but a drop given the Nets' 2-game week.
+Dec 28 (Lloyd): drop him; minutes and production are both down, and he rarely plays with Mikel Brown Jr. now. Dec 11 (Lloyd): drop; Poole trade kills him. Lloyd (Nov 7): likely back in week 4 but a drop given the Nets' 2-game week.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: minutes
+- **Stat:** 19 min off the bench, 9-2-4, 3/10 FG, all from three. [24:39]
+- **Analysis:** "You can jack him." [24:55]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

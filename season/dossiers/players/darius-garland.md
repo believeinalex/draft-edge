@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): Garland stays after the Clippers traded Jones, Dunn and Hachimura to Denver for Aaron Gordon; with Dunn gone there is less guard competition, and Lloyd floated Garland starting next to Wagler. Dec 11 (Besperris and Lloyd): a buy low; turnovers the main fix. For Shut Up and Jam: hold; don't sell low.
+Dec 28 (Lloyd): still out, and Lloyd is "not sure" his absence is short, unlike Ingram's and Baba Miller's. ESPN's Dec 27 comment gives an ankle and no date. For Shut Up and Jam: hold; confirm his status before the Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Remained out against Philadelphia. [55:43]
+- **Speculation:** Ingram and Miller look like one-game absences; "Garland, I'm not sure." [56:23-56:32]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

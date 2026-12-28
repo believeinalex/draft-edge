@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lost his starting spot (Nov 4) but produced off the bench. Lloyd: hold. Nov 16 (Lloyd): a hold, with 4 steals.
+Dec 28: still out. Lost his starting spot (Nov 4) but produced off the bench. Lloyd: hold. Nov 16 (Lloyd): a hold, with 4 steals.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out at San Antonio. [34:36]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

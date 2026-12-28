@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: Lloyd still sees a huge sell high on Harden: big free-throw night (13/14) hid 37% FG and 13% 3P. Lloyd: about a top-40 to 50 player.
+Dec 28 (Lloyd): "really cranking at the moment" and still ahead of Donovan Mitchell in season value. Nov 25: Lloyd still sees a huge sell high on Harden: big free-throw night (13/14) hid 37% FG and 13% 3P. Lloyd: about a top-40 to 50 player.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 36 min, 29-5-7, 2 stl, 9/15 FG, 9/9 FT. [16:18]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

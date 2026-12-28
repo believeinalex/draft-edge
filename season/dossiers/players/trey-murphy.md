@@ -2,11 +2,18 @@
 
 ## Current take
 
-Dec 11: traded to BKN; Lloyd expects more usage and minutes. Missed Nov 4; buy-low per Lloyd (Oct 22). Questionable as of Nov 19.
+Dec 28 (Lloyd): frustrating since the move to Brooklyn; Lloyd doesn't think he'll be top 50 rest of season. He is on a minutes limit in back-to-backs.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: minutes, shooting
+- **Reported:** Played both ends of a back-to-back on a minutes limit. [23:54]
+- **Stat:** 26 min (foul trouble), 9-3, 1 stl, 4/11 FG, 0/4 threes. [25:35]
+- **Analysis:** "The level of uninvolvement at times and then the shooting that it really just disappears." [26:05]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

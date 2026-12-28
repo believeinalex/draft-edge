@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): not a must roster. Nov 25: moved to the bench; 9 pts in 28 min; "dud of the night"; Lloyd says drop in standard formats. Lloyd: drop. Nov 16 (Lloyd): drop call stands.
+Dec 28 (Lloyd): a must-roster player, and he doesn't think that changes; losing Ajay Mitchell gave him the volume to cover his weaknesses. This reverses Lloyd's November drop calls and his Dec 11 "not a must roster."
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role, usage
+- **Stat:** Started: 31 min, 29-5-5, 5 threes, 10/16 FG, but 4/7 FT. [2:13]
+- **Analysis:** "He is a must roster player at this point. And I don't really think that's going to change." With nobody else around he is also rebounding and passing more. [2:28]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

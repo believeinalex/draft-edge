@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): hot-streak add only; shooting unsustainable and Poole trade hurts. Nov 25: started: 5 pts, 0 reb in 19 min, 1/4 3P; Lloyd calls him putrid. Not an add.
+Dec 28 (Lloyd): still starting, still not a 12-team player; his early-season run was "some of the flukiest stuff you'll see." Dec 11 (Lloyd): hot-streak add only; shooting unsustainable and Poole trade hurts. Nov 25: started: 5 pts, 0 reb in 19 min, 1/4 3P; Lloyd calls him putrid. Not an add.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 24 min, 8-7-4, 1 stl, 3/9 FG. [24:22]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

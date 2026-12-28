@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): 11th on the season; well ahead of expectations. Nov 25: questionable pre-game but played (12-10-7, 3 blk); top 10 season, fifth last two weeks. Lloyd (Nov 15 recap): far better than Lloyd expected.
+Dec 28 (Lloyd): "just plodding along," doing what he does. Dec 11 (Lloyd): 11th on the season; well ahead of expectations. Nov 25: questionable pre-game but played (12-10-7, 3 blk); top 10 season, fifth last two weeks. Lloyd (Nov 15 recap): far better than Lloyd expected.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Reported:** Lloyd says he is fresh off a new contract. [26:59]
+- **Stat:** 35 min, 24-13-4, 7/10 FG, 8/8 FT. [26:59]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

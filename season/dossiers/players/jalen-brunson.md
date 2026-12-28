@@ -2,11 +2,17 @@
 
 ## Current take
 
-Recovering. Nov 16 (Lloyd): returning to form.
+Dec 28 (Lloyd): a very good game; a trip to the locker room wasn't a concern because he came back.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury, outlook
+- **Reported:** Went to the locker room and returned. [27:07-27:20]
+- **Stat:** 36 min, 27-3-7, 2 stl. [27:12]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): a threes-only starter while Banchero and Franz are out; not top 150 over two weeks but "I still probably would hold him," softer than his Dec 11 "no problem moving on." For Finn: a fringe roster spot; fine to drop for a better add.
+Dec 28 (Lloyd): "a stream level player to me. It is not a 12 team must roster player." That is a step down from his Dec 17 "I still probably would hold him." The minutes last only while Banchero and Franz Wagner are out. For Finn: usable as a threes streamer this week, but the first to go once Orlando's forwards return.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 28 min, 16-3-2, 2 threes, 7/13 FG: "just the stereotypical" da Silva game. [23:13]
+- **Analysis:** Nothing beyond points and threes; stream level. [23:31]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

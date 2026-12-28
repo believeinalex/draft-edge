@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): a drop in shallow formats. Dec 11 (Lloyd): improving. Nov 25: 42 minutes (non-OT), 18-4-2, 2 threes; Lloyd says roster him. Lloyd: on a short leash. (opening-week single game; season stats are the better guide now) Nov 16 (Lloyd): hold but frustrating.
+Dec 28: out (Yahoo lists an ankle); Precious Achiuwa started for him. Dec 17 (Lloyd): a drop in shallow formats. Dec 11 (Lloyd): improving. Nov 25: 42 minutes (non-OT), 18-4-2, 2 threes; Lloyd says roster him. Lloyd: on a short leash. (opening-week single game; season stats are the better guide now) Nov 16 (Lloyd): hold but frustrating.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out against Utah. [10:05]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

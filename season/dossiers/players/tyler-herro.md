@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): Milwaukee's one consistent player. Nov 25: red-hot (28-5, 3 stl, 50%); Lloyd would take any top 40 player for him but doubts he'd return that. Lloyd: strong start. (opening-week single game; season stats are the better guide now) Nov 16 (Lloyd): hold, but minutes are unreliable.
+Dec 28 (Lloyd): back in the lineup but not playing well; "probably... a bit of a buy low" that Lloyd isn't brave enough to make himself. Dec 11 (Lloyd): Milwaukee's one consistent player. Nov 25: red-hot (28-5, 3 stl, 50%); Lloyd would take any top 40 player for him but doubts he'd return that. Lloyd: strong start. (opening-week single game; season stats are the better guide now) Nov 16 (Lloyd): hold, but minutes are unreliable.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury, shooting
+- **Reported:** Returned and went straight into the starting lineup. [17:01]
+- **Stat:** 30 min, 13-7-4, 5/17 FG. [19:47]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

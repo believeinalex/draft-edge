@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): usage concern with Markkanen back. Lloyd: patience until Thanksgiving. Nov 16 (Lloyd): more optimistic than 'patience'; easy top 100.
+Dec 28 (Lloyd): his guess is a week or so from returning. Dec 11 (Lloyd): usage concern with Markkanen back. Lloyd: patience until Thanksgiving. Nov 16 (Lloyd): more optimistic than 'patience'; easy top 100.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Speculation:** "Probably a week or so away I would guess from coming back." [7:44]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt
