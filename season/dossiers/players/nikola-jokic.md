@@ -2,11 +2,16 @@
 
 ## Current take
 
-Elite.
+Dec 28: another huge line. Elite.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 30 min, 24-7-12, with a three, a steal and a block. [48:15]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

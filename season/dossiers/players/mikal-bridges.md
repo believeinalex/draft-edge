@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): a sell-high slump game. Dec 11 (Lloyd): hot 10 days, partly unsustainable. Lloyd: drop. Nov 16 (Lloyd): drop call reinforced.
+Dec 28 (Lloyd): a great hot streak with huge minutes and shot volume, a full reversal of his first seven weeks. Lloyd would love to sell high but doubts anyone is buying.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: usage, minutes
+- **Stat:** 36 min, 27-0-2, 2 stl, 1 blk, 11/24 FG on 34% usage, after being "absolutely useless" on Christmas. [26:14]
+- **Analysis:** "I cannot believe the change from the first seven weeks." Sell high? "Almost certainly not." [26:34-26:47]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

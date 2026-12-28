@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): the Jones/Dunn/Hachimura trade crowds Denver's wings; Braun is "trending quickly towards being a drop." Dec 11: Besperris called him a sell high and Lloyd said he'd come back to earth. For Finn: the likeliest drop or sell candidate; act before the minutes fall further.
+Dec 28 (Lloyd): not a necessity in 12-team leagues. Three of his last four games were around 20 minutes (box scores: 19, 18, 30, 20), and that is with Brazile and Hachimura still out. He needs about 33 minutes for his FG% to matter, and "he's not getting it." This confirms the Dec 17 "trending quickly towards being a drop." For Finn: bench him in close calls and look for a better add; the season projections still assume about 32 minutes, so they overrate him.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: minutes, role
+- **Stat:** 20 min with foul trouble, 9-4-2, 3 stl, 1 blk, 4/6 FG. [47:09]
+- **Analysis:** "He's a field goal percentage steals player who needs 33 minutes." [47:29]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

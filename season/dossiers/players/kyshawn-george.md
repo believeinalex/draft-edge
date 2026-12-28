@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): top 50 rest of season. Lloyd: sell only for a top-60 player. Nov 16 (Lloyd): regression arrived; not worried. Besperris (Nov 19): fair value for Brandon Miller, light on name power.
+Dec 28: missed Dec 26 and 27; Yahoo lists him out (groin). Dec 11 (Lloyd): top 50 rest of season. Lloyd: sell only for a top-60 player. Nov 16 (Lloyd): regression arrived; not worried. Besperris (Nov 19): fair value for Brandon Miller, light on name power.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Missed both games of the weekend back-to-back. [12:50]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

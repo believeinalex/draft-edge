@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): back-end 12-team roster. Lloyd (Nov 9): the clear must-grab with Knueppel, Schröder and Miller out. Nov 16 (Lloyd): hold, but the two-game week limits him.
+Dec 28 (Lloyd): back "in a big way"; keep rolling with him while Knueppel is out.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role
+- **Reported:** Returned and started; Christian Anderson went back to the bench. [28:06]
+- **Stat:** 34 min, 24-6-2, 4 threes. [28:40]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

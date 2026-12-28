@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): steals streamer. Lloyd: a platoon with Ziaire Williams.
+Dec 28 (Lloyd): still starting, but deep-league only. Dec 11 (Lloyd): steals streamer. Lloyd: a platoon with Ziaire Williams.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 24 min, 8-4-3 with a three, a steal and two blocks. [1:00:51]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

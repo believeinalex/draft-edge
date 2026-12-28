@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): 26-16 with 8 blocks in limited back-to-back minutes; "a little frightening." Elite. Dec 11 mailbag (Lloyd): dismissed a listener's worry that he's hurt. Nov 25: Wemby returned (Spurs lost at Portland) with Fox and Harper still out; Lloyd's line was big but not his best (free throws frustrating). Elite. Season check (HTB through Nov 5): 2nd (29.0 pts, 12.4 reb, 4.5 blk). Nov 16 (Lloyd): another monster line.
+Dec 28 (Lloyd): out Dec 27 with the ankle he sprained and played through on Christmas. Lloyd is guessing: he doesn't know that it costs more games, "might, maybe a couple more." Yahoo lists him out as of Dec 28. Otherwise elite. For Finn: check the injury report before the Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out against Atlanta; sprained his ankle on Christmas Day and played through it. [36:46]
+- **Speculation:** "I don't know that it's going to cost him any more games. It might, maybe a couple more. Don't know." [36:46]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

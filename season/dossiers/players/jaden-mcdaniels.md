@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Besperris): sell high for about a round of value. Dec 11 (Lloyd): offence falling away without LaMelo. Nov 25: McDaniels 32-10-5 on 73% FG and 4 threes (6th last two weeks). Lloyd: sell high now, especially if Ball misses time; only for a top-20 return; maybe top 40 rest of season. Fine.
+Dec 28 (Lloyd): very good. Dec 11 (Besperris): sell high for about a round of value. Dec 11 (Lloyd): offence falling away without LaMelo. Nov 25: McDaniels 32-10-5 on 73% FG and 4 threes (6th last two weeks). Lloyd: sell high now, especially if Ball misses time; only for a top-20 return; maybe top 40 rest of season. Fine.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 33 min, 22-5-4, 10/18 FG, no steals or blocks. [50:40]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

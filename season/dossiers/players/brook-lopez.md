@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): fading toward droppable. Lloyd: now the starter, but the schedule is bad this week. Nov 16 (Lloyd): hold.
+Dec 28 (Lloyd): back in the starting lineup with a huge game, but "I have no idea what to make of Brook Lopez"; the Clippers had been phasing him out for Konan Niederhauser. No add call.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role, minutes
+- **Reported:** Started again; Konan Niederhauser went to the bench. [55:43]
+- **Stat:** 35 min, 21-9-2, 6 threes, 1 stl, 1 blk. [56:36]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): fluky; ride it at most. Lloyd: a rotational center. Nov 16 (Lloyd): out with the knee.
+Dec 28 (Lloyd): okay in Nurkić's absence; his value depends on Nurkić sitting. Dec 11 (Lloyd): fluky; ride it at most. Lloyd: a rotational center. Nov 16 (Lloyd): out with the knee.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role, minutes
+- **Stat:** 27 min, 10-4-2, 3 blk, 5/5 FG on 10% usage. [7:52]
+- **Analysis:** Has value when Nurkić sits. Lloyd expected another chance Monday, but Utah's next game is Dec 30. [8:00]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

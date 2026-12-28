@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): hold; value drops when Ball and Edwards return. Nov 25: 7 pts, 5 reb; Lloyd holds, expects rough nights. Lloyd went from "a bad sign" (Oct 22) to impressed (Nov 5).
+Dec 28 (Lloyd): left with a shoulder injury after 17 minutes; length of absence unknown. Dec 11 (Lloyd): hold; value drops when Ball and Edwards return. Nov 25: 7 pts, 5 reb; Lloyd holds, expects rough nights. Lloyd went from "a bad sign" (Oct 22) to impressed (Nov 5).
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Returned after missing Christmas and started, then went to the locker room with a shoulder issue. [49:39-49:57]
+- **Stat:** 17 min, 11-4-3, 2 stl on high usage. [49:48]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

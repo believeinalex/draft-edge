@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): back on a minutes limit. Dec 11: still out. Out at least another two weeks (Lloyd, Nov 9). His return cuts Paul Reed's and Duncan Robinson's roles. Besperris (Nov 19): back within about two weeks; buy from a frustrated owner with a mid-round center like Jarrett Allen.
+Dec 28 (Lloyd): still out, but probably back before John Collins. ESPN's Dec 27 comment lists a hamstring and gives no date. His return cuts into Paul Reed.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Speculation:** "We'll probably get Jalen Duren back before John." [42:04]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): droppable in 12s with Haliburton back. Lloyd: assists will drop. Nov 16 (Lloyd): out Sunday; the assists Lloyd expected to drop went to Quenton Jackson.
+Dec 28 (Lloyd): "terrible all year": 162nd on the season and 158th over two weeks even with Haliburton out. No need to hold in 10-team leagues. He should shoot better, but Lloyd doubts the upside is worth a buy low.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook, shooting
+- **Stat:** 26 min, 2-2-7, 0/7 FG. [45:28]
+- **Analysis:** Compares him to Davion Mitchell: "just get some assists and that's it." [45:52]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

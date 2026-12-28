@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): ride the streak; it will cool. Nov 25: 15 pts on 12 usage in 39 min; Lloyd can't see it long term. Lloyd: drop. Nov 16 (Lloyd): out Sunday.
+Dec 28 (Lloyd): 185th on the year despite 35 minutes a night; no need to hold him, and maybe drop him. The Dec 11 streak has cooled as Lloyd expected.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 36 min, 9-7-4, 1 three, no steals or blocks, 3/9 FG. [10:21]
+- **Analysis:** "The totality of what Hunter brings, it's just not good enough... I just don't know that you need to be holding on to him." [10:49]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

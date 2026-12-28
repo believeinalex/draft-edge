@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): regressing; droppable. Lloyd: sell high if you have him; a short-term add otherwise.
+Dec 28 (Lloyd): threes only; Lloyd prefers Daniss Jenkins and would hold Isaiah Joe over him. Dec 11 (Lloyd): regressing; droppable. Lloyd: sell high if you have him; a short-term add otherwise.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 31 min, 12-4-2, 4 threes, 4/13 FG. [42:37]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

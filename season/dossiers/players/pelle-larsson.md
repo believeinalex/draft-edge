@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): not a 12-team roster player. Nov 25: 8-4-1 on 12% usage once Giannis returned; Lloyd says not a 12-team guy. Lloyd: 14-team.
+Dec 28 (Lloyd): 198th over two weeks; drop. Dec 11 (Lloyd): not a 12-team roster player. Nov 25: 8-4-1 on 12% usage once Giannis returned; Lloyd says not a 12-team guy. Lloyd: 14-team.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 25 min, 13-4-2, no steals or blocks, 4/10 FG. [31:10]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

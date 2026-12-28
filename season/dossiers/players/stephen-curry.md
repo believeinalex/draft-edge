@@ -2,11 +2,18 @@
 
 ## Current take
 
-Nov 25: still out; Lloyd references Curry coming back to help Lendeborg. Lloyd: sell for a top-30 player. (opening-week single game; season stats are the better guide now)
+Dec 28 (Lloyd): hurt his knee Dec 27 but returned to the game; Lloyd sees "no chance" he plays Monday (Yahoo lists him out). Still awesome, though cooled from a hot start, and the injuries (core, elbow, now knee) are why Lloyd avoided him.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury, outlook
+- **Reported:** Left with a knee injury and came back. [51:46]
+- **Stat:** 32 min, 23-8-4, 5 threes, 2 stl, 2 blk, 7/21 FG. [52:03]
+- **Speculation:** "I would expect there's no chance he plays tomorrow." [51:55]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

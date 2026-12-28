@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): must roster while Cade is out.
+Dec 28 (Lloyd): a hold for now, ahead of Duncan Robinson, but Lloyd says "there is no way that can continue." Dec 11 (Lloyd): must roster while Cade is out.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: defense, shooting
+- **Stat:** 32 min, 13-5-3, 4 stl, 3/11 FG. [43:07]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

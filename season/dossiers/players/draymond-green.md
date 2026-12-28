@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11: late scratch (neck). Nov 25: 11 assists. Lloyd: not a must in 12-team leagues (Oct 22); an assists-only option (Nov 5). Season check (HTB through Nov 5): 26.6 mpg, 3.2 pts, 6.3 ast, 38.9% FG, 151st.
+Dec 28 (Lloyd): hasn't been good; the assists that carried him aren't there. Out Monday (rest). Dec 11: late scratch (neck). Nov 25: 11 assists. Lloyd: not a must in 12-team leagues (Oct 22); an assists-only option (Nov 5). Season check (HTB through Nov 5): 26.6 mpg, 3.2 pts, 6.3 ast, 38.9% FG, 151st.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook, rest
+- **Stat:** 25 min, 8-3-2, 2 stl, 2 blk. [52:54]
+- **Speculation:** Lloyd expects him to sit Monday Dec 28. [51:55]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

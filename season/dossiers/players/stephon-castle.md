@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: Lloyd says sell high on Castle while Fox and Harper are out: 20 pts, 9 ast in 34 min. Would move him for a top 50 player without hesitation. Lloyd is skeptical. Nov 16 (Lloyd): back on track.
+Dec 28 (Lloyd): pretty good for most of the season; free throws keep hurting. Nov 25: Lloyd says sell high on Castle while Fox and Harper are out: 20 pts, 9 ast in 34 min. Would move him for a top 50 player without hesitation. Lloyd is skeptical. Nov 16 (Lloyd): back on track.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: shooting
+- **Stat:** 28 min, 24-4-4, no steals or blocks, 9/13 FT. [37:37]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

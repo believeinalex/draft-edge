@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 mailbag (Lloyd): out at least two more weeks; hard to see as top 15 now. Dec 11 (Lloyd): out at least two more weeks. Lloyd (Nov 9): 14th for the season, below where drafted; free throws remain a concern.
+Dec 28 (Lloyd): still a long way from returning. ESPN's Dec 26 comment: on-court work has started, with an update in two weeks. Dec 11 mailbag (Lloyd): out at least two more weeks; hard to see as top 15 now. Dec 11 (Lloyd): out at least two more weeks. Lloyd (Nov 9): 14th for the season, below where drafted; free throws remain a concern.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Still out. [42:37]
+- **Analysis:** "A long way away" from coming back. [42:37]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

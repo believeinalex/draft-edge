@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: 14 min, 10 pts, 2 threes, 2 blk; Lloyd isn't excited. Knee injury Nov 4; check status.
+Dec 28 (Lloyd): close to his best night, on poor shooting; no add call.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 23 min off the bench, 12-9, 2 stl, 1 blk, 4/11 FG. [59:39]
 
 ### 2026-11-25 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Nov 25, 9 games
 Source: sources/2026-11-25_locked-on-fantasy-basketball.txt

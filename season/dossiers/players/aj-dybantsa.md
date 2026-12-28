@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): very good lately; no threes. Lloyd: a roughly 150th-ranked player; sell if anyone still values him higher. Nov 16 (Lloyd): consistent with a sell if anyone values him higher.
+Dec 28 (Lloyd): "going to be good, but not there yet"; the lack of threes is a consistent problem. Dec 11 (Lloyd): very good lately; no threes. Lloyd: a roughly 150th-ranked player; sell if anyone still values him higher. Nov 16 (Lloyd): consistent with a sell if anyone values him higher.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: shooting, outlook
+- **Stat:** 32 min, 12-4-3, 0/2 threes, after an excellent game without George and Davis. [14:33]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

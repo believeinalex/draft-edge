@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): 30 minutes and 14-7 with George, White and Pritchard all out; Lloyd likes him but doesn't think Boston keeps him at 29 minutes once they return. Nov 15 (Lloyd): a watch; the role is the problem. For Finn: a short-term pickup whose value depends on Boston's injuries.
+Dec 28: Lloyd didn't discuss him, only the Celtics' four quality games in six nights. Dec 17 (Lloyd): likes him but doubts Boston keeps him near 29 minutes when healthy. Box scores show 18, 28 and 16 minutes in his last three games. For Finn: a volume play this week; the minutes swing.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Celtics play four quality games in the next six nights (Dec 28-Jan 2), by Lloyd's count; he named only Queta. [1:02:32]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

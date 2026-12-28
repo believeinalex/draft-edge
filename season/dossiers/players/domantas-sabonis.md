@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): disappointing; trade unlikely in Lloyd's view. Dec 11 mailbag (Lloyd): trade rumours (Randle, Naz Reid) are just reports; Lloyd says acquiring him would be insane and not to act on them. Dec 11 (Lloyd): 29 min, 5-13; trade rumours (Randle swap, Charlotte), hard to get done. Nov 25: monster game 27-10-6 (steal, three) on 89% FG; back inside top 35. Sat Nov 8 with knee soreness, after a possible rib injury Nov 4. Severity unknown; Raynaud would start if it lingers. Nov 16 (Lloyd): played, fine.
+Dec 28 (Lloyd): 23rd in category leagues over the last two weeks after a disappointing year; you probably can't sell him for anything. Dec 17 (Lloyd): disappointing; trade unlikely in Lloyd's view. Dec 11 mailbag (Lloyd): trade rumours (Randle, Naz Reid) are just reports; Lloyd says acquiring him would be insane and not to act on them. Dec 11 (Lloyd): 29 min, 5-13; trade rumours (Randle swap, Charlotte), hard to get done. Nov 25: monster game 27-10-6 (steal, three) on 89% FG; back inside top 35. Sat Nov 8 with knee soreness, after a possible rib injury Nov 4. Severity unknown; Raynaud would start if it lingers. Nov 16 (Lloyd): played, fine.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 29 min (five fouls), 25-12-7, 2 stl, 10/10 FG. [9:08]
+- **Analysis:** "The ups and downs with this dude continued... but at least we're getting good numbers." [9:23]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): huge game amid trade talk. Dec 11 (Lloyd): hold through trade rumours; don't sell for a top-40 player. Lloyd: a sell-high (Nov 5) after a healthy start; injury risk remains. Nov 16 (Lloyd): sell high on a top-15/20 return.
+Dec 28 (Lloyd): back after missing two games; hard to complain about him all season. Dec 17 (Lloyd): huge game amid trade talk. Dec 11 (Lloyd): hold through trade rumours; don't sell for a top-40 player. Lloyd: a sell-high (Nov 5) after a healthy start; injury risk remains. Nov 16 (Lloyd): sell high on a top-15/20 return.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury, outlook
+- **Reported:** Returned after missing the last two games. [12:50]
+- **Stat:** 34 min, 22-10, 1 blk, 10/17 FG. [13:09]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

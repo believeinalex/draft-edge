@@ -2,11 +2,17 @@
 
 ## Current take
 
-Nov 25: out again with illness; the next six Sixers games include two back-to-backs, so at most two Embiid games. Lloyd: healthy so far and a 30th-ranked player; sell for top 40 if offered. Nov 16 (Lloyd): sat the game; Lloyd expected him back Monday. Besperris (Nov 19): still a buy low despite 40% FG; 22nd over the last week.
+Dec 28 (Lloyd): a surprise return, with "just sort of normal Embiid" numbers.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Returned and started. [53:59]
+- **Stat:** 31 min, 16-10-4, 5/14 FG, 5/6 FT. [54:09]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

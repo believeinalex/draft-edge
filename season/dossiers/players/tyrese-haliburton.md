@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): left hamstring again; expect missed time. Dec 11 (Lloyd): ramping up, 30% usage games, poor shooting. Out as of Nov 4.
+Dec 28: still out. Dec 17 (Lloyd): left hamstring again; expect missed time. Dec 11 (Lloyd): ramping up, 30% usage games, poor shooting. Out as of Nov 4.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out at Denver. [44:02]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

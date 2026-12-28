@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): back-to-back 30-point games and more steals; Lloyd now wonders if the steals are real. Conflict: Besperris (Dec 11) said sell high; Lloyd (Nov 25) has him top 35 rest of season. For Shut Up and Jam: hold; shop only at even money for a category fit.
+Dec 28 (Lloyd): another good game; he and Giannis are "carrying everything on this team." Dec 17 (Lloyd): back-to-back 30-point games and a question over whether the steals are real. Conflict: Besperris (Dec 11) said sell high; Lloyd (Nov 25) has him top 35 rest of season. For Shut Up and Jam: hold and start; shop only at even money for a category fit.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 36 min, 26-10-6, 1 blk, 9/14 FG (50 fantasy points). [33:25]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

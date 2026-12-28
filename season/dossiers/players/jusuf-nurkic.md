@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): still a 12-team player despite 22 blowout minutes; Hayes is not a threat. For Finn: hold. Dec 11 (Lloyd): 8-11-6 with 2 stl on 80%; "I don't think you should [drop him] at all... he's going to be pretty good." Jaxson Hayes keeps producing beside him, which Lloyd calls fluky and expects to die. For Finn: hold.
+Dec 28 (Lloyd): sat out Dec 27, which Lloyd called rest; Yahoo lists him out (foot). Utah's next game is Dec 30. Dec 17 (Lloyd): still a 12-team player and Hayes is not a threat. For Finn: hold; check his status before the Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury, rest
+- **Reported:** Sat out against Sacramento; Lloyd says he was resting on the first night of a back-to-back. [7:44]
+- **Speculation:** Lloyd expects him to miss a Monday game too, but the ESPN schedule has no Utah game on Dec 28. [8:00]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

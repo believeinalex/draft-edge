@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): don't chase. Lloyd (Nov 15 recap): an intriguing add, but crowded with Gillespie.
+Dec 28 (Lloyd): a schedule add; four quality games in six nights. Dec 11 (Lloyd): don't chase. Lloyd (Nov 15 recap): an intriguing add, but crowded with Gillespie.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: schedule
+- **Stat:** Suns play four quality games in the next six nights (Dec 28-Jan 2), by Lloyd's count. [1:02:48]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

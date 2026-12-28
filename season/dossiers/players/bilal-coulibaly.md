@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd: a defensive stream only. Nov 16 (Lloyd): a reliable steals/blocks stream.
+Dec 28 (Lloyd): benched for Bub Carrington, really disappointing, and "we're not rostering him." Lloyd: a defensive stream only. Nov 16 (Lloyd): a reliable steals/blocks stream.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 20 min off the bench, 2-1-2, 2 stl. [14:12]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

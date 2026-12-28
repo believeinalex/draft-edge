@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Besperris): still a buy low; trade rumours (Miami/LA) noted. Dec 11 (Lloyd): big volume (30% usage); trade noise only. Lloyd likes the role; shooting will regress. Nov 16 (Lloyd): expects efficiency to rebound; no change.
+Dec 28 (Lloyd): out with what Charlotte calls knee tendinopathy, "a little bit of a worry" because it can be a long-term problem. Lloyd doesn't know that it is one here. He had just started to play well.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out against Miami with knee tendinopathy. [28:06]
+- **Speculation:** Lloyd is concerned about "where this leads us" but stresses he doesn't know it's long term. [28:14-28:23]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

@@ -2,11 +2,18 @@
 
 ## Current take
 
-Dec 11 (Lloyd): deep-league stash. Lloyd (Nov 7): now a starter for the rest of the season with minutes upside; a 12-team must-roster after his Nov 6 breakout, though he won't repeat it. Reverses his Nov 5 "droppable." Bucks have 4 games in week 4. Nov 16 (Lloyd): reverses his Nov 7 'must-roster'; now droppable.
+Dec 28 (Lloyd): back to the bench with Herro returning, but Lloyd is "holding him for sure." He thinks coach Taylor Jenkins won't start Herro, Burries and Rollins together. This is firmer than his Dec 11 "deep-league stash."
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role, minutes
+- **Reported:** Moved to the bench as Tyler Herro returned. [17:21]
+- **Stat:** 24 min, 16 pts, 5/9 FG; Lloyd says that's not a realistic number in those minutes. [18:19]
+- **Analysis:** "I am holding him. I'm holding him for sure." [18:27]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

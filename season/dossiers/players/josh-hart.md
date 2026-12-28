@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): an 18-point game on fluky shooting. Dec 11 (Lloyd): a possible sell high after his run with Anunoby out; Anunoby was back (20-10) on Dec 16. For Finn: if an offer values his recent run, sell.
+Dec 28 (Lloyd): "that's just what he does": rebounds and assists with little scoring. He raised no concern about the role. Box scores show 33 to 41 minutes in his last four games. Dec 11 and 17 (Lloyd) saw a possible sell high and some shooting luck. For Finn: a rebounds and assists piece who hurts points; compare with Scheierman and Braun at each lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 35 min, 3-11-6 on three shots. [27:20]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

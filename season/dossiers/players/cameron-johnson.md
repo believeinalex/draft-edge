@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): role likely to shrink after Denver's trade. Dec 11 (Lloyd): drop. Lloyd: probably rosterable.
+Dec 28 (Lloyd): not a 12-team player. Dec 17 (Lloyd): role likely to shrink after Denver's trade. Dec 11 (Lloyd): drop. Lloyd: probably rosterable.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 28 min, 6-3-2, 1/6 FG. [46:47]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

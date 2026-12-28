@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): unrosterable. Lloyd: drop. Nov 16 (Lloyd): drop call reinforced.
+Dec 28 (Lloyd): "one of those random pop-off games"; largely ignore it. Dec 11 (Lloyd): unrosterable. Lloyd: drop. Nov 16 (Lloyd): drop call reinforced.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 20 min, 17-4, 5 threes. [55:18]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

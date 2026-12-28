@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): "the struggles continue"; Lloyd now thinks he's "probably just a backup" given his chance. Dec 11 (Lloyd): a good 25-3-4 after a slump, value tied to efficiency in big minutes. This is a more negative read than Nov 5. For Shut Up and Jam: hold for now, but he is no longer a sell-high; sell only for fair value (see the Mitchell open question).
+Dec 28: out for the season (Yahoo lists him OFS, knee); Lloyd credits his loss for Jared McCain's jump in volume. Shut Up and Jam dropped him Dec 19. Before the injury Lloyd (Dec 17) had him as "probably just a backup."
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Lost to injury; Lloyd says that is what "tipped it over the edge" for McCain's volume. [2:21]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

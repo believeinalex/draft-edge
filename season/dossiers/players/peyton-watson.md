@@ -4,11 +4,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): droppable in 12s.
+Dec 28 (Lloyd): drop him after Cleveland's Monday game (second night of a back-to-back). Dec 11 (Lloyd): droppable in 12s.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role
+- **Stat:** 23 min off the bench, 3-3, 1 stl, 1 blk. [15:43]
+- **Analysis:** Don't drop mid back-to-back, "but after that you do." [15:43]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

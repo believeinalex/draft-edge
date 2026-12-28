@@ -2,11 +2,17 @@
 
 ## Current take
 
-Lloyd: strong start (Oct 22, Nov 5). Season check (HTB through Nov 5): 30.6 mpg, 10.2 reb, 2.7 blk, 71.8% FG, 25th. Bears on the Chet-for-Kessler idea in the open questions. Nov 16 (Lloyd): doing very well; relevant to the Chet-for-Kessler question. Besperris (Nov 19): a second-round value.
+Dec 28 (Lloyd): cooled off a little over the last couple of weeks; "just doing what he does." Lloyd: strong start (Oct 22, Nov 5). Season check (HTB through Nov 5): 30.6 mpg, 10.2 reb, 2.7 blk, 71.8% FG, 25th. Bears on the Chet-for-Kessler idea in the open questions. Nov 16 (Lloyd): doing very well; relevant to the Chet-for-Kessler question. Besperris (Nov 19): a second-round value.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 34 min, 5-11-3, 4 blk. [1:00:59]
+
 ### 2026-11-19 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 5
 Source: sources/2026-11-19_old-man-squad.txt
 Tags: outlook

@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Besperris): sell high, but maybe after a game or two of the Jerome-less run. Dec 11 (Lloyd): the Memphis add with Jerome out 3+ weeks. Nov 25: 16 pts, 4 ast, 2 threes on 70% in 24 min; Lloyd holds. Lloyd: add for assists.
+Dec 28 (Lloyd): a quieter game by his recent standards ("he'd been cooking so much"). Dec 11 (Besperris): sell high, but maybe after a game or two of the Jerome-less run. Dec 11 (Lloyd): the Memphis add with Jerome out 3+ weeks. Nov 25: 16 pts, 4 ast, 2 threes on 70% in 24 min; Lloyd holds. Lloyd: add for assists.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 35 min, 15-3-4, 6/12 FG, no steals or blocks. [58:43]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

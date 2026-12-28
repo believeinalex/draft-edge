@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): fallen off as expected. Nov 25: 40 min, 20-10 ast; Lloyd says not that much of a sell high. Lloyd: assists specialist.
+Dec 28 (Lloyd): not a drop yet, but he can see it happening in two weeks. The assists and minutes are fine; the usage is gone, and he's 177th over two weeks. Lloyd sees a real change in Miami's style, not a slump.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: usage, outlook
+- **Stat:** 37 min, 11-2-6, no steals or blocks. [31:51]
+- **Analysis:** "He is a distributor and that's it." [32:59]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

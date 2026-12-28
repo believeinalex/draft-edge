@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): hold/slight buy low; empty double-doubles. Lloyd: not concerned (minutes limit on return). Nov 16 (Lloyd): 22 minutes in a matchup game; hold but accept volatility. Earlier read was 'not concerned'. Besperris (Nov 19): buy low as a top 75-95 big once minutes rise with Haliburton back; pay only a player outside the top 100.
+Dec 28 (Lloyd): "all right, but not spectacular." Dec 11 (Lloyd): hold/slight buy low; empty double-doubles. Lloyd: not concerned (minutes limit on return). Nov 16 (Lloyd): 22 minutes in a matchup game; hold but accept volatility. Earlier read was 'not concerned'. Besperris (Nov 19): buy low as a top 75-95 big once minutes rise with Haliburton back; pay only a player outside the top 100.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 25 min, 13-11-2, no steals or blocks. [45:28]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

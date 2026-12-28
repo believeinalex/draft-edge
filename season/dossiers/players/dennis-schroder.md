@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): not rosterable. Nov 25: out but might return in a game or two. Lloyd: drop now that Coby White is back.
+Dec 28 (Lloyd): rosterable while he starts for Coby White, strictly short term.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role
+- **Reported:** Starting in place of Coby White. [30:49]
+- **Stat:** 34 min, 17-2-7. [30:49]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

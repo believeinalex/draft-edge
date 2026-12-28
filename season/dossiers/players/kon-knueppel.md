@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): back in a few weeks. Nov 25: out, with more time to go than Allen or Schroder. Out at least four more weeks (Lloyd, Nov 9) after re-injuring it on return Nov 4.
+Dec 28: still out (Yahoo lists his hamstring). Dec 11 (Lloyd): back in a few weeks. Nov 25: out, with more time to go than Allen or Schroder. Out at least four more weeks (Lloyd, Nov 9) after re-injuring it on return Nov 4.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Still out; Lloyd keeps Grayson Allen rosterable until he returns. [28:44]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

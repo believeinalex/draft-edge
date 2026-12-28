@@ -2,11 +2,16 @@
 
 ## Current take
 
-Fine. Nov 16 (Lloyd): efficient scoring night, 65th for the season. Besperris (Nov 19): a chip for Duren.
+Dec 28: sat out Dec 27; Lloyd says he was rested on a back-to-back, while Yahoo lists personal reasons. Fine. Nov 16 (Lloyd): efficient scoring night, 65th for the season. Besperris (Nov 19): a chip for Duren.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury, rest
+- **Reported:** Didn't play at Denver on a back-to-back; Lloyd says he was rested. [44:09]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

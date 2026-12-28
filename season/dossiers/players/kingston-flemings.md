@@ -2,11 +2,16 @@
 
 ## Current take
 
-Lloyd: starting, a 12-team must-roster held through Thanksgiving, but minutes/usage are capped. Light week 4 (3 games, Tue–Thu gap); don't start in weekly leagues. Nov 16 (Lloyd): reverses 'must-roster'; now droppable.
+Dec 28 (Lloyd): keep rostering him until it stops; top 100 over two weeks. This reverses Lloyd's Nov 16 "droppable."
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 30 min, 13-1-5, 3 stl, 5/14 FG. [36:06]
 
 ### 2026-11-16 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Nov 15
 Source: sources/2026-11-16_locked-on-fantasy-basketball.txt

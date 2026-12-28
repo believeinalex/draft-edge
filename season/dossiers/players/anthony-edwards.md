@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11: still out. Nov 25: still out; Lloyd references Ball's injury compounding. Missed Nov 4.
+Dec 28: still out; no timeline given on the show.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out against Golden State, along with Terrence Shannon Jr., Joan Beringer and Bones Hyland. [50:18]
 
 ### 2026-12-11 · Old Man Squad Fantasy Basketball (Dan Besperris): buy low / sell high, week 7 part 2 (lightning round, small margins)
 Source: sources/2026-12-11_old-man-squad.txt

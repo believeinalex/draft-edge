@@ -2,11 +2,18 @@
 
 ## Current take
 
-Out as of Nov 4.
+Dec 28 (Lloyd): starting at center for Utah but held to about 20 minutes; maybe a buy low because he will be better than this.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: minutes, role
+- **Stat:** Started at center: 21 min, 7-7-5 with a three, a steal and a block, 3/10 FG. [6:56]
+- **Analysis:** "The tightest leash that I've possibly seen"; it feels too long to stay at 20 minutes. "Maybe it is a buy low." [7:05-7:18]
+- **Speculation:** Lloyd thinks he will "probably rest tomorrow," but the ESPN schedule has no Utah game on Dec 28; the next is Dec 30. [7:52]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): traded to the Clippers and will start, but not an add. Dec 11 (Lloyd): easy drop.
+Dec 28 (Lloyd): fine to roster, not a clear must; probably a slightly better spot than Denver, with more blowout risk.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role, outlook
+- **Stat:** 30 min, 13-7-7, 4/15 FG. [57:29]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

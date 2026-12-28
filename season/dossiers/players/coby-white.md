@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): looks great; Knueppel returns in a few weeks. Nov 25: minutes fell to 25; still top 100 over last two weeks but needs 30+ a night. Lloyd: give it time. Nov 16 (Lloyd): buy low; minutes capped around 20 so far. Besperris (Nov 19): usage is huge in about 22 minutes; the buy-low window has likely closed.
+Dec 28: out (Yahoo lists his groin); Schröder starts for him. Dec 11 (Lloyd): looks great; Knueppel returns in a few weeks. Nov 25: minutes fell to 25; still top 100 over last two weeks but needs 30+ a night. Lloyd: give it time. Nov 16 (Lloyd): buy low; minutes capped around 20 so far. Besperris (Nov 19): usage is huge in about 22 minutes; the buy-low window has likely closed.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out against Miami; Lloyd calls Schröder's start a short-term scenario. [30:49-30:55]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

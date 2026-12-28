@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): roll with him while LaMelo is out. Nov 25: Bones (9 pts, 2 blk in 17 min) is the better player; fine 14-team grab if Ball misses time, maybe 12. Not an add.
+Dec 28: out (ESPN box score: right ankle sprain). Dec 11 (Lloyd): roll with him while LaMelo is out. Nov 25: Bones (9 pts, 2 blk in 17 min) is the better player; fine 14-team grab if Ball misses time, maybe 12. Not an add.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out against Golden State. [50:18]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

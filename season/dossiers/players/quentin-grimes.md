@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): don't add; Lakers done this week. Lloyd went from a back-end hold (Oct 22) to drop (Nov 5). Nov 16 (Lloyd): the Nov 5 drop call stands unless you want a Reaves-out add.
+Dec 28 (Lloyd): hold him until Luka is back.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: role, usage
+- **Stat:** 36 min, 23-3-5, 2 stl, 7/18 FG. [1:00:17-1:00:26]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

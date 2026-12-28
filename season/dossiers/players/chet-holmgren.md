@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): still out (OKC played without Chet and Hartenstein again); no timeline given. Earlier: Lloyd has said only that OKC's injured players come back "eventually." Check the injury report before each Monday lock.
+Dec 28 (Lloyd): still out, no timeline given; Lloyd frames his return as the main threat to Aday Mara's value. Yahoo lists him out (knee) as of Dec 28. For Shut Up and Jam: check the injury report before each Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Still out; Lloyd mentions his eventual return but gives no timeline. [2:04]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

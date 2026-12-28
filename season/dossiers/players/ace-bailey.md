@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 11 (Lloyd): still a sell high; Markkanen back. Lloyd: hold until the frontcourt is healthy. Nov 16 (Lloyd): hold until the frontcourt is healthy.
+Dec 28 (Lloyd): still putting up good numbers; watch Darryn Peterson's return, a week or so away by Lloyd's guess. Dec 11 (Lloyd): still a sell high; Markkanen back. Lloyd: hold until the frontcourt is healthy. Nov 16 (Lloyd): hold until the frontcourt is healthy.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 32 min, 19-6, 3 threes, 8/12 FG. [7:35]
+- **Analysis:** "Continues to put up good numbers." Utah has decisions to make when Peterson is back. [7:41]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

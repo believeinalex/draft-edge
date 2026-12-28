@@ -2,11 +2,18 @@
 
 ## Current take
 
-Dec 11 (Lloyd): about 79th rest of season. Nov 25: struggled against Wemby (fouled out; 21 min, 5 pts, 8 reb). Lloyd: hot streak after a slow start; likely somewhere in the middle.
+Dec 28 (Lloyd): sprained his ankle, came back, then was done for the day; severity unknown. Yahoo lists him questionable. Dec 11 (Lloyd): about 79th rest of season. Nov 25: struggled against Wemby (fouled out; 21 min, 5 pts, 8 reb). Lloyd: hot streak after a slow start; likely somewhere in the middle.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Sprained an ankle, went to the locker room, returned, then left for good. [39:06-39:11]
+- **Stat:** 18 min with foul trouble, 10-10, 3 blk, 1 stl. [38:57]
+- **Analysis:** He has had ankle injuries before; Lloyd doesn't know that this is serious. [39:18-39:33]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

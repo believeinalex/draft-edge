@@ -2,11 +2,16 @@
 
 ## Current take
 
-Nov 25: Maxey scored 30 with 6 ast in 37 min; Lloyd calls the game incredibly good though behind last season's level. Lloyd expects his usage to settle lower. Nov 16 (Lloyd): 16th on the season, in line with his expectation.
+Dec 28 (Lloyd): line of the night; the minutes are way up and it should start him back toward top-15 value. Nov 25: Maxey scored 30 with 6 ast in 37 min; Lloyd calls the game incredibly good though behind last season's level. Lloyd expects his usage to settle lower. Nov 16 (Lloyd): 16th on the season, in line with his expectation.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 39 min, 39-5-8, 7 threes, 3 stl, 1 blk, 15/24 FG. The closing segment swaps the rebounds and threes; these are the box score numbers. [54:53]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): recap of Thursday Dec 10, 13 games plus the Porter-Murphy trade
 Source: sources/2026-12-11_locked-on-fantasy-basketball.txt

@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11: still out. Nov 25: Ball twisted an ankle late (helped off). No official update; Krinsky says he was in good spirits, so a major injury looks unlikely, though Lloyd still expects some missed time. Lloyd: rolling.
+Dec 28 (Lloyd): back and pretty good, apart from the shooting.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 32 min, 15-5-6, 6/16 FG. [50:05]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt

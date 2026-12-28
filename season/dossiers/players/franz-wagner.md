@@ -4,11 +4,16 @@
 
 ## Current take
 
-Dec 17 (Lloyd): still out (ankle); Tristan da Silva and Goga Bitadze start in his and Banchero's place. Dec 11 (Lloyd): top-20 numbers when healthy, projected top 25-30 rest of season. Core piece; check the injury report before the Monday lock.
+Dec 28 (Lloyd): still out, no timeline given on the show. ESPN's Dec 23 comment cites Philip Rossman-Reich of Orlando Magic Daily: progressing well and expected back "some time next week." Dec 11 (Lloyd): top-20 numbers when healthy. For Shut Up and Jam: a core piece; check for confirmation before the Monday lock.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Still out; Lloyd is waiting to see how Anthony Black's role looks when he returns. [22:14]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

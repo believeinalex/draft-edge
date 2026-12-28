@@ -2,11 +2,17 @@
 
 ## Current take
 
-Dec 17 (Lloyd): ankle; drop if he misses time. Dec 11 (Lloyd): must roster in 12-team categories. Lloyd: hold at about 20 mpg. Nov 16 (Lloyd): borderline 12-team on defensive stats.
+Dec 28: sat out Dec 27 (sore left ankle); Yahoo moved him from out to questionable on Dec 28. Dec 17 (Lloyd): ankle; drop if he misses time. Dec 11 (Lloyd): must roster in 12-team categories. Lloyd: hold at about 20 mpg. Nov 16 (Lloyd): borderline 12-team on defensive stats.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury
+- **Reported:** Out against Houston. [1:21]
+- **Analysis:** Lloyd doesn't expect all of OKC's Sunday absences to continue. [2:59]
 
 ### 2026-12-17 · Locked On Fantasy Basketball (Josh Lloyd): recap of Wednesday Dec 16, 13 games plus the Gordon-Hachimura trade
 Source: sources/2026-12-17_locked-on-fantasy-basketball.txt

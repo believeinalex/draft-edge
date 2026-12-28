@@ -4,11 +4,17 @@
 
 ## Current take
 
-Lloyd (Nov 7): watch for rest on the Blazers' Tue–Wed back-to-back; Portland has only 3 games in week 4.
+Dec 28 (Lloyd): the pickup if Clingan misses time, but he also sat out Dec 27, and his injuries and rest days limit him.
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: injury, role
+- **Reported:** Did not play against Detroit. [39:25]
+- **Analysis:** "If you wanted to add someone, it would be Williams," with production and injury caveats. [39:33]
 
 ### 2026-11-07 · Locked On Fantasy Basketball (Josh Lloyd): Week 4 preview (Nov 9–15)
 Source: sources/2026-11-07_locked-on-fantasy-basketball.txt

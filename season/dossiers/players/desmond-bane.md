@@ -2,11 +2,16 @@
 
 ## Current take
 
-Dec 11 (Lloyd): boring, not great numbers. Lloyd: not top 50. (opening-week single game; season stats are the better guide now) Besperris's Nov 12 buy low has hit (14th over the last week, 59th overall).
+Dec 28 (Lloyd): "just another solid game." Dec 11 (Lloyd): boring, not great numbers. Lloyd: not top 50. (opening-week single game; season stats are the better guide now) Besperris's Nov 12 buy low has hit (14th over the last week, 59th overall).
 
 ## Notes
 
 <!-- Newest first. Heading: ### YYYY-MM-DD · Source name: episode or article. Optional "Source:" and "Tags:" lines, then bullets labelled Reported / Analysis / Stat / Speculation. -->
+
+### 2026-12-28 · Locked On Fantasy Basketball (Josh Lloyd): recap of Sunday Dec 27, 12 games
+Source: sources/2026-12-28_locked-on-fantasy-basketball.txt
+Tags: outlook
+- **Stat:** 29 min, 19-3-3, 3 threes, 1 stl. [23:04]
 
 ### 2026-12-11 · Locked On Fantasy Basketball (Josh Lloyd): live mailbag (aired before the Dec 10 recap)
 Source: sources/2026-12-11_locked-on-fantasy-basketball_2.txt
