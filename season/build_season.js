@@ -26,6 +26,7 @@ const MANAGED_TEAMS = [MY_TEAM, 'Finn will turn Bert into bacon'];
 
 // Teams renamed since the draft: current name -> earlier names
 const TEAM_ALIASES = {
+  'Basketball Poughkeepsie': ["Herb's Astonishing Team"],
   'Cole is like that': ["Cole's aura tuff team"],
   'Finn will turn Bert into bacon': ['Finn', 'Finn will cook Burt', 'Finn will eat fish from bert', 'The Hot dogers']
 };

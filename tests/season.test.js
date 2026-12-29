@@ -460,3 +460,10 @@ test('countsForStats excludes only the NBA Cup championship game', () => {
   assert.strictEqual(countsForStats(ev('STD')), true);
   assert.strictEqual(countsForStats({}), true);
 });
+
+test('parseLineupText drops the private-use icon character Yahoo leaves after team names', () => {
+  const { parseLineupText } = require('../season/parse_lineups.js');
+  const blocks = parseLineupText(['Team Maru \uE037', 'Pos', 'Player', 'PG', 'Payton PritchardPlayer Note', 'BOS - PG'].join('\n'));
+  assert.equal(blocks[0].team, 'Team Maru');
+  assert.equal(blocks[0].players.length, 1);
+});

@@ -213,7 +213,9 @@ function main() {
   // Base totals and attempt estimates for every team
   const teamByName = new Map(league.teams.map(t => [t.name, t]));
   const base = new Map();
-  for (const t of rep.teams) {
+  // A report saved before a team rename still carries the old name
+  const currentName = n => (league.teams.find(t => (t.previousNames || []).includes(n)) || { name: n }).name;
+  for (const t of rep.teams.map(r => ({ ...r, name: currentName(r.name) }))) {
     const tot = useEow ? t.eow : t.now;
     const gp = t.gpNow + (useEow ? (t.gamesEow || 0) : 0);
     const lt = teamByName.get(t.name);

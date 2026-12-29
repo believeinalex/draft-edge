@@ -42,7 +42,8 @@ function parseLineupText(text) {
     blocks.push(block);
   };
   for (const raw of text.split(/\r?\n/)) {
-    const line = raw.trim();
+    // Yahoo's icon font leaves private-use characters behind (e.g. U+E037 after each team name)
+    const line = raw.replace(/[\uE000-\uF8FF]/g, '').trim();
     if (!line || line === 'Player') continue;
     if (line === 'Pos') {
       // A "Pos" header with no team name before it (the first block when the copy was cut off)
