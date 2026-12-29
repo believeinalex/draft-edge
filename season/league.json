@@ -9,8 +9,8 @@
     "Finn will turn Bert into bacon"
   ],
   "generatedFrom": "season/draft_2026-10-18.txt",
-  "transactionsApplied": 124,
-  "asOf": "2026-12-20 23:47",
+  "transactionsApplied": 131,
+  "asOf": "2026-12-28 09:19",
   "statsAsOf": "2026-12-28",
   "lineupAsOf": "2026-12-28",
   "standingsAsOf": "2026-12-21",
@@ -530,38 +530,41 @@
           }
         },
         {
-          "name": "Baylor Scheierman",
-          "rk": 238,
-          "nbaTeam": "BOS",
+          "name": "Keaton Wagler",
+          "rk": 248,
+          "nbaTeam": "LAC",
           "pos": [
-            "SG",
-            "SF"
+            "SG"
           ],
           "price": 0,
           "pick": null,
           "acquired": "trade",
-          "acquiredDate": "2026-12-20 22:19",
-          "projZ": -1.85,
+          "acquiredDate": "2026-12-25 23:03",
+          "projZ": -3.63,
           "stats": {
             "gp": 30,
-            "mpg": 19.8,
-            "fgPct": 0.433,
-            "fgm": 2.4,
-            "fga": 5.5,
-            "ftPct": 1,
-            "ftm": 0.9,
-            "fta": 0.9,
-            "tpm": 1.5,
-            "pts": 7.1,
-            "treb": 4.4,
-            "ast": 1.6,
-            "stl": 0.8,
-            "blk": 0,
-            "valueTotal": -2.59,
-            "rank": 216
+            "mpg": 21.5,
+            "fgPct": 0.328,
+            "fgm": 2.9,
+            "fga": 8.9,
+            "ftPct": 0.867,
+            "ftm": 4.1,
+            "fta": 4.8,
+            "tpm": 1.3,
+            "pts": 11.3,
+            "treb": 3.5,
+            "ast": 2.5,
+            "stl": 0.6,
+            "blk": 0.1,
+            "valueTotal": -3.39,
+            "rank": 238
           },
           "injury": null,
-          "thisWeek": null
+          "thisWeek": {
+            "slot": "BN",
+            "status": null,
+            "gameToday": null
+          }
         }
       ],
       "moveLog": [
@@ -708,51 +711,63 @@
           "name": "Baylor Scheierman",
           "dir": "in",
           "how": "trade"
+        },
+        {
+          "date": "2026-12-25 23:03",
+          "name": "Baylor Scheierman",
+          "dir": "out",
+          "how": "trade"
+        },
+        {
+          "date": "2026-12-25 23:03",
+          "name": "Keaton Wagler",
+          "dir": "in",
+          "how": "trade"
         }
       ],
       "acquisitionsLeft": 8,
       "projTotals": {
-        "fgPct": 0.4803,
-        "ftPct": 0.816,
-        "tpm": 1381,
-        "pts": 13827,
-        "treb": 5158,
-        "ast": 3322,
-        "stl": 962,
-        "blk": 525
+        "fgPct": 0.4786,
+        "ftPct": 0.8141,
+        "tpm": 1339,
+        "pts": 13897,
+        "treb": 4953,
+        "ast": 3404,
+        "stl": 913,
+        "blk": 532
       },
       "projRoto": {
-        "total": 91.5,
+        "total": 91,
         "fgPct": 11,
         "ftPct": 13,
-        "tpm": 8,
-        "pts": 11,
-        "treb": 14,
-        "ast": 12,
-        "stl": 12.5,
+        "tpm": 6,
+        "pts": 13,
+        "treb": 13,
+        "ast": 13,
+        "stl": 12,
         "blk": 10
       },
       "projRank": 1,
       "actualTotals": {
-        "fgPct": 0.4707,
-        "ftPct": 0.8183,
-        "tpm": 557,
-        "pts": 5535,
-        "treb": 2113,
-        "ast": 1444,
-        "stl": 397,
-        "blk": 200
+        "fgPct": 0.463,
+        "ftPct": 0.8184,
+        "tpm": 551,
+        "pts": 5661,
+        "treb": 2086,
+        "ast": 1471,
+        "stl": 391,
+        "blk": 203
       },
       "gamesPlayed": 373,
       "actualRoto": {
-        "total": 91.5,
-        "fgPct": 9,
+        "total": 88,
+        "fgPct": 6,
         "ftPct": 13,
-        "tpm": 8,
+        "tpm": 9,
         "pts": 13,
-        "treb": 14,
+        "treb": 13,
         "ast": 13,
-        "stl": 14.5,
+        "stl": 14,
         "blk": 7
       },
       "actualRank": 2,
@@ -785,12 +800,8 @@
         "complete": true,
         "teamNameInferred": false
       },
-      "pendingIn": [
-        "Baylor Scheierman"
-      ],
-      "pendingOut": [
-        "Keaton Wagler"
-      ]
+      "pendingIn": [],
+      "pendingOut": []
     },
     {
       "name": "Billy Hoyle's Boy-les",
@@ -1492,15 +1503,15 @@
         "blk": 561
       },
       "projRoto": {
-        "total": 90,
-        "fgPct": 3,
+        "total": 89,
+        "fgPct": 4,
         "ftPct": 14,
         "tpm": 15,
         "pts": 15,
-        "treb": 8,
+        "treb": 7,
         "ast": 14,
         "stl": 9,
-        "blk": 12
+        "blk": 11
       },
       "projRank": 2,
       "actualTotals": {
@@ -1515,14 +1526,14 @@
       },
       "gamesPlayed": 361,
       "actualRoto": {
-        "total": 94,
+        "total": 95,
         "fgPct": 4,
         "ftPct": 15,
         "tpm": 14,
         "pts": 15,
         "treb": 8,
         "ast": 14,
-        "stl": 10,
+        "stl": 11,
         "blk": 14
       },
       "actualRank": 1,
@@ -1559,43 +1570,44 @@
       "pendingOut": []
     },
     {
-      "name": "Super Maru",
+      "name": "Fishy Achilles",
       "previousNames": [],
       "isMine": false,
       "isManaged": false,
       "spent": 200,
-      "acquisitions": 9,
+      "acquisitions": 10,
       "roster": [
         {
-          "name": "Anthony Edwards",
-          "rk": 41,
-          "nbaTeam": "MIN",
+          "name": "Scottie Barnes",
+          "rk": 5,
+          "nbaTeam": "TOR",
           "pos": [
-            "PG",
-            "SG"
+            "SF",
+            "PF",
+            "C"
           ],
-          "price": 65,
-          "pick": 10,
+          "price": 52,
+          "pick": 25,
           "acquired": "draft",
           "acquiredDate": "2026-10-18",
-          "projZ": 8,
+          "projZ": 7.52,
           "stats": {
-            "gp": 4,
-            "mpg": 33.7,
-            "fgPct": 0.481,
-            "fgm": 12.5,
-            "fga": 26,
-            "ftPct": 0.75,
-            "ftm": 3.8,
-            "fta": 5,
-            "tpm": 4.5,
-            "pts": 33.3,
-            "treb": 4.8,
-            "ast": 3.5,
-            "stl": 2,
-            "blk": 0.8,
-            "valueTotal": 10.33,
-            "rank": 7
+            "gp": 20,
+            "mpg": 34.9,
+            "fgPct": 0.507,
+            "fgm": 11.2,
+            "fga": 22.1,
+            "ftPct": 0.742,
+            "ftm": 4.8,
+            "fta": 6.4,
+            "tpm": 0.9,
+            "pts": 28.1,
+            "treb": 6.8,
+            "ast": 5.6,
+            "stl": 1.6,
+            "blk": 1.2,
+            "valueTotal": 8.38,
+            "rank": 13
           },
           "injury": {
             "status": "O",
@@ -1604,274 +1616,152 @@
           "thisWeek": {
             "slot": "IL",
             "status": "O",
-            "gameToday": "10:30 pm @ DEN"
+            "gameToday": "Q2 1:13, 52-50 vs NOP"
           }
         },
         {
-          "name": "Joel Embiid",
-          "rk": 95,
-          "nbaTeam": "PHI",
+          "name": "Derrick White",
+          "rk": 38,
+          "nbaTeam": "BOS",
           "pos": [
-            "C"
+            "PG",
+            "SG"
           ],
-          "price": 25,
-          "pick": 31,
+          "price": 33,
+          "pick": 37,
           "acquired": "draft",
           "acquiredDate": "2026-10-18",
-          "projZ": 3.91,
-          "stats": {
-            "gp": 22,
-            "mpg": 31.8,
-            "fgPct": 0.41,
-            "fgm": 6.1,
-            "fga": 15,
-            "ftPct": 0.882,
-            "ftm": 7.1,
-            "fta": 8.1,
-            "tpm": 0.5,
-            "pts": 19.9,
-            "treb": 8.9,
-            "ast": 4.3,
-            "stl": 1,
-            "blk": 1,
-            "valueTotal": 5.56,
-            "rank": 28
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": "Q",
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Domantas Sabonis",
-          "rk": 20,
-          "nbaTeam": "SAC",
-          "pos": [
-            "PF",
-            "C"
-          ],
-          "price": 37,
-          "pick": 32,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 3.11,
+          "projZ": 2.31,
           "stats": {
             "gp": 29,
-            "mpg": 31.3,
-            "fgPct": 0.616,
-            "fgm": 5.7,
-            "fga": 9.2,
-            "ftPct": 0.757,
-            "ftm": 2.9,
-            "fta": 3.8,
-            "tpm": 0.2,
-            "pts": 14.5,
-            "treb": 12.7,
-            "ast": 4.5,
-            "stl": 0.6,
-            "blk": 0.2,
-            "valueTotal": 4.33,
-            "rank": 40
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "PF",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "De'Aaron Fox",
-          "rk": 76,
-          "nbaTeam": "SAS",
-          "pos": [
-            "PG"
-          ],
-          "price": 20,
-          "pick": 47,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 0.37,
-          "stats": {
-            "gp": 22,
-            "mpg": 29.7,
-            "fgPct": 0.468,
-            "fgm": 4.3,
-            "fga": 9.1,
-            "ftPct": 0.83,
-            "ftm": 3.3,
-            "fta": 4,
-            "tpm": 0.9,
-            "pts": 12.7,
-            "treb": 4,
-            "ast": 5.8,
-            "stl": 0.9,
-            "blk": 0.4,
-            "valueTotal": 1.3,
-            "rank": 109
-          },
-          "injury": {
-            "status": "O",
-            "note": "Hamstring"
-          },
-          "thisWeek": {
-            "slot": "IL",
-            "status": "O",
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Coby White",
-          "rk": 186,
-          "nbaTeam": "CHA",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 13,
-          "pick": 77,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 2.18,
-          "stats": {
-            "gp": 21,
-            "mpg": 25.5,
-            "fgPct": 0.413,
-            "fgm": 5.9,
-            "fga": 14.3,
-            "ftPct": 0.942,
-            "ftm": 3.9,
-            "fta": 4.1,
-            "tpm": 2.4,
-            "pts": 18.1,
-            "treb": 2.5,
-            "ast": 4.2,
-            "stl": 0.8,
-            "blk": 0.3,
-            "valueTotal": 2.1,
-            "rank": 88
-          },
-          "injury": {
-            "status": "O",
-            "note": "Groin"
-          },
-          "thisWeek": {
-            "slot": "Util",
-            "status": "O",
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Ayo Dosunmu",
-          "rk": 22,
-          "nbaTeam": "MIN",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 2,
-          "pick": 108,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 1.94,
-          "stats": {
-            "gp": 33,
-            "mpg": 33.2,
-            "fgPct": 0.499,
-            "fgm": 6.9,
-            "fga": 13.9,
-            "ftPct": 0.838,
-            "ftm": 1.7,
+            "mpg": 30.4,
+            "fgPct": 0.423,
+            "fgm": 5,
+            "fga": 11.8,
+            "ftPct": 0.883,
+            "ftm": 1.8,
             "fta": 2.1,
-            "tpm": 2.1,
-            "pts": 17.7,
-            "treb": 4.2,
-            "ast": 3.7,
+            "tpm": 2,
+            "pts": 13.9,
+            "treb": 3.6,
+            "ast": 5.1,
             "stl": 1.2,
-            "blk": 0.5,
-            "valueTotal": 3.8,
-            "rank": 48
+            "blk": 0.7,
+            "valueTotal": 2.62,
+            "rank": 76
           },
           "injury": null,
           "thisWeek": {
             "slot": "SG",
             "status": null,
-            "gameToday": "10:30 pm @ DEN"
+            "gameToday": "Q1 2:12, 21-17 vs CLE"
           }
         },
         {
-          "name": "John Collins",
-          "rk": 143,
-          "nbaTeam": "DET",
+          "name": "James Harden",
+          "rk": 15,
+          "nbaTeam": "CLE",
           "pos": [
-            "PF",
-            "C"
+            "PG",
+            "SG"
           ],
-          "price": 3,
-          "pick": 115,
+          "price": 36,
+          "pick": 48,
           "acquired": "draft",
           "acquiredDate": "2026-10-18",
-          "projZ": 0.17,
+          "projZ": 4.96,
           "stats": {
-            "gp": 31,
-            "mpg": 25.3,
-            "fgPct": 0.498,
-            "fgm": 4.5,
-            "fga": 9,
-            "ftPct": 0.716,
-            "ftm": 1.5,
-            "fta": 2.2,
-            "tpm": 1.7,
-            "pts": 12.2,
-            "treb": 5.3,
-            "ast": 1,
-            "stl": 0.6,
-            "blk": 0.9,
-            "valueTotal": -0.05,
-            "rank": 142
+            "gp": 30,
+            "mpg": 34,
+            "fgPct": 0.427,
+            "fgm": 5.6,
+            "fga": 13.1,
+            "ftPct": 0.891,
+            "ftm": 5.5,
+            "fta": 6.1,
+            "tpm": 2.9,
+            "pts": 19.6,
+            "treb": 4.5,
+            "ast": 6.7,
+            "stl": 0.9,
+            "blk": 0.5,
+            "valueTotal": 6.25,
+            "rank": 24
           },
-          "injury": {
-            "status": "O",
-            "note": "Ankle"
-          },
+          "injury": null,
           "thisWeek": {
-            "slot": "IL",
-            "status": "Q",
+            "slot": "PG",
+            "status": null,
+            "gameToday": "Q1 2:12, 17-21 @ BOS *"
+          }
+        },
+        {
+          "name": "Trey Murphy III",
+          "rk": 42,
+          "nbaTeam": "NOP",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "price": 34,
+          "pick": 49,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 4.82,
+          "stats": {
+            "gp": 23,
+            "mpg": 32.9,
+            "fgPct": 0.458,
+            "fgm": 5.5,
+            "fga": 12,
+            "ftPct": 0.876,
+            "ftm": 3.4,
+            "fta": 3.9,
+            "tpm": 2.7,
+            "pts": 17,
+            "treb": 4.6,
+            "ast": 2.6,
+            "stl": 1.4,
+            "blk": 0.3,
+            "valueTotal": 3.67,
+            "rank": 51
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "SF",
+            "status": null,
             "gameToday": null
           }
         },
         {
-          "name": "Bobby Portis Jr.",
-          "rk": 249,
-          "nbaTeam": "MIA",
+          "name": "Zach Edey",
+          "rk": 94,
+          "nbaTeam": "MEM",
           "pos": [
-            "PF",
             "C"
           ],
-          "price": 1,
-          "pick": 157,
+          "price": 24,
+          "pick": 92,
           "acquired": "draft",
           "acquiredDate": "2026-10-18",
-          "projZ": -3.64,
+          "projZ": 1.17,
           "stats": {
-            "gp": 32,
-            "mpg": 18.2,
-            "fgPct": 0.376,
-            "fgm": 2.7,
-            "fga": 7.2,
-            "ftPct": 0.773,
-            "ftm": 0.5,
-            "fta": 0.7,
-            "tpm": 1.4,
-            "pts": 7.3,
-            "treb": 5.3,
-            "ast": 1.1,
-            "stl": 0.6,
-            "blk": 0.4,
-            "valueTotal": -3.62,
-            "rank": 246
+            "gp": 28,
+            "mpg": 20.5,
+            "fgPct": 0.602,
+            "fgm": 3.5,
+            "fga": 5.8,
+            "ftPct": 0.846,
+            "ftm": 2,
+            "fta": 2.3,
+            "tpm": 0.1,
+            "pts": 9,
+            "treb": 7,
+            "ast": 0.9,
+            "stl": 0.3,
+            "blk": 1.2,
+            "valueTotal": 0.45,
+            "rank": 130
           },
           "injury": null,
           "thisWeek": {
@@ -1881,76 +1771,72 @@
           }
         },
         {
-          "name": "Aaron Wiggins",
-          "rk": 133,
-          "nbaTeam": "ATL",
+          "name": "Neemias Queta",
+          "rk": 56,
+          "nbaTeam": "BOS",
+          "pos": [
+            "C"
+          ],
+          "price": 4,
+          "pick": 105,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": -0.18,
+          "stats": {
+            "gp": 28,
+            "mpg": 23.7,
+            "fgPct": 0.615,
+            "fgm": 4.4,
+            "fga": 7.1,
+            "ftPct": 0.646,
+            "ftm": 1.9,
+            "fta": 2.9,
+            "tpm": 0.4,
+            "pts": 11.1,
+            "treb": 7.7,
+            "ast": 2.2,
+            "stl": 0.4,
+            "blk": 1.1,
+            "valueTotal": 0.7,
+            "rank": 125
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": "Q1 2:12, 21-17 vs CLE"
+          }
+        },
+        {
+          "name": "Norman Powell",
+          "rk": 88,
+          "nbaTeam": "CHI",
           "pos": [
             "SG",
             "SF"
           ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-10-25 17:54",
-          "projZ": -0.71,
+          "price": 8,
+          "pick": 111,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 1.46,
           "stats": {
-            "gp": 26,
-            "mpg": 25.7,
-            "fgPct": 0.438,
-            "fgm": 5.2,
-            "fga": 11.8,
-            "ftPct": 0.696,
-            "ftm": 0.6,
-            "fta": 0.9,
-            "tpm": 2.7,
-            "pts": 13.7,
-            "treb": 3.3,
-            "ast": 2.2,
-            "stl": 0.9,
-            "blk": 0.3,
-            "valueTotal": -0.67,
-            "rank": 158
-          },
-          "injury": {
-            "status": "O",
-            "note": "Achilles"
-          },
-          "thisWeek": {
-            "slot": "BN",
-            "status": "O",
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Precious Achiuwa",
-          "rk": 221,
-          "nbaTeam": "SAC",
-          "pos": [
-            "PF",
-            "C"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-10-31 11:09",
-          "projZ": -2.7,
-          "stats": {
-            "gp": 27,
-            "mpg": 24.7,
-            "fgPct": 0.495,
-            "fgm": 4,
-            "fga": 8.1,
-            "ftPct": 0.662,
-            "ftm": 1.8,
-            "fta": 2.7,
-            "tpm": 0.3,
-            "pts": 10.1,
-            "treb": 5.7,
-            "ast": 1.2,
-            "stl": 1,
-            "blk": 0.8,
-            "valueTotal": -1.75,
-            "rank": 192
+            "gp": 21,
+            "mpg": 29.4,
+            "fgPct": 0.444,
+            "fgm": 6.8,
+            "fga": 15.3,
+            "ftPct": 0.797,
+            "ftm": 5.2,
+            "fta": 6.6,
+            "tpm": 2.4,
+            "pts": 21.2,
+            "treb": 2.4,
+            "ast": 2.1,
+            "stl": 1.1,
+            "blk": 0.2,
+            "valueTotal": 0.56,
+            "rank": 128
           },
           "injury": null,
           "thisWeek": {
@@ -1960,128 +1846,49 @@
           }
         },
         {
-          "name": "De'Anthony Melton",
-          "rk": 194,
-          "nbaTeam": "GSW",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-11-01 07:33",
-          "projZ": -2.09,
-          "stats": {
-            "gp": 24,
-            "mpg": 23.3,
-            "fgPct": 0.387,
-            "fgm": 3.2,
-            "fga": 8.3,
-            "ftPct": 0.842,
-            "ftm": 1.3,
-            "fta": 1.6,
-            "tpm": 2.3,
-            "pts": 10,
-            "treb": 3.8,
-            "ast": 3.2,
-            "stl": 1.5,
-            "blk": 0.6,
-            "valueTotal": 1,
-            "rank": 114
-          },
-          "injury": {
-            "status": "O",
-            "note": "Knee"
-          },
-          "thisWeek": {
-            "slot": "BN",
-            "status": "O",
-            "gameToday": "9:00 pm @ PHX"
-          }
-        },
-        {
-          "name": "Cameron Johnson",
-          "rk": 103,
-          "nbaTeam": "DEN",
+          "name": "Rui Hachimura",
+          "rk": 117,
+          "nbaTeam": "LAC",
           "pos": [
             "SF",
             "PF"
           ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-11-08 09:51",
-          "projZ": -1.53,
+          "price": 2,
+          "pick": 121,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 0.4,
           "stats": {
-            "gp": 27,
-            "mpg": 27.7,
-            "fgPct": 0.45,
-            "fgm": 4.3,
-            "fga": 9.6,
-            "ftPct": 0.833,
-            "ftm": 1.5,
-            "fta": 1.8,
-            "tpm": 1.9,
-            "pts": 12,
-            "treb": 3.5,
-            "ast": 2.3,
-            "stl": 1.3,
+            "gp": 25,
+            "mpg": 29.6,
+            "fgPct": 0.448,
+            "fgm": 5.2,
+            "fga": 11.6,
+            "ftPct": 0.7,
+            "ftm": 1.4,
+            "fta": 2,
+            "tpm": 2.3,
+            "pts": 14.1,
+            "treb": 6.2,
+            "ast": 1.5,
+            "stl": 0.8,
             "blk": 0.2,
-            "valueTotal": -0.12,
-            "rank": 144
+            "valueTotal": -0.75,
+            "rank": 166
           },
-          "injury": null,
+          "injury": {
+            "status": "O",
+            "note": "Illness"
+          },
           "thisWeek": {
-            "slot": "SF",
-            "status": null,
+            "slot": "IL",
+            "status": "D",
             "gameToday": "10:30 pm vs MIN"
           }
         },
         {
-          "name": "Draymond Green",
-          "rk": 110,
-          "nbaTeam": "GSW",
-          "pos": [
-            "PF",
-            "C"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-11-22 08:25",
-          "projZ": 0,
-          "stats": {
-            "gp": 24,
-            "mpg": 25.9,
-            "fgPct": 0.388,
-            "fgm": 1.6,
-            "fga": 4.1,
-            "ftPct": 0.571,
-            "ftm": 0.5,
-            "fta": 0.9,
-            "tpm": 0.6,
-            "pts": 4.3,
-            "treb": 4.5,
-            "ast": 5.7,
-            "stl": 0.9,
-            "blk": 0.7,
-            "valueTotal": -1.46,
-            "rank": 187
-          },
-          "injury": {
-            "status": "O",
-            "note": "Rest"
-          },
-          "thisWeek": {
-            "slot": "BN",
-            "status": "O",
-            "gameToday": "9:00 pm @ PHX"
-          }
-        },
-        {
-          "name": "Kelly Oubre Jr.",
-          "rk": 129,
+          "name": "Obi Toppin",
+          "rk": 208,
           "nbaTeam": "IND",
           "pos": [
             "SF",
@@ -2090,25 +1897,101 @@
           "price": 0,
           "pick": null,
           "acquired": "FA",
-          "acquiredDate": "2026-12-13 09:14",
-          "projZ": 0.6,
+          "acquiredDate": "2026-10-26 09:41",
+          "projZ": -2.29,
           "stats": {
-            "gp": 30,
-            "mpg": 26.4,
-            "fgPct": 0.474,
-            "fgm": 4.6,
-            "fga": 9.6,
-            "ftPct": 0.75,
-            "ftm": 2.4,
-            "fta": 3.2,
-            "tpm": 1.7,
-            "pts": 13.2,
-            "treb": 3.7,
-            "ast": 0.9,
-            "stl": 0.9,
-            "blk": 1,
-            "valueTotal": -0.01,
-            "rank": 141
+            "gp": 29,
+            "mpg": 20.3,
+            "fgPct": 0.525,
+            "fgm": 4.3,
+            "fga": 8.3,
+            "ftPct": 0.795,
+            "ftm": 1.2,
+            "fta": 1.5,
+            "tpm": 1.8,
+            "pts": 11.7,
+            "treb": 4,
+            "ast": 1.5,
+            "stl": 0.4,
+            "blk": 0.2,
+            "valueTotal": -1.47,
+            "rank": 188
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "PF",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Jeremiah Fears",
+          "rk": 72,
+          "nbaTeam": "NOP",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-10-30 08:03",
+          "projZ": -1.9,
+          "stats": {
+            "gp": 33,
+            "mpg": 31.2,
+            "fgPct": 0.407,
+            "fgm": 5.5,
+            "fga": 13.6,
+            "ftPct": 0.826,
+            "ftm": 3,
+            "fta": 3.7,
+            "tpm": 1.1,
+            "pts": 15.2,
+            "treb": 4.5,
+            "ast": 5.2,
+            "stl": 1.2,
+            "blk": 0.5,
+            "valueTotal": 1,
+            "rank": 115
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": "Q2 1:13, 50-52 @ TOR *"
+          }
+        },
+        {
+          "name": "Cam Spencer",
+          "rk": 81,
+          "nbaTeam": "MEM",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-11-04 18:51",
+          "projZ": 2.7,
+          "stats": {
+            "gp": 34,
+            "mpg": 26.6,
+            "fgPct": 0.502,
+            "fgm": 4.9,
+            "fga": 9.7,
+            "ftPct": 0.94,
+            "ftm": 2.3,
+            "fta": 2.5,
+            "tpm": 2.2,
+            "pts": 14.2,
+            "treb": 3.3,
+            "ast": 6.2,
+            "stl": 1.1,
+            "blk": 0.2,
+            "valueTotal": 4.21,
+            "rank": 43
           },
           "injury": null,
           "thisWeek": {
@@ -2118,206 +2001,266 @@
           }
         },
         {
-          "name": "Ja'Kobe Walter",
-          "rk": 96,
-          "nbaTeam": "TOR",
+          "name": "Maxime Raynaud",
+          "rk": 263,
+          "nbaTeam": "SAC",
           "pos": [
-            "PG",
-            "SG"
+            "C"
           ],
           "price": 0,
           "pick": null,
           "acquired": "FA",
-          "acquiredDate": "2026-12-20 21:47",
-          "projZ": -0.43,
+          "acquiredDate": "2026-11-09 21:01",
+          "projZ": -4.06,
           "stats": {
-            "gp": 31,
-            "mpg": 31.2,
-            "fgPct": 0.372,
-            "fgm": 3.4,
-            "fga": 9.2,
-            "ftPct": 0.762,
-            "ftm": 2,
-            "fta": 2.6,
-            "tpm": 2.1,
-            "pts": 10.9,
-            "treb": 3.7,
-            "ast": 2.1,
-            "stl": 1.1,
+            "gp": 10,
+            "mpg": 16.5,
+            "fgPct": 0.611,
+            "fgm": 3.3,
+            "fga": 5.4,
+            "ftPct": 0.8,
+            "ftm": 0.8,
+            "fta": 1,
+            "tpm": 0.2,
+            "pts": 7.6,
+            "treb": 4.3,
+            "ast": 2.6,
+            "stl": 0.2,
             "blk": 0.2,
-            "valueTotal": -2.44,
-            "rank": 212
+            "valueTotal": -2.94,
+            "rank": 225
           },
           "injury": null,
           "thisWeek": {
-            "slot": "PG",
+            "slot": "BN",
             "status": null,
-            "gameToday": "Q2 1:13, 52-50 vs NOP"
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Ryan Kalkbrenner",
+          "rk": 150,
+          "nbaTeam": "CHA",
+          "pos": [
+            "C"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-12-26 11:35",
+          "projZ": -1.99,
+          "stats": {
+            "gp": 30,
+            "mpg": 19,
+            "fgPct": 0.693,
+            "fgm": 2,
+            "fga": 2.9,
+            "ftPct": 0.829,
+            "ftm": 1,
+            "fta": 1.2,
+            "tpm": 0,
+            "pts": 5.1,
+            "treb": 5.4,
+            "ast": 1.5,
+            "stl": 0.4,
+            "blk": 1.2,
+            "valueTotal": -0.91,
+            "rank": 171
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "BN",
+            "status": null,
+            "gameToday": null
           }
         }
       ],
       "moveLog": [
         {
-          "date": "2026-10-18 18:09",
-          "name": "Corey Kispert",
+          "date": "2026-10-21 04:06",
+          "name": "Ben Simmons",
           "dir": "out",
           "how": "drop"
         },
         {
           "date": "2026-10-21 04:06",
-          "name": "Collin Sexton",
+          "name": "Morez Johnson Jr.",
           "dir": "in",
           "how": "Waiver"
         },
         {
-          "date": "2026-10-25 17:54",
-          "name": "Collin Sexton",
+          "date": "2026-10-21 04:06",
+          "name": "Brayden Burries",
+          "dir": "in",
+          "how": "Waiver"
+        },
+        {
+          "date": "2026-10-24 07:58",
+          "name": "Brayden Burries",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-10-25 17:54",
-          "name": "Aaron Wiggins",
+          "date": "2026-10-24 07:58",
+          "name": "Leonard Miller",
           "dir": "in",
           "how": "FA"
         },
         {
-          "date": "2026-10-31 11:09",
-          "name": "Tobias Harris",
+          "date": "2026-10-26 09:41",
+          "name": "Morez Johnson Jr.",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-10-31 11:09",
-          "name": "Precious Achiuwa",
+          "date": "2026-10-26 09:41",
+          "name": "Obi Toppin",
           "dir": "in",
           "how": "FA"
         },
         {
-          "date": "2026-11-01 07:33",
-          "name": "De'Anthony Melton",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-08 09:45",
-          "name": "Nolan Traore",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-08 09:51",
-          "name": "Luguentz Dort",
+          "date": "2026-10-27 11:43",
+          "name": "Sandro Mamukelashvili",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-11-08 09:51",
-          "name": "Cameron Johnson",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-22 08:25",
-          "name": "Draymond Green",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-12-13 09:00",
-          "name": "Nolan Traore",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-12-13 09:14",
-          "name": "Kelly Oubre Jr.",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-12-20 21:43",
-          "name": "Jalen Williams",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-12-20 21:47",
+          "date": "2026-10-27 11:43",
           "name": "Ja'Kobe Walter",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-10-30 08:03",
+          "name": "Egor Dëmin",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-10-30 08:03",
+          "name": "Jeremiah Fears",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-04 18:51",
+          "name": "Cam Spencer",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-08 09:17",
+          "name": "Leonard Miller",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-09 21:01",
+          "name": "Maxime Raynaud",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-12-07 07:28",
+          "name": "Ja'Kobe Walter",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-12-20 18:15",
+          "name": "Nic Claxton",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-12-20 18:15",
+          "name": "Bennett Stirtz",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-12-26 11:35",
+          "name": "Bennett Stirtz",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-12-26 11:35",
+          "name": "Ryan Kalkbrenner",
           "dir": "in",
           "how": "FA"
         }
       ],
-      "acquisitionsLeft": 9,
+      "acquisitionsLeft": 8,
       "projTotals": {
-        "fgPct": 0.4696,
-        "ftPct": 0.8001,
-        "tpm": 1569,
-        "pts": 13921,
-        "treb": 5148,
-        "ast": 2818,
-        "stl": 962,
-        "blk": 513
+        "fgPct": 0.4929,
+        "ftPct": 0.8188,
+        "tpm": 1318,
+        "pts": 13312,
+        "treb": 4509,
+        "ast": 2974,
+        "stl": 789,
+        "blk": 617
       },
       "projRoto": {
-        "total": 78.5,
-        "fgPct": 7,
-        "ftPct": 8,
-        "tpm": 12,
-        "pts": 12,
-        "treb": 13,
-        "ast": 5,
-        "stl": 12.5,
-        "blk": 9
+        "total": 70,
+        "fgPct": 13,
+        "ftPct": 15,
+        "tpm": 5,
+        "pts": 8,
+        "treb": 5,
+        "ast": 7,
+        "stl": 4,
+        "blk": 13
       },
       "projRank": 3,
       "actualTotals": {
-        "fgPct": 0.4548,
-        "ftPct": 0.7916,
-        "tpm": 587,
-        "pts": 4877,
-        "treb": 1955,
-        "ast": 1101,
-        "stl": 366,
-        "blk": 206
+        "fgPct": 0.4806,
+        "ftPct": 0.8191,
+        "tpm": 512,
+        "pts": 4857,
+        "treb": 1680,
+        "ast": 1186,
+        "stl": 291,
+        "blk": 207
       },
-      "gamesPlayed": 383,
+      "gamesPlayed": 340,
       "actualRoto": {
-        "total": 58,
-        "fgPct": 3,
-        "ftPct": 7,
-        "tpm": 10,
-        "pts": 4,
-        "treb": 11,
-        "ast": 4,
-        "stl": 11,
+        "total": 61,
+        "fgPct": 12,
+        "ftPct": 14,
+        "tpm": 5,
+        "pts": 6,
+        "treb": 4,
+        "ast": 9,
+        "stl": 3,
         "blk": 8
       },
-      "actualRank": 10,
+      "actualRank": 9,
       "realTotals": {
-        "fgPct": 0.455,
-        "ftPct": 0.81,
-        "tpm": 377,
-        "pts": 3278,
-        "treb": 1271,
-        "ast": 759,
-        "stl": 219,
-        "blk": 114
+        "fgPct": 0.459,
+        "ftPct": 0.828,
+        "tpm": 353,
+        "pts": 3487,
+        "treb": 1149,
+        "ast": 902,
+        "stl": 222,
+        "blk": 134
       },
-      "realGp": 228,
-      "yahooRank": 14,
+      "realGp": 232,
+      "yahooRank": 12,
       "realRoto": {
-        "total": 39.5,
-        "fgPct": 2,
-        "ftPct": 11,
-        "tpm": 7.5,
-        "pts": 2,
-        "treb": 7,
-        "ast": 3,
-        "stl": 5,
-        "blk": 2
+        "total": 51,
+        "fgPct": 4,
+        "ftPct": 14,
+        "tpm": 6,
+        "pts": 4,
+        "treb": 1,
+        "ast": 9,
+        "stl": 7,
+        "blk": 6
       },
-      "realRank": 14,
+      "realRank": 12,
       "lineup": {
         "asOf": "2026-12-28",
         "complete": true,
@@ -3011,13 +2954,13 @@
         "blk": 484
       },
       "projRoto": {
-        "total": 71,
+        "total": 69,
         "fgPct": 10,
         "ftPct": 1,
         "tpm": 13,
         "pts": 14,
-        "treb": 7,
-        "ast": 13,
+        "treb": 6,
+        "ast": 12,
         "stl": 8,
         "blk": 5
       },
@@ -3034,17 +2977,17 @@
       },
       "gamesPlayed": 346,
       "actualRoto": {
-        "total": 52.5,
-        "fgPct": 6,
+        "total": 55,
+        "fgPct": 7,
         "ftPct": 3,
         "tpm": 11,
-        "pts": 5,
-        "treb": 5,
+        "pts": 7,
+        "treb": 3,
         "ast": 7,
-        "stl": 6.5,
-        "blk": 9
+        "stl": 7,
+        "blk": 10
       },
-      "actualRank": 11,
+      "actualRank": 10,
       "realTotals": {
         "fgPct": 0.481,
         "ftPct": 0.723,
@@ -3607,12 +3550,12 @@
         "blk": 357
       },
       "projRoto": {
-        "total": 69,
-        "fgPct": 6,
+        "total": 68,
+        "fgPct": 5,
         "ftPct": 7,
-        "tpm": 11,
-        "pts": 9,
-        "treb": 6,
+        "tpm": 12,
+        "pts": 10,
+        "treb": 4,
         "ast": 15,
         "stl": 14,
         "blk": 1
@@ -3630,17 +3573,17 @@
       },
       "gamesPlayed": 348,
       "actualRoto": {
-        "total": 76,
+        "total": 75,
         "fgPct": 5,
         "ftPct": 12,
         "tpm": 15,
         "pts": 12,
-        "treb": 7,
+        "treb": 6,
         "ast": 15,
         "stl": 9,
         "blk": 1
       },
-      "actualRank": 4,
+      "actualRank": 5,
       "realTotals": {
         "fgPct": 0.469,
         "ftPct": 0.823,
@@ -3674,465 +3617,125 @@
       "pendingOut": []
     },
     {
-      "name": "Fishy Achilles",
-      "previousNames": [],
+      "name": "Finn will turn Bert into bacon",
+      "previousNames": [
+        "Finn",
+        "Finn will cook Burt",
+        "Finn will eat fish from bert",
+        "The Hot dogers"
+      ],
       "isMine": false,
-      "isManaged": false,
+      "isManaged": true,
       "spent": 200,
-      "acquisitions": 9,
+      "acquisitions": 17,
       "roster": [
         {
-          "name": "Scottie Barnes",
-          "rk": 5,
-          "nbaTeam": "TOR",
+          "name": "Victor Wembanyama",
+          "rk": 1,
+          "nbaTeam": "SAS",
           "pos": [
-            "SF",
-            "PF",
             "C"
           ],
-          "price": 52,
-          "pick": 25,
+          "price": 87,
+          "pick": 3,
           "acquired": "draft",
           "acquiredDate": "2026-10-18",
-          "projZ": 7.52,
+          "projZ": 19.79,
           "stats": {
-            "gp": 20,
-            "mpg": 34.9,
-            "fgPct": 0.507,
-            "fgm": 11.2,
-            "fga": 22.1,
-            "ftPct": 0.742,
-            "ftm": 4.8,
-            "fta": 6.4,
-            "tpm": 0.9,
-            "pts": 28.1,
-            "treb": 6.8,
-            "ast": 5.6,
-            "stl": 1.6,
-            "blk": 1.2,
-            "valueTotal": 8.38,
-            "rank": 13
+            "gp": 30,
+            "mpg": 31.8,
+            "fgPct": 0.522,
+            "fgm": 11.4,
+            "fga": 21.8,
+            "ftPct": 0.799,
+            "ftm": 7,
+            "fta": 8.8,
+            "tpm": 2.1,
+            "pts": 31.9,
+            "treb": 12.7,
+            "ast": 2.9,
+            "stl": 1.4,
+            "blk": 3.6,
+            "valueTotal": 18.72,
+            "rank": 1
           },
           "injury": {
             "status": "O",
-            "note": "Knee"
+            "note": "Ankle"
           },
           "thisWeek": {
-            "slot": "IL",
-            "status": "O",
-            "gameToday": "Q2 1:13, 52-50 vs NOP"
+            "slot": "C",
+            "status": "Q",
+            "gameToday": null
           }
         },
         {
-          "name": "Derrick White",
-          "rk": 38,
-          "nbaTeam": "BOS",
+          "name": "Trae Young",
+          "rk": 31,
+          "nbaTeam": "WAS",
           "pos": [
-            "PG",
-            "SG"
+            "PG"
           ],
-          "price": 33,
-          "pick": 37,
+          "price": 39,
+          "pick": 26,
           "acquired": "draft",
           "acquiredDate": "2026-10-18",
-          "projZ": 2.31,
+          "projZ": 4.87,
           "stats": {
-            "gp": 29,
-            "mpg": 30.4,
-            "fgPct": 0.423,
-            "fgm": 5,
-            "fga": 11.8,
-            "ftPct": 0.883,
-            "ftm": 1.8,
-            "fta": 2.1,
-            "tpm": 2,
-            "pts": 13.9,
-            "treb": 3.6,
-            "ast": 5.1,
+            "gp": 33,
+            "mpg": 34.1,
+            "fgPct": 0.393,
+            "fgm": 4.9,
+            "fga": 12.6,
+            "ftPct": 0.859,
+            "ftm": 5.2,
+            "fta": 6,
+            "tpm": 2.4,
+            "pts": 17.4,
+            "treb": 2.8,
+            "ast": 9.1,
             "stl": 1.2,
-            "blk": 0.7,
-            "valueTotal": 2.62,
-            "rank": 76
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "SG",
-            "status": null,
-            "gameToday": "Q1 2:12, 21-17 vs CLE"
-          }
-        },
-        {
-          "name": "James Harden",
-          "rk": 15,
-          "nbaTeam": "CLE",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 36,
-          "pick": 48,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 4.96,
-          "stats": {
-            "gp": 30,
-            "mpg": 34,
-            "fgPct": 0.427,
-            "fgm": 5.6,
-            "fga": 13.1,
-            "ftPct": 0.891,
-            "ftm": 5.5,
-            "fta": 6.1,
-            "tpm": 2.9,
-            "pts": 19.6,
-            "treb": 4.5,
-            "ast": 6.7,
-            "stl": 0.9,
-            "blk": 0.5,
-            "valueTotal": 6.25,
-            "rank": 24
+            "blk": 0.2,
+            "valueTotal": 4.26,
+            "rank": 41
           },
           "injury": null,
           "thisWeek": {
             "slot": "PG",
             "status": null,
-            "gameToday": "Q1 2:12, 17-21 @ BOS *"
+            "gameToday": null
           }
         },
         {
-          "name": "Trey Murphy III",
-          "rk": 42,
-          "nbaTeam": "NOP",
+          "name": "Josh Hart",
+          "rk": 107,
+          "nbaTeam": "NYK",
           "pos": [
             "SG",
             "SF"
           ],
-          "price": 34,
-          "pick": 49,
+          "price": 5,
+          "pick": 101,
           "acquired": "draft",
           "acquiredDate": "2026-10-18",
-          "projZ": 4.82,
+          "projZ": 0.16,
           "stats": {
-            "gp": 23,
-            "mpg": 32.9,
-            "fgPct": 0.458,
-            "fgm": 5.5,
-            "fga": 12,
-            "ftPct": 0.876,
-            "ftm": 3.4,
-            "fta": 3.9,
-            "tpm": 2.7,
-            "pts": 17,
-            "treb": 4.6,
-            "ast": 2.6,
-            "stl": 1.4,
-            "blk": 0.3,
-            "valueTotal": 3.67,
-            "rank": 51
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "SF",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Zach Edey",
-          "rk": 94,
-          "nbaTeam": "MEM",
-          "pos": [
-            "C"
-          ],
-          "price": 24,
-          "pick": 92,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 1.17,
-          "stats": {
-            "gp": 28,
-            "mpg": 20.5,
-            "fgPct": 0.602,
-            "fgm": 3.5,
-            "fga": 5.8,
-            "ftPct": 0.846,
-            "ftm": 2,
-            "fta": 2.3,
-            "tpm": 0.1,
-            "pts": 9,
-            "treb": 7,
-            "ast": 0.9,
-            "stl": 0.3,
-            "blk": 1.2,
-            "valueTotal": 0.45,
-            "rank": 130
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "C",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Neemias Queta",
-          "rk": 56,
-          "nbaTeam": "BOS",
-          "pos": [
-            "C"
-          ],
-          "price": 4,
-          "pick": 105,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": -0.18,
-          "stats": {
-            "gp": 28,
-            "mpg": 23.7,
-            "fgPct": 0.615,
-            "fgm": 4.4,
-            "fga": 7.1,
-            "ftPct": 0.646,
-            "ftm": 1.9,
-            "fta": 2.9,
-            "tpm": 0.4,
-            "pts": 11.1,
-            "treb": 7.7,
-            "ast": 2.2,
-            "stl": 0.4,
-            "blk": 1.1,
-            "valueTotal": 0.7,
-            "rank": 125
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": "Q1 2:12, 21-17 vs CLE"
-          }
-        },
-        {
-          "name": "Norman Powell",
-          "rk": 88,
-          "nbaTeam": "CHI",
-          "pos": [
-            "SG",
-            "SF"
-          ],
-          "price": 8,
-          "pick": 111,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 1.46,
-          "stats": {
-            "gp": 21,
-            "mpg": 29.4,
-            "fgPct": 0.444,
-            "fgm": 6.8,
-            "fga": 15.3,
-            "ftPct": 0.797,
-            "ftm": 5.2,
-            "fta": 6.6,
-            "tpm": 2.4,
-            "pts": 21.2,
-            "treb": 2.4,
-            "ast": 2.1,
-            "stl": 1.1,
-            "blk": 0.2,
-            "valueTotal": 0.56,
-            "rank": 128
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Rui Hachimura",
-          "rk": 117,
-          "nbaTeam": "LAC",
-          "pos": [
-            "SF",
-            "PF"
-          ],
-          "price": 2,
-          "pick": 121,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 0.4,
-          "stats": {
-            "gp": 25,
-            "mpg": 29.6,
-            "fgPct": 0.448,
-            "fgm": 5.2,
-            "fga": 11.6,
-            "ftPct": 0.7,
-            "ftm": 1.4,
-            "fta": 2,
-            "tpm": 2.3,
-            "pts": 14.1,
-            "treb": 6.2,
-            "ast": 1.5,
-            "stl": 0.8,
-            "blk": 0.2,
-            "valueTotal": -0.75,
-            "rank": 166
-          },
-          "injury": {
-            "status": "O",
-            "note": "Illness"
-          },
-          "thisWeek": {
-            "slot": "IL",
-            "status": "D",
-            "gameToday": "10:30 pm vs MIN"
-          }
-        },
-        {
-          "name": "Obi Toppin",
-          "rk": 208,
-          "nbaTeam": "IND",
-          "pos": [
-            "SF",
-            "PF"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-10-26 09:41",
-          "projZ": -2.29,
-          "stats": {
-            "gp": 29,
-            "mpg": 20.3,
-            "fgPct": 0.525,
-            "fgm": 4.3,
-            "fga": 8.3,
-            "ftPct": 0.795,
-            "ftm": 1.2,
-            "fta": 1.5,
-            "tpm": 1.8,
-            "pts": 11.7,
-            "treb": 4,
-            "ast": 1.5,
-            "stl": 0.4,
-            "blk": 0.2,
-            "valueTotal": -1.47,
-            "rank": 188
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "PF",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Jeremiah Fears",
-          "rk": 72,
-          "nbaTeam": "NOP",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-10-30 08:03",
-          "projZ": -1.9,
-          "stats": {
-            "gp": 33,
-            "mpg": 31.2,
-            "fgPct": 0.407,
-            "fgm": 5.5,
-            "fga": 13.6,
-            "ftPct": 0.826,
-            "ftm": 3,
-            "fta": 3.7,
-            "tpm": 1.1,
-            "pts": 15.2,
-            "treb": 4.5,
-            "ast": 5.2,
+            "gp": 27,
+            "mpg": 32.1,
+            "fgPct": 0.392,
+            "fgm": 3.1,
+            "fga": 7.9,
+            "ftPct": 0.621,
+            "ftm": 0.7,
+            "fta": 1.1,
+            "tpm": 1.5,
+            "pts": 8.3,
+            "treb": 6.8,
+            "ast": 4.8,
             "stl": 1.2,
-            "blk": 0.5,
-            "valueTotal": 1,
-            "rank": 115
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": "Q2 1:13, 50-52 @ TOR *"
-          }
-        },
-        {
-          "name": "Cam Spencer",
-          "rk": 81,
-          "nbaTeam": "MEM",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-11-04 18:51",
-          "projZ": 2.7,
-          "stats": {
-            "gp": 34,
-            "mpg": 26.6,
-            "fgPct": 0.502,
-            "fgm": 4.9,
-            "fga": 9.7,
-            "ftPct": 0.94,
-            "ftm": 2.3,
-            "fta": 2.5,
-            "tpm": 2.2,
-            "pts": 14.2,
-            "treb": 3.3,
-            "ast": 6.2,
-            "stl": 1.1,
             "blk": 0.2,
-            "valueTotal": 4.21,
-            "rank": 43
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Maxime Raynaud",
-          "rk": 263,
-          "nbaTeam": "SAC",
-          "pos": [
-            "C"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-11-09 21:01",
-          "projZ": -4.06,
-          "stats": {
-            "gp": 10,
-            "mpg": 16.5,
-            "fgPct": 0.611,
-            "fgm": 3.3,
-            "fga": 5.4,
-            "ftPct": 0.8,
-            "ftm": 0.8,
-            "fta": 1,
-            "tpm": 0.2,
-            "pts": 7.6,
-            "treb": 4.3,
-            "ast": 2.6,
-            "stl": 0.2,
-            "blk": 0.2,
-            "valueTotal": -2.94,
-            "rank": 225
+            "valueTotal": -0.37,
+            "rank": 150
           },
           "injury": null,
           "thisWeek": {
@@ -4142,224 +3745,710 @@
           }
         },
         {
-          "name": "Bennett Stirtz",
-          "rk": 335,
-          "nbaTeam": "OKC",
+          "name": "VJ Edgecombe",
+          "rk": 59,
+          "nbaTeam": "PHI",
           "pos": [
-            "PG"
+            "PG",
+            "SG"
+          ],
+          "price": 5,
+          "pick": 107,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 1.56,
+          "stats": {
+            "gp": 31,
+            "mpg": 34.2,
+            "fgPct": 0.447,
+            "fgm": 5.2,
+            "fga": 11.6,
+            "ftPct": 0.782,
+            "ftm": 1.4,
+            "fta": 1.8,
+            "tpm": 1.6,
+            "pts": 13.4,
+            "treb": 5.6,
+            "ast": 4.5,
+            "stl": 1.7,
+            "blk": 0.5,
+            "valueTotal": 3,
+            "rank": 64
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Tre Jones",
+          "rk": 114,
+          "nbaTeam": "CHI",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 1,
+          "pick": 120,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": -0.52,
+          "stats": {
+            "gp": 31,
+            "mpg": 20.5,
+            "fgPct": 0.511,
+            "fgm": 4.5,
+            "fga": 8.8,
+            "ftPct": 0.864,
+            "ftm": 3.3,
+            "fta": 3.8,
+            "tpm": 0.3,
+            "pts": 12.6,
+            "treb": 2.5,
+            "ast": 4.6,
+            "stl": 0.9,
+            "blk": 0.2,
+            "valueTotal": 0.1,
+            "rank": 135
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Christian Braun",
+          "rk": 79,
+          "nbaTeam": "DEN",
+          "pos": [
+            "SG",
+            "SF",
+            "PF"
+          ],
+          "price": 1,
+          "pick": 145,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": -0.93,
+          "stats": {
+            "gp": 29,
+            "mpg": 31.5,
+            "fgPct": 0.509,
+            "fgm": 4.7,
+            "fga": 9.3,
+            "ftPct": 0.804,
+            "ftm": 1.3,
+            "fta": 1.6,
+            "tpm": 1.5,
+            "pts": 12.2,
+            "treb": 4.3,
+            "ast": 2.4,
+            "stl": 1.6,
+            "blk": 0.3,
+            "valueTotal": 1.62,
+            "rank": 96
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "SG",
+            "status": null,
+            "gameToday": "10:30 pm vs MIN"
+          }
+        },
+        {
+          "name": "Jusuf Nurkić",
+          "rk": 202,
+          "nbaTeam": "UTA",
+          "pos": [
+            "C"
+          ],
+          "price": 1,
+          "pick": 156,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": -0.02,
+          "stats": {
+            "gp": 12,
+            "mpg": 21,
+            "fgPct": 0.576,
+            "fgm": 2.8,
+            "fga": 4.9,
+            "ftPct": 0.55,
+            "ftm": 0.9,
+            "fta": 1.7,
+            "tpm": 0.5,
+            "pts": 7.1,
+            "treb": 8,
+            "ast": 6.8,
+            "stl": 1.2,
+            "blk": 0.3,
+            "valueTotal": 1.56,
+            "rank": 98
+          },
+          "injury": {
+            "status": "O",
+            "note": "Foot"
+          },
+          "thisWeek": {
+            "slot": "BN",
+            "status": "Q",
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Amen Thompson",
+          "rk": 35,
+          "nbaTeam": "HOU",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 43,
+          "pick": 24,
+          "acquired": "trade",
+          "acquiredDate": "2026-10-23 19:06",
+          "projZ": 2.35,
+          "stats": {
+            "gp": 30,
+            "mpg": 32.5,
+            "fgPct": 0.578,
+            "fgm": 6.4,
+            "fga": 11.1,
+            "ftPct": 0.694,
+            "ftm": 3.1,
+            "fta": 4.5,
+            "tpm": 0.6,
+            "pts": 16.6,
+            "treb": 7,
+            "ast": 3.1,
+            "stl": 0.8,
+            "blk": 0.6,
+            "valueTotal": 1.97,
+            "rank": 91
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Brandon Miller",
+          "rk": 99,
+          "nbaTeam": "CHA",
+          "pos": [
+            "SF",
+            "PF"
+          ],
+          "price": 28,
+          "pick": 38,
+          "acquired": "trade",
+          "acquiredDate": "2026-10-23 19:06",
+          "projZ": 0.28,
+          "stats": {
+            "gp": 29,
+            "mpg": 32,
+            "fgPct": 0.385,
+            "fgm": 7,
+            "fga": 18.2,
+            "ftPct": 0.889,
+            "ftm": 3.3,
+            "fta": 3.7,
+            "tpm": 2.7,
+            "pts": 20,
+            "treb": 4.6,
+            "ast": 3.2,
+            "stl": 0.9,
+            "blk": 0.6,
+            "valueTotal": 1.62,
+            "rank": 95
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Jayden Quaintance",
+          "rk": 457,
+          "nbaTeam": "SAS",
+          "pos": [
+            "PF"
           ],
           "price": 0,
           "pick": null,
           "acquired": "FA",
-          "acquiredDate": "2026-12-20 18:15",
-          "projZ": -6.46,
+          "acquiredDate": "2026-11-10 20:24",
+          "projZ": -10.05,
+          "stats": null,
+          "injury": {
+            "status": "O",
+            "note": "Knee"
+          },
+          "thisWeek": {
+            "slot": "IL",
+            "status": "O",
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Tristan da Silva",
+          "rk": 80,
+          "nbaTeam": "ORL",
+          "pos": [
+            "SF",
+            "PF"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-11-20 10:14",
+          "projZ": 2.32,
           "stats": {
-            "gp": 32,
-            "mpg": 21,
-            "fgPct": 0.45,
-            "fgm": 3.1,
-            "fga": 6.8,
-            "ftPct": 0.893,
-            "ftm": 0.8,
+            "gp": 29,
+            "mpg": 30.5,
+            "fgPct": 0.465,
+            "fgm": 5.1,
+            "fga": 11,
+            "ftPct": 0.731,
+            "ftm": 0.7,
             "fta": 0.9,
-            "tpm": 1.9,
-            "pts": 8.8,
-            "treb": 2,
-            "ast": 1.9,
-            "stl": 0.7,
+            "tpm": 3.3,
+            "pts": 14.1,
+            "treb": 3.7,
+            "ast": 1.6,
+            "stl": 0.6,
             "blk": 0.2,
-            "valueTotal": -2.62,
-            "rank": 217
+            "valueTotal": -0.29,
+            "rank": 147
           },
           "injury": null,
-          "thisWeek": null
+          "thisWeek": {
+            "slot": "PF",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Charles Bassey",
+          "rk": 163,
+          "nbaTeam": "GSW",
+          "pos": [
+            "C"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-11-21 15:07",
+          "projZ": -1.57,
+          "stats": {
+            "gp": 30,
+            "mpg": 17.7,
+            "fgPct": 0.646,
+            "fgm": 3.9,
+            "fga": 6,
+            "ftPct": 0.732,
+            "ftm": 1.4,
+            "fta": 1.9,
+            "tpm": 0,
+            "pts": 9.2,
+            "treb": 6.5,
+            "ast": 1.1,
+            "stl": 0.4,
+            "blk": 0.8,
+            "valueTotal": -0.73,
+            "rank": 161
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "BN",
+            "status": null,
+            "gameToday": "9:00 pm @ PHX"
+          }
+        },
+        {
+          "name": "Baylor Scheierman",
+          "rk": 238,
+          "nbaTeam": "BOS",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "trade",
+          "acquiredDate": "2026-12-25 23:03",
+          "projZ": -1.85,
+          "stats": {
+            "gp": 30,
+            "mpg": 19.8,
+            "fgPct": 0.433,
+            "fgm": 2.4,
+            "fga": 5.5,
+            "ftPct": 1,
+            "ftm": 0.9,
+            "fta": 0.9,
+            "tpm": 1.5,
+            "pts": 7.1,
+            "treb": 4.4,
+            "ast": 1.6,
+            "stl": 0.8,
+            "blk": 0,
+            "valueTotal": -2.59,
+            "rank": 216
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "SF",
+            "status": null,
+            "gameToday": "Q1 2:12, 21-17 vs CLE *"
+          }
         }
       ],
       "moveLog": [
         {
           "date": "2026-10-21 04:06",
-          "name": "Ben Simmons",
+          "name": "Amir Coffey",
           "dir": "out",
           "how": "drop"
         },
         {
           "date": "2026-10-21 04:06",
-          "name": "Morez Johnson Jr.",
+          "name": "Malik Monk",
           "dir": "in",
           "how": "Waiver"
         },
         {
           "date": "2026-10-21 04:06",
-          "name": "Brayden Burries",
+          "name": "Kevin Love",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-10-21 04:06",
+          "name": "Santi Aldama",
           "dir": "in",
           "how": "Waiver"
         },
         {
-          "date": "2026-10-24 07:58",
-          "name": "Brayden Burries",
+          "date": "2026-10-23 19:06",
+          "name": "Donovan Mitchell",
+          "dir": "out",
+          "how": "trade"
+        },
+        {
+          "date": "2026-10-23 19:06",
+          "name": "Amen Thompson",
+          "dir": "in",
+          "how": "trade"
+        },
+        {
+          "date": "2026-10-23 19:06",
+          "name": "Brandon Miller",
+          "dir": "in",
+          "how": "trade"
+        },
+        {
+          "date": "2026-10-26 04:15",
+          "name": "Khaman Maluach",
+          "dir": "in",
+          "how": "Waiver"
+        },
+        {
+          "date": "2026-10-29 22:28",
+          "name": "Malik Monk",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-10-24 07:58",
-          "name": "Leonard Miller",
+          "date": "2026-10-30 04:17",
+          "name": "Sandro Mamukelashvili",
           "dir": "in",
-          "how": "FA"
+          "how": "Waiver"
         },
         {
-          "date": "2026-10-26 09:41",
-          "name": "Morez Johnson Jr.",
+          "date": "2026-11-01 07:20",
+          "name": "Reed Sheppard",
+          "dir": "in",
+          "how": "trade"
+        },
+        {
+          "date": "2026-11-01 07:20",
+          "name": "Khaman Maluach",
+          "dir": "out",
+          "how": "trade"
+        },
+        {
+          "date": "2026-11-06 19:33",
+          "name": "Draymond Green",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-10-26 09:41",
-          "name": "Obi Toppin",
+          "date": "2026-11-09 06:49",
+          "name": "Draymond Green",
           "dir": "in",
           "how": "FA"
         },
         {
-          "date": "2026-10-27 11:43",
+          "date": "2026-11-10 06:38",
+          "name": "Santi Aldama",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-10 06:43",
+          "name": "Reed Sheppard",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-10 06:43",
+          "name": "Tristan da Silva",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-10 18:03",
+          "name": "Saddiq Bey",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-10 18:04",
+          "name": "Hugo González",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-10 18:07",
+          "name": "Tristan da Silva",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-10 18:07",
+          "name": "Jordan Walsh",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-10 18:10",
+          "name": "Draymond Green",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-10 18:10",
+          "name": "Ron Harper Jr.",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-10 18:12",
           "name": "Sandro Mamukelashvili",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-10-27 11:43",
-          "name": "Ja'Kobe Walter",
+          "date": "2026-11-10 18:14",
+          "name": "Bilal Coulibaly",
           "dir": "in",
           "how": "FA"
         },
         {
-          "date": "2026-10-30 08:03",
-          "name": "Egor Dëmin",
+          "date": "2026-11-10 20:24",
+          "name": "Jayden Quaintance",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-10 20:25",
+          "name": "Hugo González",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-10-30 08:03",
-          "name": "Jeremiah Fears",
+          "date": "2026-11-10 20:25",
+          "name": "Jordan McLaughlin",
           "dir": "in",
           "how": "FA"
         },
         {
-          "date": "2026-11-04 18:51",
-          "name": "Cam Spencer",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-08 09:17",
-          "name": "Leonard Miller",
+          "date": "2026-11-13 06:50",
+          "name": "Jordan McLaughlin",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-11-09 21:01",
-          "name": "Maxime Raynaud",
+          "date": "2026-11-13 06:50",
+          "name": "Sandro Mamukelashvili",
           "dir": "in",
           "how": "FA"
         },
         {
-          "date": "2026-12-07 07:28",
-          "name": "Ja'Kobe Walter",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-12-20 18:15",
-          "name": "Nic Claxton",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-12-20 18:15",
-          "name": "Bennett Stirtz",
+          "date": "2026-11-13 06:50",
+          "name": "Saddiq Bey",
           "dir": "in",
           "how": "FA"
+        },
+        {
+          "date": "2026-11-13 08:27",
+          "name": "Ron Harper Jr.",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-20 10:14",
+          "name": "Jordan Walsh",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-20 10:14",
+          "name": "Tristan da Silva",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-21 15:07",
+          "name": "Bilal Coulibaly",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-21 15:07",
+          "name": "Charles Bassey",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-12-05 19:48",
+          "name": "Sandro Mamukelashvili",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-12-16 19:30",
+          "name": "Saddiq Bey",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-12-16 19:30",
+          "name": "Baylor Scheierman",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-12-20 22:19",
+          "name": "Keaton Wagler",
+          "dir": "in",
+          "how": "trade"
+        },
+        {
+          "date": "2026-12-20 22:19",
+          "name": "Baylor Scheierman",
+          "dir": "out",
+          "how": "trade"
+        },
+        {
+          "date": "2026-12-25 23:03",
+          "name": "Baylor Scheierman",
+          "dir": "in",
+          "how": "trade"
+        },
+        {
+          "date": "2026-12-25 23:03",
+          "name": "Keaton Wagler",
+          "dir": "out",
+          "how": "trade"
         }
       ],
-      "acquisitionsLeft": 9,
+      "acquisitionsLeft": 1,
       "projTotals": {
-        "fgPct": 0.4846,
-        "ftPct": 0.822,
-        "tpm": 1374,
-        "pts": 13183,
-        "treb": 4218,
-        "ast": 2996,
-        "stl": 792,
-        "blk": 537
+        "fgPct": 0.4701,
+        "ftPct": 0.8093,
+        "tpm": 1314,
+        "pts": 12252,
+        "treb": 4870,
+        "ast": 3054,
+        "stl": 947,
+        "blk": 565
       },
       "projRoto": {
         "total": 68,
-        "fgPct": 12,
-        "ftPct": 15,
-        "tpm": 7,
-        "pts": 7,
-        "treb": 4,
-        "ast": 8,
-        "stl": 4,
-        "blk": 11
+        "fgPct": 6,
+        "ftPct": 12,
+        "tpm": 3,
+        "pts": 3,
+        "treb": 10,
+        "ast": 9,
+        "stl": 13,
+        "blk": 12
       },
       "projRank": 6,
       "actualTotals": {
-        "fgPct": 0.4742,
-        "ftPct": 0.8205,
-        "tpm": 573,
-        "pts": 4986,
-        "treb": 1582,
-        "ast": 1202,
-        "stl": 302,
-        "blk": 177
+        "fgPct": 0.4749,
+        "ftPct": 0.8047,
+        "tpm": 528,
+        "pts": 4976,
+        "treb": 1906,
+        "ast": 1263,
+        "stl": 359,
+        "blk": 219
       },
-      "gamesPlayed": 342,
+      "gamesPlayed": 341,
       "actualRoto": {
-        "total": 60.5,
+        "total": 78,
         "fgPct": 11,
-        "ftPct": 14,
-        "tpm": 9,
-        "pts": 7,
-        "treb": 2,
-        "ast": 9,
-        "stl": 4,
-        "blk": 4.5
+        "ftPct": 9,
+        "tpm": 7,
+        "pts": 8,
+        "treb": 11,
+        "ast": 11,
+        "stl": 10,
+        "blk": 11
       },
-      "actualRank": 9,
+      "actualRank": 3,
       "realTotals": {
-        "fgPct": 0.459,
-        "ftPct": 0.828,
-        "tpm": 353,
-        "pts": 3487,
-        "treb": 1149,
-        "ast": 902,
-        "stl": 222,
-        "blk": 134
+        "fgPct": 0.462,
+        "ftPct": 0.8,
+        "tpm": 407,
+        "pts": 3920,
+        "treb": 1460,
+        "ast": 985,
+        "stl": 280,
+        "blk": 192
       },
-      "realGp": 232,
-      "yahooRank": 12,
+      "realGp": 250,
+      "yahooRank": 2,
       "realRoto": {
-        "total": 51,
-        "fgPct": 4,
-        "ftPct": 14,
-        "tpm": 6,
-        "pts": 4,
-        "treb": 1,
-        "ast": 9,
-        "stl": 7,
-        "blk": 6
+        "total": 84,
+        "fgPct": 5,
+        "ftPct": 9,
+        "tpm": 10,
+        "pts": 9,
+        "treb": 12,
+        "ast": 11,
+        "stl": 14,
+        "blk": 14
       },
-      "realRank": 12,
+      "realRank": 2,
       "lineup": {
         "asOf": "2026-12-28",
         "complete": true,
         "teamNameInferred": false
       },
-      "pendingIn": [
-        "Bennett Stirtz"
-      ],
-      "pendingOut": [
-        "Ryan Kalkbrenner"
-      ]
+      "pendingIn": [],
+      "pendingOut": []
     },
     {
       "name": "Team Maru",
@@ -4838,13 +4927,13 @@
         "blk": 424
       },
       "projRoto": {
-        "total": 67,
+        "total": 66,
         "fgPct": 2,
-        "ftPct": 10,
+        "ftPct": 9,
         "tpm": 14,
-        "pts": 8,
+        "pts": 9,
         "treb": 9,
-        "ast": 7,
+        "ast": 6,
         "stl": 15,
         "blk": 2
       },
@@ -4861,17 +4950,17 @@
       },
       "gamesPlayed": 319,
       "actualRoto": {
-        "total": 49.5,
+        "total": 50,
         "fgPct": 1,
         "ftPct": 8,
-        "tpm": 12,
-        "pts": 3,
-        "treb": 3,
-        "ast": 6,
-        "stl": 14.5,
+        "tpm": 13,
+        "pts": 4,
+        "treb": 2,
+        "ast": 5,
+        "stl": 15,
         "blk": 2
       },
-      "actualRank": 13,
+      "actualRank": 12,
       "realTotals": {
         "fgPct": 0.438,
         "ftPct": 0.799,
@@ -4905,377 +4994,44 @@
       "pendingOut": []
     },
     {
-      "name": "Finn will turn Bert into bacon",
-      "previousNames": [
-        "Finn",
-        "Finn will cook Burt",
-        "Finn will eat fish from bert",
-        "The Hot dogers"
-      ],
+      "name": "Super Maru",
+      "previousNames": [],
       "isMine": false,
-      "isManaged": true,
+      "isManaged": false,
       "spent": 200,
-      "acquisitions": 17,
+      "acquisitions": 9,
       "roster": [
         {
-          "name": "Victor Wembanyama",
-          "rk": 1,
-          "nbaTeam": "SAS",
-          "pos": [
-            "C"
-          ],
-          "price": 87,
-          "pick": 3,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 19.79,
-          "stats": {
-            "gp": 30,
-            "mpg": 31.8,
-            "fgPct": 0.522,
-            "fgm": 11.4,
-            "fga": 21.8,
-            "ftPct": 0.799,
-            "ftm": 7,
-            "fta": 8.8,
-            "tpm": 2.1,
-            "pts": 31.9,
-            "treb": 12.7,
-            "ast": 2.9,
-            "stl": 1.4,
-            "blk": 3.6,
-            "valueTotal": 18.72,
-            "rank": 1
-          },
-          "injury": {
-            "status": "O",
-            "note": "Ankle"
-          },
-          "thisWeek": {
-            "slot": "C",
-            "status": "Q",
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Trae Young",
-          "rk": 31,
-          "nbaTeam": "WAS",
-          "pos": [
-            "PG"
-          ],
-          "price": 39,
-          "pick": 26,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 4.87,
-          "stats": {
-            "gp": 33,
-            "mpg": 34.1,
-            "fgPct": 0.393,
-            "fgm": 4.9,
-            "fga": 12.6,
-            "ftPct": 0.859,
-            "ftm": 5.2,
-            "fta": 6,
-            "tpm": 2.4,
-            "pts": 17.4,
-            "treb": 2.8,
-            "ast": 9.1,
-            "stl": 1.2,
-            "blk": 0.2,
-            "valueTotal": 4.26,
-            "rank": 41
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "PG",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Josh Hart",
-          "rk": 107,
-          "nbaTeam": "NYK",
-          "pos": [
-            "SG",
-            "SF"
-          ],
-          "price": 5,
-          "pick": 101,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 0.16,
-          "stats": {
-            "gp": 27,
-            "mpg": 32.1,
-            "fgPct": 0.392,
-            "fgm": 3.1,
-            "fga": 7.9,
-            "ftPct": 0.621,
-            "ftm": 0.7,
-            "fta": 1.1,
-            "tpm": 1.5,
-            "pts": 8.3,
-            "treb": 6.8,
-            "ast": 4.8,
-            "stl": 1.2,
-            "blk": 0.2,
-            "valueTotal": -0.37,
-            "rank": 150
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "BN",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "VJ Edgecombe",
-          "rk": 59,
-          "nbaTeam": "PHI",
+          "name": "Anthony Edwards",
+          "rk": 41,
+          "nbaTeam": "MIN",
           "pos": [
             "PG",
             "SG"
           ],
-          "price": 5,
-          "pick": 107,
+          "price": 65,
+          "pick": 10,
           "acquired": "draft",
           "acquiredDate": "2026-10-18",
-          "projZ": 1.56,
+          "projZ": 8,
           "stats": {
-            "gp": 31,
-            "mpg": 34.2,
-            "fgPct": 0.447,
-            "fgm": 5.2,
-            "fga": 11.6,
-            "ftPct": 0.782,
-            "ftm": 1.4,
-            "fta": 1.8,
-            "tpm": 1.6,
-            "pts": 13.4,
-            "treb": 5.6,
-            "ast": 4.5,
-            "stl": 1.7,
-            "blk": 0.5,
-            "valueTotal": 3,
-            "rank": 64
+            "gp": 4,
+            "mpg": 33.7,
+            "fgPct": 0.481,
+            "fgm": 12.5,
+            "fga": 26,
+            "ftPct": 0.75,
+            "ftm": 3.8,
+            "fta": 5,
+            "tpm": 4.5,
+            "pts": 33.3,
+            "treb": 4.8,
+            "ast": 3.5,
+            "stl": 2,
+            "blk": 0.8,
+            "valueTotal": 10.33,
+            "rank": 7
           },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Tre Jones",
-          "rk": 114,
-          "nbaTeam": "CHI",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 1,
-          "pick": 120,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": -0.52,
-          "stats": {
-            "gp": 31,
-            "mpg": 20.5,
-            "fgPct": 0.511,
-            "fgm": 4.5,
-            "fga": 8.8,
-            "ftPct": 0.864,
-            "ftm": 3.3,
-            "fta": 3.8,
-            "tpm": 0.3,
-            "pts": 12.6,
-            "treb": 2.5,
-            "ast": 4.6,
-            "stl": 0.9,
-            "blk": 0.2,
-            "valueTotal": 0.1,
-            "rank": 135
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Christian Braun",
-          "rk": 79,
-          "nbaTeam": "DEN",
-          "pos": [
-            "SG",
-            "SF",
-            "PF"
-          ],
-          "price": 1,
-          "pick": 145,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": -0.93,
-          "stats": {
-            "gp": 29,
-            "mpg": 31.5,
-            "fgPct": 0.509,
-            "fgm": 4.7,
-            "fga": 9.3,
-            "ftPct": 0.804,
-            "ftm": 1.3,
-            "fta": 1.6,
-            "tpm": 1.5,
-            "pts": 12.2,
-            "treb": 4.3,
-            "ast": 2.4,
-            "stl": 1.6,
-            "blk": 0.3,
-            "valueTotal": 1.62,
-            "rank": 96
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "SG",
-            "status": null,
-            "gameToday": "10:30 pm vs MIN"
-          }
-        },
-        {
-          "name": "Jusuf Nurkić",
-          "rk": 202,
-          "nbaTeam": "UTA",
-          "pos": [
-            "C"
-          ],
-          "price": 1,
-          "pick": 156,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": -0.02,
-          "stats": {
-            "gp": 12,
-            "mpg": 21,
-            "fgPct": 0.576,
-            "fgm": 2.8,
-            "fga": 4.9,
-            "ftPct": 0.55,
-            "ftm": 0.9,
-            "fta": 1.7,
-            "tpm": 0.5,
-            "pts": 7.1,
-            "treb": 8,
-            "ast": 6.8,
-            "stl": 1.2,
-            "blk": 0.3,
-            "valueTotal": 1.56,
-            "rank": 98
-          },
-          "injury": {
-            "status": "O",
-            "note": "Foot"
-          },
-          "thisWeek": {
-            "slot": "BN",
-            "status": "Q",
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Amen Thompson",
-          "rk": 35,
-          "nbaTeam": "HOU",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 43,
-          "pick": 24,
-          "acquired": "trade",
-          "acquiredDate": "2026-10-23 19:06",
-          "projZ": 2.35,
-          "stats": {
-            "gp": 30,
-            "mpg": 32.5,
-            "fgPct": 0.578,
-            "fgm": 6.4,
-            "fga": 11.1,
-            "ftPct": 0.694,
-            "ftm": 3.1,
-            "fta": 4.5,
-            "tpm": 0.6,
-            "pts": 16.6,
-            "treb": 7,
-            "ast": 3.1,
-            "stl": 0.8,
-            "blk": 0.6,
-            "valueTotal": 1.97,
-            "rank": 91
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Brandon Miller",
-          "rk": 99,
-          "nbaTeam": "CHA",
-          "pos": [
-            "SF",
-            "PF"
-          ],
-          "price": 28,
-          "pick": 38,
-          "acquired": "trade",
-          "acquiredDate": "2026-10-23 19:06",
-          "projZ": 0.28,
-          "stats": {
-            "gp": 29,
-            "mpg": 32,
-            "fgPct": 0.385,
-            "fgm": 7,
-            "fga": 18.2,
-            "ftPct": 0.889,
-            "ftm": 3.3,
-            "fta": 3.7,
-            "tpm": 2.7,
-            "pts": 20,
-            "treb": 4.6,
-            "ast": 3.2,
-            "stl": 0.9,
-            "blk": 0.6,
-            "valueTotal": 1.62,
-            "rank": 95
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Jayden Quaintance",
-          "rk": 457,
-          "nbaTeam": "SAS",
-          "pos": [
-            "PF"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-11-10 20:24",
-          "projZ": -10.05,
-          "stats": null,
           "injury": {
             "status": "O",
             "note": "Knee"
@@ -5283,39 +5039,76 @@
           "thisWeek": {
             "slot": "IL",
             "status": "O",
+            "gameToday": "10:30 pm @ DEN"
+          }
+        },
+        {
+          "name": "Joel Embiid",
+          "rk": 95,
+          "nbaTeam": "PHI",
+          "pos": [
+            "C"
+          ],
+          "price": 25,
+          "pick": 31,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 3.91,
+          "stats": {
+            "gp": 22,
+            "mpg": 31.8,
+            "fgPct": 0.41,
+            "fgm": 6.1,
+            "fga": 15,
+            "ftPct": 0.882,
+            "ftm": 7.1,
+            "fta": 8.1,
+            "tpm": 0.5,
+            "pts": 19.9,
+            "treb": 8.9,
+            "ast": 4.3,
+            "stl": 1,
+            "blk": 1,
+            "valueTotal": 5.56,
+            "rank": 28
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": "Q",
             "gameToday": null
           }
         },
         {
-          "name": "Tristan da Silva",
-          "rk": 80,
-          "nbaTeam": "ORL",
+          "name": "Domantas Sabonis",
+          "rk": 20,
+          "nbaTeam": "SAC",
           "pos": [
-            "SF",
-            "PF"
+            "PF",
+            "C"
           ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-11-20 10:14",
-          "projZ": 2.32,
+          "price": 37,
+          "pick": 32,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 3.11,
           "stats": {
             "gp": 29,
-            "mpg": 30.5,
-            "fgPct": 0.465,
-            "fgm": 5.1,
-            "fga": 11,
-            "ftPct": 0.731,
-            "ftm": 0.7,
-            "fta": 0.9,
-            "tpm": 3.3,
-            "pts": 14.1,
-            "treb": 3.7,
-            "ast": 1.6,
+            "mpg": 31.3,
+            "fgPct": 0.616,
+            "fgm": 5.7,
+            "fga": 9.2,
+            "ftPct": 0.757,
+            "ftm": 2.9,
+            "fta": 3.8,
+            "tpm": 0.2,
+            "pts": 14.5,
+            "treb": 12.7,
+            "ast": 4.5,
             "stl": 0.6,
             "blk": 0.2,
-            "valueTotal": -0.29,
-            "rank": 147
+            "valueTotal": 4.33,
+            "rank": 40
           },
           "injury": null,
           "thisWeek": {
@@ -5325,404 +5118,614 @@
           }
         },
         {
-          "name": "Charles Bassey",
-          "rk": 163,
-          "nbaTeam": "GSW",
+          "name": "De'Aaron Fox",
+          "rk": 76,
+          "nbaTeam": "SAS",
           "pos": [
+            "PG"
+          ],
+          "price": 20,
+          "pick": 47,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 0.37,
+          "stats": {
+            "gp": 22,
+            "mpg": 29.7,
+            "fgPct": 0.468,
+            "fgm": 4.3,
+            "fga": 9.1,
+            "ftPct": 0.83,
+            "ftm": 3.3,
+            "fta": 4,
+            "tpm": 0.9,
+            "pts": 12.7,
+            "treb": 4,
+            "ast": 5.8,
+            "stl": 0.9,
+            "blk": 0.4,
+            "valueTotal": 1.3,
+            "rank": 109
+          },
+          "injury": {
+            "status": "O",
+            "note": "Hamstring"
+          },
+          "thisWeek": {
+            "slot": "IL",
+            "status": "O",
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Coby White",
+          "rk": 186,
+          "nbaTeam": "CHA",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 13,
+          "pick": 77,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 2.18,
+          "stats": {
+            "gp": 21,
+            "mpg": 25.5,
+            "fgPct": 0.413,
+            "fgm": 5.9,
+            "fga": 14.3,
+            "ftPct": 0.942,
+            "ftm": 3.9,
+            "fta": 4.1,
+            "tpm": 2.4,
+            "pts": 18.1,
+            "treb": 2.5,
+            "ast": 4.2,
+            "stl": 0.8,
+            "blk": 0.3,
+            "valueTotal": 2.1,
+            "rank": 88
+          },
+          "injury": {
+            "status": "O",
+            "note": "Groin"
+          },
+          "thisWeek": {
+            "slot": "Util",
+            "status": "O",
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Ayo Dosunmu",
+          "rk": 22,
+          "nbaTeam": "MIN",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 2,
+          "pick": 108,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 1.94,
+          "stats": {
+            "gp": 33,
+            "mpg": 33.2,
+            "fgPct": 0.499,
+            "fgm": 6.9,
+            "fga": 13.9,
+            "ftPct": 0.838,
+            "ftm": 1.7,
+            "fta": 2.1,
+            "tpm": 2.1,
+            "pts": 17.7,
+            "treb": 4.2,
+            "ast": 3.7,
+            "stl": 1.2,
+            "blk": 0.5,
+            "valueTotal": 3.8,
+            "rank": 48
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "SG",
+            "status": null,
+            "gameToday": "10:30 pm @ DEN"
+          }
+        },
+        {
+          "name": "John Collins",
+          "rk": 143,
+          "nbaTeam": "DET",
+          "pos": [
+            "PF",
+            "C"
+          ],
+          "price": 3,
+          "pick": 115,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 0.17,
+          "stats": {
+            "gp": 31,
+            "mpg": 25.3,
+            "fgPct": 0.498,
+            "fgm": 4.5,
+            "fga": 9,
+            "ftPct": 0.716,
+            "ftm": 1.5,
+            "fta": 2.2,
+            "tpm": 1.7,
+            "pts": 12.2,
+            "treb": 5.3,
+            "ast": 1,
+            "stl": 0.6,
+            "blk": 0.9,
+            "valueTotal": -0.05,
+            "rank": 142
+          },
+          "injury": {
+            "status": "O",
+            "note": "Ankle"
+          },
+          "thisWeek": {
+            "slot": "IL",
+            "status": "Q",
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Bobby Portis Jr.",
+          "rk": 249,
+          "nbaTeam": "MIA",
+          "pos": [
+            "PF",
+            "C"
+          ],
+          "price": 1,
+          "pick": 157,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": -3.64,
+          "stats": {
+            "gp": 32,
+            "mpg": 18.2,
+            "fgPct": 0.376,
+            "fgm": 2.7,
+            "fga": 7.2,
+            "ftPct": 0.773,
+            "ftm": 0.5,
+            "fta": 0.7,
+            "tpm": 1.4,
+            "pts": 7.3,
+            "treb": 5.3,
+            "ast": 1.1,
+            "stl": 0.6,
+            "blk": 0.4,
+            "valueTotal": -3.62,
+            "rank": 246
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "C",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Precious Achiuwa",
+          "rk": 221,
+          "nbaTeam": "SAC",
+          "pos": [
+            "PF",
             "C"
           ],
           "price": 0,
           "pick": null,
           "acquired": "FA",
-          "acquiredDate": "2026-11-21 15:07",
-          "projZ": -1.57,
+          "acquiredDate": "2026-10-31 11:09",
+          "projZ": -2.7,
           "stats": {
-            "gp": 30,
-            "mpg": 17.7,
-            "fgPct": 0.646,
-            "fgm": 3.9,
-            "fga": 6,
-            "ftPct": 0.732,
-            "ftm": 1.4,
-            "fta": 1.9,
-            "tpm": 0,
-            "pts": 9.2,
-            "treb": 6.5,
-            "ast": 1.1,
-            "stl": 0.4,
+            "gp": 27,
+            "mpg": 24.7,
+            "fgPct": 0.495,
+            "fgm": 4,
+            "fga": 8.1,
+            "ftPct": 0.662,
+            "ftm": 1.8,
+            "fta": 2.7,
+            "tpm": 0.3,
+            "pts": 10.1,
+            "treb": 5.7,
+            "ast": 1.2,
+            "stl": 1,
             "blk": 0.8,
-            "valueTotal": -0.73,
-            "rank": 161
+            "valueTotal": -1.75,
+            "rank": 192
           },
           "injury": null,
           "thisWeek": {
-            "slot": "BN",
+            "slot": "Util",
             "status": null,
-            "gameToday": "9:00 pm @ PHX"
+            "gameToday": null
           }
         },
         {
-          "name": "Keaton Wagler",
-          "rk": 248,
-          "nbaTeam": "LAC",
+          "name": "De'Anthony Melton",
+          "rk": 194,
+          "nbaTeam": "GSW",
           "pos": [
+            "PG",
             "SG"
           ],
           "price": 0,
           "pick": null,
-          "acquired": "trade",
-          "acquiredDate": "2026-12-20 22:19",
-          "projZ": -3.63,
+          "acquired": "FA",
+          "acquiredDate": "2026-11-01 07:33",
+          "projZ": -2.09,
           "stats": {
-            "gp": 30,
-            "mpg": 21.5,
-            "fgPct": 0.328,
-            "fgm": 2.9,
-            "fga": 8.9,
-            "ftPct": 0.867,
-            "ftm": 4.1,
-            "fta": 4.8,
-            "tpm": 1.3,
-            "pts": 11.3,
+            "gp": 24,
+            "mpg": 23.3,
+            "fgPct": 0.387,
+            "fgm": 3.2,
+            "fga": 8.3,
+            "ftPct": 0.842,
+            "ftm": 1.3,
+            "fta": 1.6,
+            "tpm": 2.3,
+            "pts": 10,
+            "treb": 3.8,
+            "ast": 3.2,
+            "stl": 1.5,
+            "blk": 0.6,
+            "valueTotal": 1,
+            "rank": 114
+          },
+          "injury": {
+            "status": "O",
+            "note": "Knee"
+          },
+          "thisWeek": {
+            "slot": "BN",
+            "status": "O",
+            "gameToday": "9:00 pm @ PHX"
+          }
+        },
+        {
+          "name": "Cameron Johnson",
+          "rk": 103,
+          "nbaTeam": "DEN",
+          "pos": [
+            "SF",
+            "PF"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-11-08 09:51",
+          "projZ": -1.53,
+          "stats": {
+            "gp": 27,
+            "mpg": 27.7,
+            "fgPct": 0.45,
+            "fgm": 4.3,
+            "fga": 9.6,
+            "ftPct": 0.833,
+            "ftm": 1.5,
+            "fta": 1.8,
+            "tpm": 1.9,
+            "pts": 12,
             "treb": 3.5,
-            "ast": 2.5,
-            "stl": 0.6,
-            "blk": 0.1,
-            "valueTotal": -3.39,
-            "rank": 238
+            "ast": 2.3,
+            "stl": 1.3,
+            "blk": 0.2,
+            "valueTotal": -0.12,
+            "rank": 144
           },
           "injury": null,
-          "thisWeek": null
+          "thisWeek": {
+            "slot": "SF",
+            "status": null,
+            "gameToday": "10:30 pm vs MIN"
+          }
+        },
+        {
+          "name": "Draymond Green",
+          "rk": 110,
+          "nbaTeam": "GSW",
+          "pos": [
+            "PF",
+            "C"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-11-22 08:25",
+          "projZ": 0,
+          "stats": {
+            "gp": 24,
+            "mpg": 25.9,
+            "fgPct": 0.388,
+            "fgm": 1.6,
+            "fga": 4.1,
+            "ftPct": 0.571,
+            "ftm": 0.5,
+            "fta": 0.9,
+            "tpm": 0.6,
+            "pts": 4.3,
+            "treb": 4.5,
+            "ast": 5.7,
+            "stl": 0.9,
+            "blk": 0.7,
+            "valueTotal": -1.46,
+            "rank": 187
+          },
+          "injury": {
+            "status": "O",
+            "note": "Rest"
+          },
+          "thisWeek": {
+            "slot": "BN",
+            "status": "O",
+            "gameToday": "9:00 pm @ PHX"
+          }
+        },
+        {
+          "name": "Kelly Oubre Jr.",
+          "rk": 129,
+          "nbaTeam": "IND",
+          "pos": [
+            "SF",
+            "PF"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-12-13 09:14",
+          "projZ": 0.6,
+          "stats": {
+            "gp": 30,
+            "mpg": 26.4,
+            "fgPct": 0.474,
+            "fgm": 4.6,
+            "fga": 9.6,
+            "ftPct": 0.75,
+            "ftm": 2.4,
+            "fta": 3.2,
+            "tpm": 1.7,
+            "pts": 13.2,
+            "treb": 3.7,
+            "ast": 0.9,
+            "stl": 0.9,
+            "blk": 1,
+            "valueTotal": -0.01,
+            "rank": 141
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Ja'Kobe Walter",
+          "rk": 96,
+          "nbaTeam": "TOR",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-12-20 21:47",
+          "projZ": -0.43,
+          "stats": {
+            "gp": 31,
+            "mpg": 31.2,
+            "fgPct": 0.372,
+            "fgm": 3.4,
+            "fga": 9.2,
+            "ftPct": 0.762,
+            "ftm": 2,
+            "fta": 2.6,
+            "tpm": 2.1,
+            "pts": 10.9,
+            "treb": 3.7,
+            "ast": 2.1,
+            "stl": 1.1,
+            "blk": 0.2,
+            "valueTotal": -2.44,
+            "rank": 212
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "PG",
+            "status": null,
+            "gameToday": "Q2 1:13, 52-50 vs NOP"
+          }
         }
       ],
       "moveLog": [
         {
-          "date": "2026-10-21 04:06",
-          "name": "Amir Coffey",
+          "date": "2026-10-18 18:09",
+          "name": "Corey Kispert",
           "dir": "out",
           "how": "drop"
         },
         {
           "date": "2026-10-21 04:06",
-          "name": "Malik Monk",
+          "name": "Collin Sexton",
           "dir": "in",
           "how": "Waiver"
         },
         {
-          "date": "2026-10-21 04:06",
-          "name": "Kevin Love",
+          "date": "2026-10-25 17:54",
+          "name": "Collin Sexton",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-10-21 04:06",
-          "name": "Santi Aldama",
+          "date": "2026-10-25 17:54",
+          "name": "Aaron Wiggins",
           "dir": "in",
-          "how": "Waiver"
+          "how": "FA"
         },
         {
-          "date": "2026-10-23 19:06",
-          "name": "Donovan Mitchell",
-          "dir": "out",
-          "how": "trade"
-        },
-        {
-          "date": "2026-10-23 19:06",
-          "name": "Amen Thompson",
-          "dir": "in",
-          "how": "trade"
-        },
-        {
-          "date": "2026-10-23 19:06",
-          "name": "Brandon Miller",
-          "dir": "in",
-          "how": "trade"
-        },
-        {
-          "date": "2026-10-26 04:15",
-          "name": "Khaman Maluach",
-          "dir": "in",
-          "how": "Waiver"
-        },
-        {
-          "date": "2026-10-29 22:28",
-          "name": "Malik Monk",
+          "date": "2026-10-31 11:09",
+          "name": "Tobias Harris",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-10-30 04:17",
-          "name": "Sandro Mamukelashvili",
+          "date": "2026-10-31 11:09",
+          "name": "Precious Achiuwa",
           "dir": "in",
-          "how": "Waiver"
+          "how": "FA"
         },
         {
-          "date": "2026-11-01 07:20",
-          "name": "Reed Sheppard",
+          "date": "2026-11-01 07:33",
+          "name": "De'Anthony Melton",
           "dir": "in",
-          "how": "trade"
+          "how": "FA"
         },
         {
-          "date": "2026-11-01 07:20",
-          "name": "Khaman Maluach",
-          "dir": "out",
-          "how": "trade"
+          "date": "2026-11-08 09:45",
+          "name": "Nolan Traore",
+          "dir": "in",
+          "how": "FA"
         },
         {
-          "date": "2026-11-06 19:33",
-          "name": "Draymond Green",
+          "date": "2026-11-08 09:51",
+          "name": "Luguentz Dort",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-11-09 06:49",
+          "date": "2026-11-08 09:51",
+          "name": "Cameron Johnson",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-22 08:25",
           "name": "Draymond Green",
           "dir": "in",
           "how": "FA"
         },
         {
-          "date": "2026-11-10 06:38",
-          "name": "Santi Aldama",
+          "date": "2026-12-13 09:00",
+          "name": "Nolan Traore",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-11-10 06:43",
-          "name": "Reed Sheppard",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-11-10 06:43",
-          "name": "Tristan da Silva",
+          "date": "2026-12-13 09:14",
+          "name": "Kelly Oubre Jr.",
           "dir": "in",
           "how": "FA"
         },
         {
-          "date": "2026-11-10 18:03",
-          "name": "Saddiq Bey",
+          "date": "2026-12-20 21:43",
+          "name": "Jalen Williams",
           "dir": "out",
           "how": "drop"
         },
         {
-          "date": "2026-11-10 18:04",
-          "name": "Hugo González",
+          "date": "2026-12-20 21:47",
+          "name": "Ja'Kobe Walter",
           "dir": "in",
           "how": "FA"
         },
         {
-          "date": "2026-11-10 18:07",
-          "name": "Tristan da Silva",
+          "date": "2026-12-28 08:48",
+          "name": "Aaron Wiggins",
           "dir": "out",
           "how": "drop"
-        },
-        {
-          "date": "2026-11-10 18:07",
-          "name": "Jordan Walsh",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-10 18:10",
-          "name": "Draymond Green",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-11-10 18:10",
-          "name": "Ron Harper Jr.",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-10 18:12",
-          "name": "Sandro Mamukelashvili",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-11-10 18:14",
-          "name": "Bilal Coulibaly",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-10 20:24",
-          "name": "Jayden Quaintance",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-10 20:25",
-          "name": "Hugo González",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-11-10 20:25",
-          "name": "Jordan McLaughlin",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-13 06:50",
-          "name": "Jordan McLaughlin",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-11-13 06:50",
-          "name": "Sandro Mamukelashvili",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-13 06:50",
-          "name": "Saddiq Bey",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-13 08:27",
-          "name": "Ron Harper Jr.",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-11-20 10:14",
-          "name": "Jordan Walsh",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-11-20 10:14",
-          "name": "Tristan da Silva",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-21 15:07",
-          "name": "Bilal Coulibaly",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-11-21 15:07",
-          "name": "Charles Bassey",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-12-05 19:48",
-          "name": "Sandro Mamukelashvili",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-12-16 19:30",
-          "name": "Saddiq Bey",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-12-16 19:30",
-          "name": "Baylor Scheierman",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-12-20 22:19",
-          "name": "Keaton Wagler",
-          "dir": "in",
-          "how": "trade"
-        },
-        {
-          "date": "2026-12-20 22:19",
-          "name": "Baylor Scheierman",
-          "dir": "out",
-          "how": "trade"
         }
       ],
-      "acquisitionsLeft": 1,
+      "acquisitionsLeft": 9,
       "projTotals": {
-        "fgPct": 0.4683,
-        "ftPct": 0.8073,
-        "tpm": 1272,
-        "pts": 12322,
-        "treb": 4664,
-        "ast": 3137,
-        "stl": 898,
-        "blk": 572
+        "fgPct": 0.4727,
+        "ftPct": 0.8006,
+        "tpm": 1396,
+        "pts": 13005,
+        "treb": 4905,
+        "ast": 2684,
+        "stl": 891,
+        "blk": 488
       },
       "projRoto": {
-        "total": 66,
-        "fgPct": 5,
-        "ftPct": 12,
-        "tpm": 3,
-        "pts": 3,
-        "treb": 10,
-        "ast": 10,
+        "total": 63,
+        "fgPct": 8,
+        "ftPct": 8,
+        "tpm": 8,
+        "pts": 6,
+        "treb": 12,
+        "ast": 4,
         "stl": 10,
-        "blk": 13
+        "blk": 7
       },
       "projRank": 8,
       "actualTotals": {
-        "fgPct": 0.4663,
-        "ftPct": 0.8062,
-        "tpm": 522,
-        "pts": 5102,
-        "treb": 1879,
-        "ast": 1290,
-        "stl": 353,
-        "blk": 222
+        "fgPct": 0.456,
+        "ftPct": 0.7945,
+        "tpm": 517,
+        "pts": 4521,
+        "treb": 1870,
+        "ast": 1043,
+        "stl": 342,
+        "blk": 198
       },
-      "gamesPlayed": 341,
+      "gamesPlayed": 357,
       "actualRoto": {
-        "total": 68,
-        "fgPct": 8,
-        "ftPct": 9,
-        "tpm": 4,
-        "pts": 9,
+        "total": 44,
+        "fgPct": 3,
+        "ftPct": 7,
+        "tpm": 6,
+        "pts": 1,
         "treb": 10,
-        "ast": 10,
+        "ast": 3,
         "stl": 8,
-        "blk": 10
+        "blk": 6
       },
-      "actualRank": 6,
+      "actualRank": 13,
       "realTotals": {
-        "fgPct": 0.462,
-        "ftPct": 0.8,
-        "tpm": 407,
-        "pts": 3920,
-        "treb": 1460,
-        "ast": 985,
-        "stl": 280,
-        "blk": 192
+        "fgPct": 0.455,
+        "ftPct": 0.81,
+        "tpm": 377,
+        "pts": 3278,
+        "treb": 1271,
+        "ast": 759,
+        "stl": 219,
+        "blk": 114
       },
-      "realGp": 250,
-      "yahooRank": 2,
+      "realGp": 228,
+      "yahooRank": 14,
       "realRoto": {
-        "total": 84,
-        "fgPct": 5,
-        "ftPct": 9,
-        "tpm": 10,
-        "pts": 9,
-        "treb": 12,
-        "ast": 11,
-        "stl": 14,
-        "blk": 14
+        "total": 39.5,
+        "fgPct": 2,
+        "ftPct": 11,
+        "tpm": 7.5,
+        "pts": 2,
+        "treb": 7,
+        "ast": 3,
+        "stl": 5,
+        "blk": 2
       },
-      "realRank": 2,
+      "realRank": 14,
       "lineup": {
         "asOf": "2026-12-28",
         "complete": true,
         "teamNameInferred": false
       },
-      "pendingIn": [
-        "Keaton Wagler"
-      ],
+      "pendingIn": [],
       "pendingOut": [
-        "Baylor Scheierman"
+        "Aaron Wiggins"
       ]
     },
     {
@@ -6240,13 +6243,13 @@
         "blk": 693
       },
       "projRoto": {
-        "total": 62,
-        "fgPct": 13,
+        "total": 63,
+        "fgPct": 12,
         "ftPct": 3,
-        "tpm": 9,
+        "tpm": 10,
         "pts": 5,
         "treb": 15,
-        "ast": 1,
+        "ast": 2,
         "stl": 2,
         "blk": 14
       },
@@ -6263,17 +6266,17 @@
       },
       "gamesPlayed": 308,
       "actualRoto": {
-        "total": 49,
+        "total": 53,
         "fgPct": 14,
         "ftPct": 1,
-        "tpm": 3,
-        "pts": 2,
+        "tpm": 4,
+        "pts": 3,
         "treb": 15,
         "ast": 1,
-        "stl": 1,
-        "blk": 12
+        "stl": 2,
+        "blk": 13
       },
-      "actualRank": 14,
+      "actualRank": 11,
       "realTotals": {
         "fgPct": 0.495,
         "ftPct": 0.745,
@@ -6305,6 +6308,761 @@
       },
       "pendingIn": [],
       "pendingOut": []
+    },
+    {
+      "name": "Grilled Teampura",
+      "previousNames": [],
+      "isMine": false,
+      "isManaged": false,
+      "spent": 200,
+      "acquisitions": 9,
+      "roster": [
+        {
+          "name": "Tyrese Maxey",
+          "rk": 8,
+          "nbaTeam": "PHI",
+          "pos": [
+            "PG"
+          ],
+          "price": 54,
+          "pick": 1,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 6.51,
+          "stats": {
+            "gp": 31,
+            "mpg": 35.1,
+            "fgPct": 0.466,
+            "fgm": 8.1,
+            "fga": 17.5,
+            "ftPct": 0.886,
+            "ftm": 6.3,
+            "fta": 7.1,
+            "tpm": 2.2,
+            "pts": 24.7,
+            "treb": 3.4,
+            "ast": 5.1,
+            "stl": 1.2,
+            "blk": 0.6,
+            "valueTotal": 7.02,
+            "rank": 21
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "PG",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Tyrese Haliburton",
+          "rk": 100,
+          "nbaTeam": "IND",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 45,
+          "pick": 14,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 4.51,
+          "stats": {
+            "gp": 8,
+            "mpg": 26.7,
+            "fgPct": 0.505,
+            "fgm": 7,
+            "fga": 13.9,
+            "ftPct": 0.862,
+            "ftm": 3.1,
+            "fta": 3.6,
+            "tpm": 2.8,
+            "pts": 19.9,
+            "treb": 3.4,
+            "ast": 7.9,
+            "stl": 0.8,
+            "blk": 0.8,
+            "valueTotal": 7.46,
+            "rank": 16
+          },
+          "injury": {
+            "status": "O",
+            "note": "Hamstring"
+          },
+          "thisWeek": {
+            "slot": "IL",
+            "status": "O",
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Josh Giddey",
+          "rk": 86,
+          "nbaTeam": "CHI",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 36,
+          "pick": 18,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 1.26,
+          "stats": {
+            "gp": 29,
+            "mpg": 28.7,
+            "fgPct": 0.414,
+            "fgm": 4.1,
+            "fga": 10,
+            "ftPct": 0.63,
+            "ftm": 1,
+            "fta": 1.6,
+            "tpm": 1.1,
+            "pts": 10.4,
+            "treb": 6.7,
+            "ast": 8.9,
+            "stl": 0.5,
+            "blk": 0.5,
+            "valueTotal": 0.79,
+            "rank": 121
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "SG",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Alex Sarr",
+          "rk": 90,
+          "nbaTeam": "WAS",
+          "pos": [
+            "C"
+          ],
+          "price": 15,
+          "pick": 68,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": -1.06,
+          "stats": {
+            "gp": 32,
+            "mpg": 26.7,
+            "fgPct": 0.487,
+            "fgm": 4.1,
+            "fga": 8.5,
+            "ftPct": 0.618,
+            "ftm": 1.1,
+            "fta": 1.7,
+            "tpm": 1.4,
+            "pts": 10.7,
+            "treb": 6.1,
+            "ast": 1.6,
+            "stl": 0.8,
+            "blk": 1.6,
+            "valueTotal": 1.47,
+            "rank": 102
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "C",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Jalen Smith",
+          "rk": 101,
+          "nbaTeam": "CHI",
+          "pos": [
+            "PF",
+            "C"
+          ],
+          "price": 1,
+          "pick": 149,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 1.17,
+          "stats": {
+            "gp": 24,
+            "mpg": 25.5,
+            "fgPct": 0.502,
+            "fgm": 4.8,
+            "fga": 9.6,
+            "ftPct": 0.718,
+            "ftm": 1.2,
+            "fta": 1.6,
+            "tpm": 2,
+            "pts": 12.8,
+            "treb": 7.5,
+            "ast": 2.4,
+            "stl": 0.7,
+            "blk": 0.9,
+            "valueTotal": 2.52,
+            "rank": 79
+          },
+          "injury": {
+            "status": "O",
+            "note": "Calf"
+          },
+          "thisWeek": {
+            "slot": "IL",
+            "status": "O",
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Tari Eason",
+          "rk": 162,
+          "nbaTeam": "HOU",
+          "pos": [
+            "SG",
+            "SF",
+            "PF"
+          ],
+          "price": 1,
+          "pick": 165,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": -0.68,
+          "stats": {
+            "gp": 31,
+            "mpg": 24.3,
+            "fgPct": 0.506,
+            "fgm": 4.2,
+            "fga": 8.4,
+            "ftPct": 0.846,
+            "ftm": 1.1,
+            "fta": 1.3,
+            "tpm": 1.3,
+            "pts": 10.8,
+            "treb": 5.8,
+            "ast": 1.6,
+            "stl": 1.1,
+            "blk": 1,
+            "valueTotal": 2,
+            "rank": 90
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "SF",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Grayson Allen",
+          "rk": 108,
+          "nbaTeam": "CHA",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "price": 1,
+          "pick": 178,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 0.57,
+          "stats": {
+            "gp": 26,
+            "mpg": 28.3,
+            "fgPct": 0.451,
+            "fgm": 4.4,
+            "fga": 9.8,
+            "ftPct": 0.872,
+            "ftm": 2.6,
+            "fta": 3,
+            "tpm": 2.9,
+            "pts": 14.4,
+            "treb": 3.3,
+            "ast": 3,
+            "stl": 1,
+            "blk": 0.2,
+            "valueTotal": 1.68,
+            "rank": 93
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "BN",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Michael Porter Jr.",
+          "rk": 85,
+          "nbaTeam": "BKN",
+          "pos": [
+            "SF",
+            "PF"
+          ],
+          "price": 19,
+          "pick": 74,
+          "acquired": "trade",
+          "acquiredDate": "2026-10-19 20:33",
+          "projZ": 2.33,
+          "stats": {
+            "gp": 30,
+            "mpg": 33.2,
+            "fgPct": 0.444,
+            "fgm": 6.5,
+            "fga": 14.6,
+            "ftPct": 0.792,
+            "ftm": 3.3,
+            "fta": 4.2,
+            "tpm": 3,
+            "pts": 19.3,
+            "treb": 7.1,
+            "ast": 1.9,
+            "stl": 1,
+            "blk": 0.3,
+            "valueTotal": 2.66,
+            "rank": 75
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "PF",
+            "status": null,
+            "gameToday": "Q2 1:13, 50-52 @ TOR *"
+          }
+        },
+        {
+          "name": "Stephon Castle",
+          "rk": 122,
+          "nbaTeam": "SAS",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 16,
+          "pick": 45,
+          "acquired": "trade",
+          "acquiredDate": "2026-10-19 20:33",
+          "projZ": 3.53,
+          "stats": {
+            "gp": 33,
+            "mpg": 31.5,
+            "fgPct": 0.429,
+            "fgm": 6.1,
+            "fga": 14.2,
+            "ftPct": 0.741,
+            "ftm": 3,
+            "fta": 4.1,
+            "tpm": 2.4,
+            "pts": 17.6,
+            "treb": 5.1,
+            "ast": 6.8,
+            "stl": 1.2,
+            "blk": 0.5,
+            "valueTotal": 3.28,
+            "rank": 57
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Brayden Burries",
+          "rk": 119,
+          "nbaTeam": "MIL",
+          "pos": [
+            "SG"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "trade",
+          "acquiredDate": "2026-11-12 14:30",
+          "projZ": -1.24,
+          "stats": {
+            "gp": 33,
+            "mpg": 25,
+            "fgPct": 0.439,
+            "fgm": 4.4,
+            "fga": 10,
+            "ftPct": 0.764,
+            "ftm": 2.5,
+            "fta": 3.2,
+            "tpm": 1.2,
+            "pts": 12.5,
+            "treb": 5.5,
+            "ast": 2.8,
+            "stl": 1.2,
+            "blk": 0.2,
+            "valueTotal": -0.63,
+            "rank": 156
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Matisse Thybulle",
+          "rk": 111,
+          "nbaTeam": "LAL",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-11-16 17:28",
+          "projZ": 1.48,
+          "stats": {
+            "gp": 31,
+            "mpg": 23.6,
+            "fgPct": 0.439,
+            "fgm": 2.3,
+            "fga": 5.3,
+            "ftPct": 0.882,
+            "ftm": 0.5,
+            "fta": 0.5,
+            "tpm": 1.4,
+            "pts": 6.5,
+            "treb": 2.4,
+            "ast": 1,
+            "stl": 2.3,
+            "blk": 0.8,
+            "valueTotal": 0.78,
+            "rank": 122
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "BN",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Egor Dëmin",
+          "rk": 164,
+          "nbaTeam": "BKN",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-12-18 03:49",
+          "projZ": -2.28,
+          "stats": {
+            "gp": 25,
+            "mpg": 22.3,
+            "fgPct": 0.351,
+            "fgm": 3.4,
+            "fga": 9.6,
+            "ftPct": 0.901,
+            "ftm": 2.6,
+            "fta": 2.8,
+            "tpm": 2,
+            "pts": 11.3,
+            "treb": 2.1,
+            "ast": 2.8,
+            "stl": 0.9,
+            "blk": 0.3,
+            "valueTotal": -1.95,
+            "rank": 197
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Nikola Vučević",
+          "rk": 328,
+          "nbaTeam": "ORL",
+          "pos": [
+            "C"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-12-20 18:02",
+          "projZ": -6.24,
+          "stats": {
+            "gp": 28,
+            "mpg": 15.8,
+            "fgPct": 0.396,
+            "fgm": 2,
+            "fga": 5,
+            "ftPct": 0.81,
+            "ftm": 0.6,
+            "fta": 0.8,
+            "tpm": 0.6,
+            "pts": 5.2,
+            "treb": 4.8,
+            "ast": 1.6,
+            "stl": 0.3,
+            "blk": 0.4,
+            "valueTotal": -4.65,
+            "rank": 290
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Tobias Harris",
+          "rk": 138,
+          "nbaTeam": "SAS",
+          "pos": [
+            "PF"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-12-28 05:34",
+          "projZ": -0.99,
+          "stats": {
+            "gp": 7,
+            "mpg": 22.8,
+            "fgPct": 0.446,
+            "fgm": 3.6,
+            "fga": 8,
+            "ftPct": 0.818,
+            "ftm": 1.3,
+            "fta": 1.6,
+            "tpm": 1.1,
+            "pts": 9.6,
+            "treb": 6.9,
+            "ast": 2,
+            "stl": 1.3,
+            "blk": 0.6,
+            "valueTotal": 0.79,
+            "rank": 120
+          },
+          "injury": null,
+          "thisWeek": null
+        }
+      ],
+      "moveLog": [
+        {
+          "date": "2026-10-19 20:33",
+          "name": "Michael Porter Jr.",
+          "dir": "in",
+          "how": "trade"
+        },
+        {
+          "date": "2026-10-19 20:33",
+          "name": "Stephon Castle",
+          "dir": "in",
+          "how": "trade"
+        },
+        {
+          "date": "2026-10-19 20:33",
+          "name": "Amen Thompson",
+          "dir": "out",
+          "how": "trade"
+        },
+        {
+          "date": "2026-10-19 20:33",
+          "name": "Jeremiah Fears",
+          "dir": "out",
+          "how": "trade"
+        },
+        {
+          "date": "2026-10-23 21:44",
+          "name": "Nikola Vučević",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-10-23 21:44",
+          "name": "Naji Marshall",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-10-26 01:34",
+          "name": "Alex Caruso",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-10-28 19:25",
+          "name": "Kyle Kuzma",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-02 02:00",
+          "name": "Gui Santos",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-03 20:51",
+          "name": "Dylan Cardwell",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-12 14:06",
+          "name": "Dylan Cardwell",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-12 14:30",
+          "name": "Brayden Burries",
+          "dir": "in",
+          "how": "trade"
+        },
+        {
+          "date": "2026-11-12 14:30",
+          "name": "Peyton Watson",
+          "dir": "out",
+          "how": "trade"
+        },
+        {
+          "date": "2026-11-16 17:26",
+          "name": "Naji Marshall",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-16 17:26",
+          "name": "Kelly Oubre Jr.",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-16 17:28",
+          "name": "Kelly Oubre Jr.",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-11-16 17:28",
+          "name": "Matisse Thybulle",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-11-30 15:04",
+          "name": "Kyle Kuzma",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-12-18 03:49",
+          "name": "Egor Dëmin",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-12-20 18:02",
+          "name": "Nikola Vučević",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-12-28 05:34",
+          "name": "Alex Caruso",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-12-28 05:34",
+          "name": "Tobias Harris",
+          "dir": "in",
+          "how": "FA"
+        }
+      ],
+      "acquisitionsLeft": 9,
+      "projTotals": {
+        "fgPct": 0.4553,
+        "ftPct": 0.8071,
+        "tpm": 1522,
+        "pts": 12166,
+        "treb": 4283,
+        "ast": 3243,
+        "stl": 900,
+        "blk": 499
+      },
+      "projRoto": {
+        "total": 58,
+        "fgPct": 1,
+        "ftPct": 11,
+        "tpm": 11,
+        "pts": 2,
+        "treb": 3,
+        "ast": 11,
+        "stl": 11,
+        "blk": 8
+      },
+      "projRank": 10,
+      "actualTotals": {
+        "fgPct": 0.4465,
+        "ftPct": 0.8078,
+        "tpm": 658,
+        "pts": 4854,
+        "treb": 1840,
+        "ast": 1249,
+        "stl": 381,
+        "blk": 228
+      },
+      "gamesPlayed": 368,
+      "actualRoto": {
+        "total": 72,
+        "fgPct": 2,
+        "ftPct": 10,
+        "tpm": 12,
+        "pts": 5,
+        "treb": 9,
+        "ast": 10,
+        "stl": 12,
+        "blk": 12
+      },
+      "actualRank": 6,
+      "realTotals": {
+        "fgPct": 0.463,
+        "ftPct": 0.797,
+        "tpm": 463,
+        "pts": 3597,
+        "treb": 1250,
+        "ast": 989,
+        "stl": 241,
+        "blk": 148
+      },
+      "realGp": 240,
+      "yahooRank": 8,
+      "realRoto": {
+        "total": 67,
+        "fgPct": 6,
+        "ftPct": 7,
+        "tpm": 12,
+        "pts": 6,
+        "treb": 6,
+        "ast": 12,
+        "stl": 9,
+        "blk": 9
+      },
+      "realRank": 8,
+      "lineup": {
+        "asOf": "2026-12-28",
+        "complete": true,
+        "teamNameInferred": false
+      },
+      "pendingIn": [
+        "Tobias Harris"
+      ],
+      "pendingOut": [
+        "Alex Caruso"
+      ]
     },
     {
       "name": "Bitsketball Stars",
@@ -6796,17 +7554,17 @@
         "blk": 485
       },
       "projRoto": {
-        "total": 58,
-        "fgPct": 8,
-        "ftPct": 11,
-        "tpm": 5,
-        "pts": 10,
-        "treb": 3,
-        "ast": 9,
-        "stl": 6,
+        "total": 57,
+        "fgPct": 9,
+        "ftPct": 10,
+        "tpm": 4,
+        "pts": 11,
+        "treb": 2,
+        "ast": 10,
+        "stl": 5,
         "blk": 6
       },
-      "projRank": 10,
+      "projRank": 11,
       "actualTotals": {
         "fgPct": 0.466,
         "ftPct": 0.8094,
@@ -6819,17 +7577,17 @@
       },
       "gamesPlayed": 316,
       "actualRoto": {
-        "total": 63,
-        "fgPct": 7,
-        "ftPct": 10,
-        "tpm": 6,
+        "total": 62,
+        "fgPct": 8,
+        "ftPct": 11,
+        "tpm": 8,
         "pts": 11,
-        "treb": 6,
+        "treb": 5,
         "ast": 12,
-        "stl": 5,
-        "blk": 6
+        "stl": 4,
+        "blk": 3
       },
-      "actualRank": 7,
+      "actualRank": 8,
       "realTotals": {
         "fgPct": 0.477,
         "ftPct": 0.807,
@@ -7544,13 +8302,13 @@
         "fgPct": 15,
         "ftPct": 2,
         "tpm": 1,
-        "pts": 2,
+        "pts": 1,
         "treb": 11,
-        "ast": 4,
+        "ast": 5,
         "stl": 7,
         "blk": 15
       },
-      "projRank": 11,
+      "projRank": 12,
       "actualTotals": {
         "fgPct": 0.4869,
         "ftPct": 0.7797,
@@ -7563,17 +8321,17 @@
       },
       "gamesPlayed": 346,
       "actualRoto": {
-        "total": 74,
+        "total": 78,
         "fgPct": 13,
         "ftPct": 4,
         "tpm": 1,
-        "pts": 8,
-        "treb": 13,
+        "pts": 10,
+        "treb": 14,
         "ast": 8,
-        "stl": 12,
+        "stl": 13,
         "blk": 15
       },
-      "actualRank": 5,
+      "actualRank": 4,
       "realTotals": {
         "fgPct": 0.493,
         "ftPct": 0.78,
@@ -7607,1325 +8365,12 @@
       "pendingOut": []
     },
     {
-      "name": "Grilled Teampura",
-      "previousNames": [],
-      "isMine": false,
-      "isManaged": false,
-      "spent": 200,
-      "acquisitions": 8,
-      "roster": [
-        {
-          "name": "Tyrese Maxey",
-          "rk": 8,
-          "nbaTeam": "PHI",
-          "pos": [
-            "PG"
-          ],
-          "price": 54,
-          "pick": 1,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 6.51,
-          "stats": {
-            "gp": 31,
-            "mpg": 35.1,
-            "fgPct": 0.466,
-            "fgm": 8.1,
-            "fga": 17.5,
-            "ftPct": 0.886,
-            "ftm": 6.3,
-            "fta": 7.1,
-            "tpm": 2.2,
-            "pts": 24.7,
-            "treb": 3.4,
-            "ast": 5.1,
-            "stl": 1.2,
-            "blk": 0.6,
-            "valueTotal": 7.02,
-            "rank": 21
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "PG",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Tyrese Haliburton",
-          "rk": 100,
-          "nbaTeam": "IND",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 45,
-          "pick": 14,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 4.51,
-          "stats": {
-            "gp": 8,
-            "mpg": 26.7,
-            "fgPct": 0.505,
-            "fgm": 7,
-            "fga": 13.9,
-            "ftPct": 0.862,
-            "ftm": 3.1,
-            "fta": 3.6,
-            "tpm": 2.8,
-            "pts": 19.9,
-            "treb": 3.4,
-            "ast": 7.9,
-            "stl": 0.8,
-            "blk": 0.8,
-            "valueTotal": 7.46,
-            "rank": 16
-          },
-          "injury": {
-            "status": "O",
-            "note": "Hamstring"
-          },
-          "thisWeek": {
-            "slot": "IL",
-            "status": "O",
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Josh Giddey",
-          "rk": 86,
-          "nbaTeam": "CHI",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 36,
-          "pick": 18,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 1.26,
-          "stats": {
-            "gp": 29,
-            "mpg": 28.7,
-            "fgPct": 0.414,
-            "fgm": 4.1,
-            "fga": 10,
-            "ftPct": 0.63,
-            "ftm": 1,
-            "fta": 1.6,
-            "tpm": 1.1,
-            "pts": 10.4,
-            "treb": 6.7,
-            "ast": 8.9,
-            "stl": 0.5,
-            "blk": 0.5,
-            "valueTotal": 0.79,
-            "rank": 121
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "SG",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Alex Sarr",
-          "rk": 90,
-          "nbaTeam": "WAS",
-          "pos": [
-            "C"
-          ],
-          "price": 15,
-          "pick": 68,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": -1.06,
-          "stats": {
-            "gp": 32,
-            "mpg": 26.7,
-            "fgPct": 0.487,
-            "fgm": 4.1,
-            "fga": 8.5,
-            "ftPct": 0.618,
-            "ftm": 1.1,
-            "fta": 1.7,
-            "tpm": 1.4,
-            "pts": 10.7,
-            "treb": 6.1,
-            "ast": 1.6,
-            "stl": 0.8,
-            "blk": 1.6,
-            "valueTotal": 1.47,
-            "rank": 102
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "C",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Jalen Smith",
-          "rk": 101,
-          "nbaTeam": "CHI",
-          "pos": [
-            "PF",
-            "C"
-          ],
-          "price": 1,
-          "pick": 149,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 1.17,
-          "stats": {
-            "gp": 24,
-            "mpg": 25.5,
-            "fgPct": 0.502,
-            "fgm": 4.8,
-            "fga": 9.6,
-            "ftPct": 0.718,
-            "ftm": 1.2,
-            "fta": 1.6,
-            "tpm": 2,
-            "pts": 12.8,
-            "treb": 7.5,
-            "ast": 2.4,
-            "stl": 0.7,
-            "blk": 0.9,
-            "valueTotal": 2.52,
-            "rank": 79
-          },
-          "injury": {
-            "status": "O",
-            "note": "Calf"
-          },
-          "thisWeek": {
-            "slot": "IL",
-            "status": "O",
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Tari Eason",
-          "rk": 162,
-          "nbaTeam": "HOU",
-          "pos": [
-            "SG",
-            "SF",
-            "PF"
-          ],
-          "price": 1,
-          "pick": 165,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": -0.68,
-          "stats": {
-            "gp": 31,
-            "mpg": 24.3,
-            "fgPct": 0.506,
-            "fgm": 4.2,
-            "fga": 8.4,
-            "ftPct": 0.846,
-            "ftm": 1.1,
-            "fta": 1.3,
-            "tpm": 1.3,
-            "pts": 10.8,
-            "treb": 5.8,
-            "ast": 1.6,
-            "stl": 1.1,
-            "blk": 1,
-            "valueTotal": 2,
-            "rank": 90
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "SF",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Grayson Allen",
-          "rk": 108,
-          "nbaTeam": "CHA",
-          "pos": [
-            "SG",
-            "SF"
-          ],
-          "price": 1,
-          "pick": 178,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 0.57,
-          "stats": {
-            "gp": 26,
-            "mpg": 28.3,
-            "fgPct": 0.451,
-            "fgm": 4.4,
-            "fga": 9.8,
-            "ftPct": 0.872,
-            "ftm": 2.6,
-            "fta": 3,
-            "tpm": 2.9,
-            "pts": 14.4,
-            "treb": 3.3,
-            "ast": 3,
-            "stl": 1,
-            "blk": 0.2,
-            "valueTotal": 1.68,
-            "rank": 93
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "BN",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Michael Porter Jr.",
-          "rk": 85,
-          "nbaTeam": "BKN",
-          "pos": [
-            "SF",
-            "PF"
-          ],
-          "price": 19,
-          "pick": 74,
-          "acquired": "trade",
-          "acquiredDate": "2026-10-19 20:33",
-          "projZ": 2.33,
-          "stats": {
-            "gp": 30,
-            "mpg": 33.2,
-            "fgPct": 0.444,
-            "fgm": 6.5,
-            "fga": 14.6,
-            "ftPct": 0.792,
-            "ftm": 3.3,
-            "fta": 4.2,
-            "tpm": 3,
-            "pts": 19.3,
-            "treb": 7.1,
-            "ast": 1.9,
-            "stl": 1,
-            "blk": 0.3,
-            "valueTotal": 2.66,
-            "rank": 75
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "PF",
-            "status": null,
-            "gameToday": "Q2 1:13, 50-52 @ TOR *"
-          }
-        },
-        {
-          "name": "Stephon Castle",
-          "rk": 122,
-          "nbaTeam": "SAS",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 16,
-          "pick": 45,
-          "acquired": "trade",
-          "acquiredDate": "2026-10-19 20:33",
-          "projZ": 3.53,
-          "stats": {
-            "gp": 33,
-            "mpg": 31.5,
-            "fgPct": 0.429,
-            "fgm": 6.1,
-            "fga": 14.2,
-            "ftPct": 0.741,
-            "ftm": 3,
-            "fta": 4.1,
-            "tpm": 2.4,
-            "pts": 17.6,
-            "treb": 5.1,
-            "ast": 6.8,
-            "stl": 1.2,
-            "blk": 0.5,
-            "valueTotal": 3.28,
-            "rank": 57
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Alex Caruso",
-          "rk": 170,
-          "nbaTeam": "OKC",
-          "pos": [
-            "SG",
-            "SF"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-10-26 01:34",
-          "projZ": -0.36,
-          "stats": {
-            "gp": 21,
-            "mpg": 21.9,
-            "fgPct": 0.457,
-            "fgm": 2.8,
-            "fga": 6.1,
-            "ftPct": 0.854,
-            "ftm": 1.7,
-            "fta": 2,
-            "tpm": 1.5,
-            "pts": 8.8,
-            "treb": 3.5,
-            "ast": 2.9,
-            "stl": 1.1,
-            "blk": 0.6,
-            "valueTotal": 0.16,
-            "rank": 132
-          },
-          "injury": {
-            "status": "Q",
-            "note": "Ankle"
-          },
-          "thisWeek": {
-            "slot": "BN",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Brayden Burries",
-          "rk": 119,
-          "nbaTeam": "MIL",
-          "pos": [
-            "SG"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "trade",
-          "acquiredDate": "2026-11-12 14:30",
-          "projZ": -1.24,
-          "stats": {
-            "gp": 33,
-            "mpg": 25,
-            "fgPct": 0.439,
-            "fgm": 4.4,
-            "fga": 10,
-            "ftPct": 0.764,
-            "ftm": 2.5,
-            "fta": 3.2,
-            "tpm": 1.2,
-            "pts": 12.5,
-            "treb": 5.5,
-            "ast": 2.8,
-            "stl": 1.2,
-            "blk": 0.2,
-            "valueTotal": -0.63,
-            "rank": 156
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Matisse Thybulle",
-          "rk": 111,
-          "nbaTeam": "LAL",
-          "pos": [
-            "SG",
-            "SF"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-11-16 17:28",
-          "projZ": 1.48,
-          "stats": {
-            "gp": 31,
-            "mpg": 23.6,
-            "fgPct": 0.439,
-            "fgm": 2.3,
-            "fga": 5.3,
-            "ftPct": 0.882,
-            "ftm": 0.5,
-            "fta": 0.5,
-            "tpm": 1.4,
-            "pts": 6.5,
-            "treb": 2.4,
-            "ast": 1,
-            "stl": 2.3,
-            "blk": 0.8,
-            "valueTotal": 0.78,
-            "rank": 122
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "BN",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Egor Dëmin",
-          "rk": 164,
-          "nbaTeam": "BKN",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-12-18 03:49",
-          "projZ": -2.28,
-          "stats": {
-            "gp": 25,
-            "mpg": 22.3,
-            "fgPct": 0.351,
-            "fgm": 3.4,
-            "fga": 9.6,
-            "ftPct": 0.901,
-            "ftm": 2.6,
-            "fta": 2.8,
-            "tpm": 2,
-            "pts": 11.3,
-            "treb": 2.1,
-            "ast": 2.8,
-            "stl": 0.9,
-            "blk": 0.3,
-            "valueTotal": -1.95,
-            "rank": 197
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Nikola Vučević",
-          "rk": 328,
-          "nbaTeam": "ORL",
-          "pos": [
-            "C"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-12-20 18:02",
-          "projZ": -6.24,
-          "stats": {
-            "gp": 28,
-            "mpg": 15.8,
-            "fgPct": 0.396,
-            "fgm": 2,
-            "fga": 5,
-            "ftPct": 0.81,
-            "ftm": 0.6,
-            "fta": 0.8,
-            "tpm": 0.6,
-            "pts": 5.2,
-            "treb": 4.8,
-            "ast": 1.6,
-            "stl": 0.3,
-            "blk": 0.4,
-            "valueTotal": -4.65,
-            "rank": 290
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        }
-      ],
-      "moveLog": [
-        {
-          "date": "2026-10-19 20:33",
-          "name": "Michael Porter Jr.",
-          "dir": "in",
-          "how": "trade"
-        },
-        {
-          "date": "2026-10-19 20:33",
-          "name": "Stephon Castle",
-          "dir": "in",
-          "how": "trade"
-        },
-        {
-          "date": "2026-10-19 20:33",
-          "name": "Amen Thompson",
-          "dir": "out",
-          "how": "trade"
-        },
-        {
-          "date": "2026-10-19 20:33",
-          "name": "Jeremiah Fears",
-          "dir": "out",
-          "how": "trade"
-        },
-        {
-          "date": "2026-10-23 21:44",
-          "name": "Nikola Vučević",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-10-23 21:44",
-          "name": "Naji Marshall",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-10-26 01:34",
-          "name": "Alex Caruso",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-10-28 19:25",
-          "name": "Kyle Kuzma",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-02 02:00",
-          "name": "Gui Santos",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-11-03 20:51",
-          "name": "Dylan Cardwell",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-12 14:06",
-          "name": "Dylan Cardwell",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-11-12 14:30",
-          "name": "Brayden Burries",
-          "dir": "in",
-          "how": "trade"
-        },
-        {
-          "date": "2026-11-12 14:30",
-          "name": "Peyton Watson",
-          "dir": "out",
-          "how": "trade"
-        },
-        {
-          "date": "2026-11-16 17:26",
-          "name": "Naji Marshall",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-11-16 17:26",
-          "name": "Kelly Oubre Jr.",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-16 17:28",
-          "name": "Kelly Oubre Jr.",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-11-16 17:28",
-          "name": "Matisse Thybulle",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-11-30 15:04",
-          "name": "Kyle Kuzma",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-12-18 03:49",
-          "name": "Egor Dëmin",
-          "dir": "in",
-          "how": "FA"
-        },
-        {
-          "date": "2026-12-20 18:02",
-          "name": "Nikola Vučević",
-          "dir": "in",
-          "how": "FA"
-        }
-      ],
-      "acquisitionsLeft": 10,
-      "projTotals": {
-        "fgPct": 0.4534,
-        "ftPct": 0.8049,
-        "tpm": 1532,
-        "pts": 11896,
-        "treb": 4185,
-        "ast": 3280,
-        "stl": 941,
-        "blk": 502
-      },
-      "projRoto": {
-        "total": 52,
-        "fgPct": 1,
-        "ftPct": 9,
-        "tpm": 10,
-        "pts": 1,
-        "treb": 2,
-        "ast": 11,
-        "stl": 11,
-        "blk": 7
-      },
-      "projRank": 12,
-      "actualTotals": {
-        "fgPct": 0.4469,
-        "ftPct": 0.8095,
-        "tpm": 682,
-        "pts": 4972,
-        "treb": 1865,
-        "ast": 1296,
-        "stl": 395,
-        "blk": 237
-      },
-      "gamesPlayed": 382,
-      "actualRoto": {
-        "total": 78,
-        "fgPct": 2,
-        "ftPct": 11,
-        "tpm": 13,
-        "pts": 6,
-        "treb": 9,
-        "ast": 11,
-        "stl": 13,
-        "blk": 13
-      },
-      "actualRank": 3,
-      "realTotals": {
-        "fgPct": 0.463,
-        "ftPct": 0.797,
-        "tpm": 463,
-        "pts": 3597,
-        "treb": 1250,
-        "ast": 989,
-        "stl": 241,
-        "blk": 148
-      },
-      "realGp": 240,
-      "yahooRank": 8,
-      "realRoto": {
-        "total": 67,
-        "fgPct": 6,
-        "ftPct": 7,
-        "tpm": 12,
-        "pts": 6,
-        "treb": 6,
-        "ast": 12,
-        "stl": 9,
-        "blk": 9
-      },
-      "realRank": 8,
-      "lineup": {
-        "asOf": "2026-12-28",
-        "complete": true,
-        "teamNameInferred": false
-      },
-      "pendingIn": [],
-      "pendingOut": []
-    },
-    {
-      "name": "Full Court Rex",
-      "previousNames": [],
-      "isMine": false,
-      "isManaged": false,
-      "spent": 199,
-      "acquisitions": 1,
-      "roster": [
-        {
-          "name": "Stephen Curry",
-          "rk": 62,
-          "nbaTeam": "GSW",
-          "pos": [
-            "PG"
-          ],
-          "price": 51,
-          "pick": 7,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 7.57,
-          "stats": {
-            "gp": 19,
-            "mpg": 28.4,
-            "fgPct": 0.495,
-            "fgm": 8.3,
-            "fga": 16.8,
-            "ftPct": 0.971,
-            "ftm": 7,
-            "fta": 7.2,
-            "tpm": 4.8,
-            "pts": 28.4,
-            "treb": 4.1,
-            "ast": 3.9,
-            "stl": 0.8,
-            "blk": 0.4,
-            "valueTotal": 11.95,
-            "rank": 5
-          },
-          "injury": {
-            "status": "O",
-            "note": "Knee"
-          },
-          "thisWeek": {
-            "slot": "BN",
-            "status": "O",
-            "gameToday": "9:00 pm @ PHX"
-          }
-        },
-        {
-          "name": "AJ Dybantsa",
-          "rk": 145,
-          "nbaTeam": "WAS",
-          "pos": [
-            "SF"
-          ],
-          "price": 11,
-          "pick": 8,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 0.69,
-          "stats": {
-            "gp": 29,
-            "mpg": 34.4,
-            "fgPct": 0.424,
-            "fgm": 6.1,
-            "fga": 14.3,
-            "ftPct": 0.775,
-            "ftm": 4,
-            "fta": 5.2,
-            "tpm": 1,
-            "pts": 17.2,
-            "treb": 7.1,
-            "ast": 3.2,
-            "stl": 1,
-            "blk": 0.5,
-            "valueTotal": 0.54,
-            "rank": 129
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Devin Booker",
-          "rk": 21,
-          "nbaTeam": "PHX",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 40,
-          "pick": 27,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 5.06,
-          "stats": {
-            "gp": 31,
-            "mpg": 35.1,
-            "fgPct": 0.453,
-            "fgm": 8.7,
-            "fga": 19.2,
-            "ftPct": 0.879,
-            "ftm": 7,
-            "fta": 8,
-            "tpm": 2.2,
-            "pts": 26.6,
-            "treb": 3.1,
-            "ast": 4.9,
-            "stl": 1,
-            "blk": 0.2,
-            "valueTotal": 5.43,
-            "rank": 29
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "SG",
-            "status": null,
-            "gameToday": "9:00 pm vs GSW"
-          }
-        },
-        {
-          "name": "Alperen Şengün",
-          "rk": 25,
-          "nbaTeam": "HOU",
-          "pos": [
-            "PF",
-            "C"
-          ],
-          "price": 38,
-          "pick": 36,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 6.07,
-          "stats": {
-            "gp": 28,
-            "mpg": 33.4,
-            "fgPct": 0.558,
-            "fgm": 8.7,
-            "fga": 15.6,
-            "ftPct": 0.739,
-            "ftm": 4.6,
-            "fta": 6.3,
-            "tpm": 0.9,
-            "pts": 23,
-            "treb": 9.2,
-            "ast": 7.3,
-            "stl": 1,
-            "blk": 0.8,
-            "valueTotal": 8.24,
-            "rank": 14
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "PF",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Jaylen Brown",
-          "rk": 50,
-          "nbaTeam": "PHI",
-          "pos": [
-            "SG",
-            "SF",
-            "PF"
-          ],
-          "price": 27,
-          "pick": 44,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": 0.97,
-          "stats": {
-            "gp": 21,
-            "mpg": 32.3,
-            "fgPct": 0.464,
-            "fgm": 7.3,
-            "fga": 15.7,
-            "ftPct": 0.714,
-            "ftm": 3.8,
-            "fta": 5.3,
-            "tpm": 1.5,
-            "pts": 19.9,
-            "treb": 5.6,
-            "ast": 3.3,
-            "stl": 1.2,
-            "blk": 0.4,
-            "valueTotal": 0.98,
-            "rank": 116
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "SF",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Rudy Gobert",
-          "rk": 175,
-          "nbaTeam": "MIN",
-          "pos": [
-            "C"
-          ],
-          "price": 14,
-          "pick": 67,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": -1.41,
-          "stats": {
-            "gp": 31,
-            "mpg": 31,
-            "fgPct": 0.539,
-            "fgm": 3.6,
-            "fga": 6.6,
-            "ftPct": 0.449,
-            "ftm": 2.5,
-            "fta": 5.7,
-            "tpm": 0,
-            "pts": 9.7,
-            "treb": 10.6,
-            "ast": 2.2,
-            "stl": 0.6,
-            "blk": 1,
-            "valueTotal": -5.1,
-            "rank": 307
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "C",
-            "status": null,
-            "gameToday": "10:30 pm @ DEN"
-          }
-        },
-        {
-          "name": "Ace Bailey",
-          "rk": 97,
-          "nbaTeam": "UTA",
-          "pos": [
-            "SF",
-            "PF"
-          ],
-          "price": 4,
-          "pick": 97,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": -0.19,
-          "stats": {
-            "gp": 33,
-            "mpg": 30.8,
-            "fgPct": 0.49,
-            "fgm": 6,
-            "fga": 12.2,
-            "ftPct": 0.766,
-            "ftm": 1.1,
-            "fta": 1.4,
-            "tpm": 1.8,
-            "pts": 14.8,
-            "treb": 5.4,
-            "ast": 1.8,
-            "stl": 1.1,
-            "blk": 0.8,
-            "valueTotal": 2.25,
-            "rank": 85
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Isaiah Hartenstein",
-          "rk": 127,
-          "nbaTeam": "OKC",
-          "pos": [
-            "C"
-          ],
-          "price": 4,
-          "pick": 102,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": -0.42,
-          "stats": {
-            "gp": 29,
-            "mpg": 27.4,
-            "fgPct": 0.556,
-            "fgm": 3.8,
-            "fga": 6.8,
-            "ftPct": 0.686,
-            "ftm": 0.8,
-            "fta": 1.2,
-            "tpm": 0.2,
-            "pts": 8.6,
-            "treb": 11,
-            "ast": 3.5,
-            "stl": 1,
-            "blk": 0.6,
-            "valueTotal": 2.37,
-            "rank": 81
-          },
-          "injury": {
-            "status": "Q",
-            "note": "Back"
-          },
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Devin Vassell",
-          "rk": 144,
-          "nbaTeam": "SAS",
-          "pos": [
-            "SG",
-            "SF"
-          ],
-          "price": 1,
-          "pick": 129,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": -1.5,
-          "stats": {
-            "gp": 31,
-            "mpg": 31.5,
-            "fgPct": 0.417,
-            "fgm": 4.2,
-            "fga": 10.1,
-            "ftPct": 0.873,
-            "ftm": 1.8,
-            "fta": 2,
-            "tpm": 1.8,
-            "pts": 12.1,
-            "treb": 3.9,
-            "ast": 3,
-            "stl": 1.6,
-            "blk": 0.5,
-            "valueTotal": 1.44,
-            "rank": 103
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "Util",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
-          "name": "Dillon Brooks",
-          "rk": 240,
-          "nbaTeam": "PHX",
-          "pos": [
-            "SF",
-            "PF"
-          ],
-          "price": 1,
-          "pick": 142,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": -1.09,
-          "stats": {
-            "gp": 27,
-            "mpg": 29.2,
-            "fgPct": 0.49,
-            "fgm": 6.7,
-            "fga": 13.6,
-            "ftPct": 0.779,
-            "ftm": 2,
-            "fta": 2.5,
-            "tpm": 2,
-            "pts": 17.3,
-            "treb": 3.4,
-            "ast": 2.3,
-            "stl": 0.6,
-            "blk": 0.1,
-            "valueTotal": -0.3,
-            "rank": 148
-          },
-          "injury": {
-            "status": "O",
-            "note": "Knee"
-          },
-          "thisWeek": {
-            "slot": "BN",
-            "status": "O",
-            "gameToday": "9:00 pm vs GSW"
-          }
-        },
-        {
-          "name": "Jonathan Kuminga",
-          "rk": 166,
-          "nbaTeam": "MIN",
-          "pos": [
-            "SF",
-            "PF"
-          ],
-          "price": 1,
-          "pick": 153,
-          "acquired": "draft",
-          "acquiredDate": "2026-10-18",
-          "projZ": -2.3,
-          "stats": {
-            "gp": 31,
-            "mpg": 31.7,
-            "fgPct": 0.454,
-            "fgm": 5.1,
-            "fga": 11.3,
-            "ftPct": 0.633,
-            "ftm": 2.5,
-            "fta": 3.9,
-            "tpm": 1.6,
-            "pts": 14.3,
-            "treb": 5.5,
-            "ast": 2.6,
-            "stl": 1,
-            "blk": 0.6,
-            "valueTotal": -1.1,
-            "rank": 175
-          },
-          "injury": {
-            "status": "Q",
-            "note": "Shoulder"
-          },
-          "thisWeek": {
-            "slot": "BN",
-            "status": "O",
-            "gameToday": "10:30 pm @ DEN"
-          }
-        },
-        {
-          "name": "Jared McCain",
-          "rk": 173,
-          "nbaTeam": "OKC",
-          "pos": [
-            "PG",
-            "SG"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-10-21 23:09",
-          "projZ": -0.52,
-          "stats": {
-            "gp": 32,
-            "mpg": 29.1,
-            "fgPct": 0.455,
-            "fgm": 5.9,
-            "fga": 12.9,
-            "ftPct": 0.802,
-            "ftm": 2,
-            "fta": 2.5,
-            "tpm": 2.6,
-            "pts": 16.4,
-            "treb": 3.1,
-            "ast": 1.8,
-            "stl": 0.8,
-            "blk": 0.2,
-            "valueTotal": -0.24,
-            "rank": 146
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "PG",
-            "status": null,
-            "gameToday": null
-          }
-        }
-      ],
-      "moveLog": [
-        {
-          "date": "2026-10-21 23:09",
-          "name": "Brandon Ingram",
-          "dir": "out",
-          "how": "drop"
-        },
-        {
-          "date": "2026-10-21 23:09",
-          "name": "Jared McCain",
-          "dir": "in",
-          "how": "FA"
-        }
-      ],
-      "acquisitionsLeft": 17,
-      "projTotals": {
-        "fgPct": 0.4739,
-        "ftPct": 0.7778,
-        "tpm": 1282,
-        "pts": 14005,
-        "treb": 5082,
-        "ast": 2657,
-        "stl": 743,
-        "blk": 442
-      },
-      "projRoto": {
-        "total": 51,
-        "fgPct": 9,
-        "ftPct": 4,
-        "tpm": 4,
-        "pts": 13,
-        "treb": 12,
-        "ast": 3,
-        "stl": 3,
-        "blk": 3
-      },
-      "projRank": 13,
-      "actualTotals": {
-        "fgPct": 0.4787,
-        "ftPct": 0.7531,
-        "tpm": 553,
-        "pts": 5774,
-        "treb": 2063,
-        "ast": 1115,
-        "stl": 335,
-        "blk": 177
-      },
-      "gamesPlayed": 342,
-      "actualRoto": {
-        "total": 63,
-        "fgPct": 12,
-        "ftPct": 2,
-        "tpm": 7,
-        "pts": 14,
-        "treb": 12,
-        "ast": 5,
-        "stl": 6.5,
-        "blk": 4.5
-      },
-      "actualRank": 8,
-      "realTotals": {
-        "fgPct": 0.483,
-        "ftPct": 0.748,
-        "tpm": 343,
-        "pts": 3954,
-        "treb": 1534,
-        "ast": 820,
-        "stl": 214,
-        "blk": 133
-      },
-      "realGp": 234,
-      "yahooRank": 9,
-      "realRoto": {
-        "total": 59,
-        "fgPct": 13,
-        "ftPct": 3,
-        "tpm": 3,
-        "pts": 11,
-        "treb": 14,
-        "ast": 7,
-        "stl": 3,
-        "blk": 5
-      },
-      "realRank": 9,
-      "lineup": {
-        "asOf": "2026-12-28",
-        "complete": true,
-        "teamNameInferred": false
-      },
-      "pendingIn": [],
-      "pendingOut": []
-    },
-    {
       "name": "the tinkerballers 🧚🏼‍♀️🌸🎀",
       "previousNames": [],
       "isMine": false,
       "isManaged": false,
       "spent": 200,
-      "acquisitions": 7,
+      "acquisitions": 8,
       "roster": [
         {
           "name": "Cade Cunningham",
@@ -9471,6 +8916,44 @@
             "status": null,
             "gameToday": null
           }
+        },
+        {
+          "name": "Sam Merrill",
+          "rk": 234,
+          "nbaTeam": "CLE",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-12-23 23:42",
+          "projZ": -3.07,
+          "stats": {
+            "gp": 26,
+            "mpg": 25.3,
+            "fgPct": 0.448,
+            "fgm": 3,
+            "fga": 6.7,
+            "ftPct": 0.808,
+            "ftm": 0.8,
+            "fta": 1,
+            "tpm": 2.1,
+            "pts": 8.9,
+            "treb": 2.8,
+            "ast": 2.2,
+            "stl": 1.1,
+            "blk": 0.3,
+            "valueTotal": -1.11,
+            "rank": 176
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": "Q1 2:12, 17-21 @ BOS"
+          }
         }
       ],
       "moveLog": [
@@ -9557,52 +9040,58 @@
           "name": "Isaiah Joe",
           "dir": "in",
           "how": "FA"
+        },
+        {
+          "date": "2026-12-23 23:42",
+          "name": "Sam Merrill",
+          "dir": "in",
+          "how": "FA"
         }
       ],
-      "acquisitionsLeft": 11,
+      "acquisitionsLeft": 10,
       "projTotals": {
-        "fgPct": 0.4681,
-        "ftPct": 0.7932,
-        "tpm": 1254,
-        "pts": 12487,
-        "treb": 4472,
-        "ast": 2895,
-        "stl": 803,
-        "blk": 505
+        "fgPct": 0.4652,
+        "ftPct": 0.7955,
+        "tpm": 1398,
+        "pts": 13102,
+        "treb": 4637,
+        "ast": 3027,
+        "stl": 851,
+        "blk": 517
       },
       "projRoto": {
-        "total": 40,
-        "fgPct": 4,
+        "total": 56,
+        "fgPct": 3,
         "ftPct": 6,
-        "tpm": 2,
-        "pts": 4,
-        "treb": 5,
-        "ast": 6,
-        "stl": 5,
-        "blk": 8
+        "tpm": 9,
+        "pts": 7,
+        "treb": 8,
+        "ast": 8,
+        "stl": 6,
+        "blk": 9
       },
-      "projRank": 14,
+      "projRank": 13,
       "actualTotals": {
-        "fgPct": 0.4715,
-        "ftPct": 0.7856,
-        "tpm": 443,
-        "pts": 4371,
-        "treb": 1637,
-        "ast": 994,
-        "stl": 294,
-        "blk": 176
+        "fgPct": 0.4704,
+        "ftPct": 0.786,
+        "tpm": 497,
+        "pts": 4602,
+        "treb": 1710,
+        "ast": 1051,
+        "stl": 323,
+        "blk": 184
       },
-      "gamesPlayed": 330,
+      "gamesPlayed": 356,
       "actualRoto": {
-        "total": 31,
-        "fgPct": 10,
+        "total": 40,
+        "fgPct": 9,
         "ftPct": 6,
-        "tpm": 2,
-        "pts": 1,
-        "treb": 4,
-        "ast": 2,
-        "stl": 3,
-        "blk": 3
+        "tpm": 3,
+        "pts": 2,
+        "treb": 7,
+        "ast": 4,
+        "stl": 5,
+        "blk": 4
       },
       "actualRank": 15,
       "realTotals": {
@@ -9635,8 +9124,581 @@
         "teamNameInferred": false
       },
       "pendingIn": [],
+      "pendingOut": []
+    },
+    {
+      "name": "Full Court Rex",
+      "previousNames": [],
+      "isMine": false,
+      "isManaged": false,
+      "spent": 199,
+      "acquisitions": 1,
+      "roster": [
+        {
+          "name": "Stephen Curry",
+          "rk": 62,
+          "nbaTeam": "GSW",
+          "pos": [
+            "PG"
+          ],
+          "price": 51,
+          "pick": 7,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 7.57,
+          "stats": {
+            "gp": 19,
+            "mpg": 28.4,
+            "fgPct": 0.495,
+            "fgm": 8.3,
+            "fga": 16.8,
+            "ftPct": 0.971,
+            "ftm": 7,
+            "fta": 7.2,
+            "tpm": 4.8,
+            "pts": 28.4,
+            "treb": 4.1,
+            "ast": 3.9,
+            "stl": 0.8,
+            "blk": 0.4,
+            "valueTotal": 11.95,
+            "rank": 5
+          },
+          "injury": {
+            "status": "O",
+            "note": "Knee"
+          },
+          "thisWeek": {
+            "slot": "BN",
+            "status": "O",
+            "gameToday": "9:00 pm @ PHX"
+          }
+        },
+        {
+          "name": "AJ Dybantsa",
+          "rk": 145,
+          "nbaTeam": "WAS",
+          "pos": [
+            "SF"
+          ],
+          "price": 11,
+          "pick": 8,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 0.69,
+          "stats": {
+            "gp": 29,
+            "mpg": 34.4,
+            "fgPct": 0.424,
+            "fgm": 6.1,
+            "fga": 14.3,
+            "ftPct": 0.775,
+            "ftm": 4,
+            "fta": 5.2,
+            "tpm": 1,
+            "pts": 17.2,
+            "treb": 7.1,
+            "ast": 3.2,
+            "stl": 1,
+            "blk": 0.5,
+            "valueTotal": 0.54,
+            "rank": 129
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Devin Booker",
+          "rk": 21,
+          "nbaTeam": "PHX",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 40,
+          "pick": 27,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 5.06,
+          "stats": {
+            "gp": 31,
+            "mpg": 35.1,
+            "fgPct": 0.453,
+            "fgm": 8.7,
+            "fga": 19.2,
+            "ftPct": 0.879,
+            "ftm": 7,
+            "fta": 8,
+            "tpm": 2.2,
+            "pts": 26.6,
+            "treb": 3.1,
+            "ast": 4.9,
+            "stl": 1,
+            "blk": 0.2,
+            "valueTotal": 5.43,
+            "rank": 29
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "SG",
+            "status": null,
+            "gameToday": "9:00 pm vs GSW"
+          }
+        },
+        {
+          "name": "Alperen Şengün",
+          "rk": 25,
+          "nbaTeam": "HOU",
+          "pos": [
+            "PF",
+            "C"
+          ],
+          "price": 38,
+          "pick": 36,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 6.07,
+          "stats": {
+            "gp": 28,
+            "mpg": 33.4,
+            "fgPct": 0.558,
+            "fgm": 8.7,
+            "fga": 15.6,
+            "ftPct": 0.739,
+            "ftm": 4.6,
+            "fta": 6.3,
+            "tpm": 0.9,
+            "pts": 23,
+            "treb": 9.2,
+            "ast": 7.3,
+            "stl": 1,
+            "blk": 0.8,
+            "valueTotal": 8.24,
+            "rank": 14
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "PF",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Jaylen Brown",
+          "rk": 50,
+          "nbaTeam": "PHI",
+          "pos": [
+            "SG",
+            "SF",
+            "PF"
+          ],
+          "price": 27,
+          "pick": 44,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": 0.97,
+          "stats": {
+            "gp": 21,
+            "mpg": 32.3,
+            "fgPct": 0.464,
+            "fgm": 7.3,
+            "fga": 15.7,
+            "ftPct": 0.714,
+            "ftm": 3.8,
+            "fta": 5.3,
+            "tpm": 1.5,
+            "pts": 19.9,
+            "treb": 5.6,
+            "ast": 3.3,
+            "stl": 1.2,
+            "blk": 0.4,
+            "valueTotal": 0.98,
+            "rank": 116
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "SF",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Rudy Gobert",
+          "rk": 175,
+          "nbaTeam": "MIN",
+          "pos": [
+            "C"
+          ],
+          "price": 14,
+          "pick": 67,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": -1.41,
+          "stats": {
+            "gp": 31,
+            "mpg": 31,
+            "fgPct": 0.539,
+            "fgm": 3.6,
+            "fga": 6.6,
+            "ftPct": 0.449,
+            "ftm": 2.5,
+            "fta": 5.7,
+            "tpm": 0,
+            "pts": 9.7,
+            "treb": 10.6,
+            "ast": 2.2,
+            "stl": 0.6,
+            "blk": 1,
+            "valueTotal": -5.1,
+            "rank": 307
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "C",
+            "status": null,
+            "gameToday": "10:30 pm @ DEN"
+          }
+        },
+        {
+          "name": "Ace Bailey",
+          "rk": 97,
+          "nbaTeam": "UTA",
+          "pos": [
+            "SF",
+            "PF"
+          ],
+          "price": 4,
+          "pick": 97,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": -0.19,
+          "stats": {
+            "gp": 33,
+            "mpg": 30.8,
+            "fgPct": 0.49,
+            "fgm": 6,
+            "fga": 12.2,
+            "ftPct": 0.766,
+            "ftm": 1.1,
+            "fta": 1.4,
+            "tpm": 1.8,
+            "pts": 14.8,
+            "treb": 5.4,
+            "ast": 1.8,
+            "stl": 1.1,
+            "blk": 0.8,
+            "valueTotal": 2.25,
+            "rank": 85
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Isaiah Hartenstein",
+          "rk": 127,
+          "nbaTeam": "OKC",
+          "pos": [
+            "C"
+          ],
+          "price": 4,
+          "pick": 102,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": -0.42,
+          "stats": {
+            "gp": 29,
+            "mpg": 27.4,
+            "fgPct": 0.556,
+            "fgm": 3.8,
+            "fga": 6.8,
+            "ftPct": 0.686,
+            "ftm": 0.8,
+            "fta": 1.2,
+            "tpm": 0.2,
+            "pts": 8.6,
+            "treb": 11,
+            "ast": 3.5,
+            "stl": 1,
+            "blk": 0.6,
+            "valueTotal": 2.37,
+            "rank": 81
+          },
+          "injury": {
+            "status": "Q",
+            "note": "Back"
+          },
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Devin Vassell",
+          "rk": 144,
+          "nbaTeam": "SAS",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "price": 1,
+          "pick": 129,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": -1.5,
+          "stats": {
+            "gp": 31,
+            "mpg": 31.5,
+            "fgPct": 0.417,
+            "fgm": 4.2,
+            "fga": 10.1,
+            "ftPct": 0.873,
+            "ftm": 1.8,
+            "fta": 2,
+            "tpm": 1.8,
+            "pts": 12.1,
+            "treb": 3.9,
+            "ast": 3,
+            "stl": 1.6,
+            "blk": 0.5,
+            "valueTotal": 1.44,
+            "rank": 103
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "Util",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Jonathan Kuminga",
+          "rk": 166,
+          "nbaTeam": "MIN",
+          "pos": [
+            "SF",
+            "PF"
+          ],
+          "price": 1,
+          "pick": 153,
+          "acquired": "draft",
+          "acquiredDate": "2026-10-18",
+          "projZ": -2.3,
+          "stats": {
+            "gp": 31,
+            "mpg": 31.7,
+            "fgPct": 0.454,
+            "fgm": 5.1,
+            "fga": 11.3,
+            "ftPct": 0.633,
+            "ftm": 2.5,
+            "fta": 3.9,
+            "tpm": 1.6,
+            "pts": 14.3,
+            "treb": 5.5,
+            "ast": 2.6,
+            "stl": 1,
+            "blk": 0.6,
+            "valueTotal": -1.1,
+            "rank": 175
+          },
+          "injury": {
+            "status": "Q",
+            "note": "Shoulder"
+          },
+          "thisWeek": {
+            "slot": "BN",
+            "status": "O",
+            "gameToday": "10:30 pm @ DEN"
+          }
+        },
+        {
+          "name": "Jared McCain",
+          "rk": 173,
+          "nbaTeam": "OKC",
+          "pos": [
+            "PG",
+            "SG"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "FA",
+          "acquiredDate": "2026-10-21 23:09",
+          "projZ": -0.52,
+          "stats": {
+            "gp": 32,
+            "mpg": 29.1,
+            "fgPct": 0.455,
+            "fgm": 5.9,
+            "fga": 12.9,
+            "ftPct": 0.802,
+            "ftm": 2,
+            "fta": 2.5,
+            "tpm": 2.6,
+            "pts": 16.4,
+            "treb": 3.1,
+            "ast": 1.8,
+            "stl": 0.8,
+            "blk": 0.2,
+            "valueTotal": -0.24,
+            "rank": 146
+          },
+          "injury": null,
+          "thisWeek": {
+            "slot": "PG",
+            "status": null,
+            "gameToday": null
+          }
+        },
+        {
+          "name": "Klay Thompson",
+          "rk": 171,
+          "nbaTeam": "MIA",
+          "pos": [
+            "SG",
+            "SF"
+          ],
+          "price": 0,
+          "pick": null,
+          "acquired": "trade",
+          "acquiredDate": "2026-12-28 09:19",
+          "projZ": -1.2,
+          "stats": {
+            "gp": 31,
+            "mpg": 24.5,
+            "fgPct": 0.413,
+            "fgm": 4.6,
+            "fga": 11.3,
+            "ftPct": 0.878,
+            "ftm": 1.2,
+            "fta": 1.3,
+            "tpm": 3.5,
+            "pts": 13.9,
+            "treb": 2,
+            "ast": 2.1,
+            "stl": 0.5,
+            "blk": 0.7,
+            "valueTotal": -0.11,
+            "rank": 143
+          },
+          "injury": null,
+          "thisWeek": null
+        }
+      ],
+      "moveLog": [
+        {
+          "date": "2026-10-21 23:09",
+          "name": "Brandon Ingram",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-10-21 23:09",
+          "name": "Jared McCain",
+          "dir": "in",
+          "how": "FA"
+        },
+        {
+          "date": "2026-12-28 09:19",
+          "name": "Klay Thompson",
+          "dir": "in",
+          "how": "trade"
+        },
+        {
+          "date": "2026-12-28 09:19",
+          "name": "Dillon Brooks",
+          "dir": "out",
+          "how": "trade"
+        }
+      ],
+      "acquisitionsLeft": 17,
+      "projTotals": {
+        "fgPct": 0.4708,
+        "ftPct": 0.7767,
+        "tpm": 1384,
+        "pts": 13760,
+        "treb": 5017,
+        "ast": 2652,
+        "stl": 722,
+        "blk": 453
+      },
+      "projRoto": {
+        "total": 54,
+        "fgPct": 7,
+        "ftPct": 4,
+        "tpm": 7,
+        "pts": 12,
+        "treb": 14,
+        "ast": 3,
+        "stl": 3,
+        "blk": 4
+      },
+      "projRank": 14,
+      "actualTotals": {
+        "fgPct": 0.4717,
+        "ftPct": 0.7557,
+        "tpm": 607,
+        "pts": 5738,
+        "treb": 2034,
+        "ast": 1118,
+        "stl": 334,
+        "blk": 196
+      },
+      "gamesPlayed": 346,
+      "actualRoto": {
+        "total": 65,
+        "fgPct": 10,
+        "ftPct": 2,
+        "tpm": 10,
+        "pts": 14,
+        "treb": 12,
+        "ast": 6,
+        "stl": 6,
+        "blk": 5
+      },
+      "actualRank": 7,
+      "realTotals": {
+        "fgPct": 0.483,
+        "ftPct": 0.748,
+        "tpm": 343,
+        "pts": 3954,
+        "treb": 1534,
+        "ast": 820,
+        "stl": 214,
+        "blk": 133
+      },
+      "realGp": 234,
+      "yahooRank": 9,
+      "realRoto": {
+        "total": 59,
+        "fgPct": 13,
+        "ftPct": 3,
+        "tpm": 3,
+        "pts": 11,
+        "treb": 14,
+        "ast": 7,
+        "stl": 3,
+        "blk": 5
+      },
+      "realRank": 9,
+      "lineup": {
+        "asOf": "2026-12-28",
+        "complete": true,
+        "teamNameInferred": false
+      },
+      "pendingIn": [
+        "Klay Thompson"
+      ],
       "pendingOut": [
-        "Sam Merrill"
+        "Dillon Brooks"
       ]
     },
     {
@@ -9951,44 +10013,6 @@
           }
         },
         {
-          "name": "Klay Thompson",
-          "rk": 171,
-          "nbaTeam": "MIA",
-          "pos": [
-            "SG",
-            "SF"
-          ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-11-05 06:46",
-          "projZ": -1.2,
-          "stats": {
-            "gp": 31,
-            "mpg": 24.5,
-            "fgPct": 0.413,
-            "fgm": 4.6,
-            "fga": 11.3,
-            "ftPct": 0.878,
-            "ftm": 1.2,
-            "fta": 1.3,
-            "tpm": 3.5,
-            "pts": 13.9,
-            "treb": 2,
-            "ast": 2.1,
-            "stl": 0.5,
-            "blk": 0.7,
-            "valueTotal": -0.11,
-            "rank": 143
-          },
-          "injury": null,
-          "thisWeek": {
-            "slot": "BN",
-            "status": null,
-            "gameToday": null
-          }
-        },
-        {
           "name": "Daniel Gafford",
           "rk": 151,
           "nbaTeam": "DAL",
@@ -10026,38 +10050,40 @@
           }
         },
         {
-          "name": "Naji Marshall",
-          "rk": 137,
-          "nbaTeam": "DAL",
+          "name": "Dillon Brooks",
+          "rk": 240,
+          "nbaTeam": "PHX",
           "pos": [
-            "SG",
             "SF",
             "PF"
           ],
-          "price": 0,
-          "pick": null,
-          "acquired": "FA",
-          "acquiredDate": "2026-11-22 13:15",
-          "projZ": -2.32,
+          "price": 1,
+          "pick": 142,
+          "acquired": "trade",
+          "acquiredDate": "2026-12-28 09:19",
+          "projZ": -1.09,
           "stats": {
-            "gp": 26,
-            "mpg": 22.3,
-            "fgPct": 0.455,
-            "fgm": 3.7,
-            "fga": 8.2,
-            "ftPct": 0.754,
-            "ftm": 1.8,
-            "fta": 2.3,
-            "tpm": 0.9,
-            "pts": 10.2,
-            "treb": 2.4,
-            "ast": 2.8,
-            "stl": 1.5,
+            "gp": 27,
+            "mpg": 29.2,
+            "fgPct": 0.49,
+            "fgm": 6.7,
+            "fga": 13.6,
+            "ftPct": 0.779,
+            "ftm": 2,
+            "fta": 2.5,
+            "tpm": 2,
+            "pts": 17.3,
+            "treb": 3.4,
+            "ast": 2.3,
+            "stl": 0.6,
             "blk": 0.1,
-            "valueTotal": -1.88,
-            "rank": 195
+            "valueTotal": -0.3,
+            "rank": 148
           },
-          "injury": null,
+          "injury": {
+            "status": "O",
+            "note": "Knee"
+          },
           "thisWeek": null
         }
       ],
@@ -10187,54 +10213,72 @@
           "name": "Andrew Wiggins",
           "dir": "out",
           "how": "drop"
+        },
+        {
+          "date": "2026-12-21 21:08",
+          "name": "Naji Marshall",
+          "dir": "out",
+          "how": "drop"
+        },
+        {
+          "date": "2026-12-28 09:19",
+          "name": "Klay Thompson",
+          "dir": "out",
+          "how": "trade"
+        },
+        {
+          "date": "2026-12-28 09:19",
+          "name": "Dillon Brooks",
+          "dir": "in",
+          "how": "trade"
         }
       ],
       "acquisitionsLeft": 14,
       "projTotals": {
-        "fgPct": 0.4995,
-        "ftPct": 0.7915,
-        "tpm": 1366,
-        "pts": 12847,
-        "treb": 4171,
-        "ast": 2472,
-        "stl": 646,
-        "blk": 467
+        "fgPct": 0.505,
+        "ftPct": 0.7932,
+        "tpm": 1214,
+        "pts": 12279,
+        "treb": 3948,
+        "ast": 2290,
+        "stl": 566,
+        "blk": 448
       },
       "projRoto": {
-        "total": 39,
+        "total": 31,
         "fgPct": 14,
         "ftPct": 5,
-        "tpm": 6,
-        "pts": 6,
+        "tpm": 2,
+        "pts": 4,
         "treb": 1,
-        "ast": 2,
+        "ast": 1,
         "stl": 1,
-        "blk": 4
+        "blk": 3
       },
       "projRank": 15,
       "actualTotals": {
-        "fgPct": 0.4915,
-        "ftPct": 0.7841,
-        "tpm": 547,
-        "pts": 5244,
-        "treb": 1561,
-        "ast": 1019,
-        "stl": 279,
-        "blk": 231
+        "fgPct": 0.5021,
+        "ftPct": 0.7803,
+        "tpm": 469,
+        "pts": 5015,
+        "treb": 1529,
+        "ast": 943,
+        "stl": 241,
+        "blk": 209
       },
-      "gamesPlayed": 318,
+      "gamesPlayed": 288,
       "actualRoto": {
-        "total": 52,
+        "total": 44,
         "fgPct": 15,
         "ftPct": 5,
-        "tpm": 5,
-        "pts": 10,
+        "tpm": 2,
+        "pts": 9,
         "treb": 1,
-        "ast": 3,
-        "stl": 2,
-        "blk": 11
+        "ast": 2,
+        "stl": 1,
+        "blk": 9
       },
-      "actualRank": 12,
+      "actualRank": 14,
       "realTotals": {
         "fgPct": 0.477,
         "ftPct": 0.796,
@@ -10265,9 +10309,11 @@
         "teamNameInferred": false
       },
       "pendingIn": [
-        "Naji Marshall"
+        "Dillon Brooks"
       ],
-      "pendingOut": []
+      "pendingOut": [
+        "Klay Thompson"
+      ]
     }
   ],
   "draft": [
