@@ -1,6 +1,6 @@
 # Morning editorial — 2026-12-30
 
-Luka Dončić is back, and he showed no sign of a sore quad: 40 points, 10 assists, six threes and 8-of-10 at the line in a win over Houston, after three missed games (NYT, Dallas Hoops Journal). Victor Wembanyama's return was just as good for Finn: 25 points, 9 rebounds and seven blocks against Memphis. The night's best line belonged to Billy's Cooper Flagg again: 39, 11 and 10 with three steals and three blocks. That's two monster games in four days.
+Luka Dončić is back, and he showed no sign of a sore quad: 40 points, 10 assists, six threes and 8-of-10 at the line in a win over Houston, after two missed games (NYT, Dallas Hoops Journal). Victor Wembanyama's return was just as good for Finn: 25 points, 9 rebounds and seven blocks against Memphis. The night's best line belonged to Billy's Cooper Flagg again: 39, 11 and 10 with three steals and three blocks. That's two monster games in four days.
 
 The rest of your night went worse. Shut Up and Jam finished -17.6 overall: Day'Ron Sharpe went 2-of-12 and Jalen Suggs 4-of-11, and FG% slipped a point to 8. You're .0008 behind Bitsketball there, so it's still in reach. Steals are your other close race: you're one behind vincemvpcarter, twelve clear of Billy. Finn gave back an assist point to Grilled by a single assist but picked up an FT% point. The end-of-week projection has Billy 92, Finn 88, and you 83. Billy's title odds are 47%, yours 32%, and Finn's top-third chance is 75%.
 
