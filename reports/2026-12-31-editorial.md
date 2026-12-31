@@ -1,0 +1,11 @@
+# Morning editorial — 2026-12-31
+
+Miles Bridges had the night of the season for Shut Up and Jam: 33 points, six threes, and 11-of-14 from the field, +15.1 against projection. It was the third-best line in the league. The one sour note was Jaylen Brown's 36 for Full Court Rex, which nudged them past you in points. You're now 19 behind them, and you lost that point (13 to 12) despite Bridges' night. Finn had a rough Tuesday at -17.0 overall, but picked up a point in FG% and one in assists. Finn is at 88 now, you're at 82, and Billy is at 91.5.
+
+The end-of-week projection has Billy 92, Finn 89, you 81. Your close races are mostly on defense. In steals you're five behind vincemvpcarter and 13 ahead of Billy. In points you're 19 behind Full Court Rex and 24 ahead of Bitsketball. FG% is still a coin flip, .0007 behind Bitsketball. Finn's FG% point is the thinnest on either team, with Poughkeepsie .0007 above and Fishy .0011 below. Finn also leads Grilled by five assists. The title odds barely moved: Billy 46%, you 35%, Finn 9%.
+
+The injury news keeps coming. ESPN now expects Franz Wagner back **Jan 3** and says it "seems safe to rule Wagner out" for the Detroit back-to-back Thursday and Friday, so benching him on Monday has worked out. Quickley sat Wednesday with his finger injury and is questionable Friday. Bey missed his first game of the season with an illness. On Finn's side, VJ Edgecombe landed on his head after a Devin Booker Flagrant 1 (Sportsnet, Yahoo Sports). He's listed as questionable with a back injury, and the head contact itself hasn't been addressed, so watch his status.
+
+Looking ahead to the Jan 4 lock, the theme is availability rather than talent. Franz, Garland, Quickley and Edgecombe all need a clean report by Sunday before they're safe starts. The cheapest hedge is your bench depth. Paul Reed, Day'Ron Sharpe and Khaman Maluach play every week, and the solver has rated them within a few tenths of a point of the injured starters. Run `npm run lineup` Sunday night with the latest injuries.
+
+Nine games tonight for New Year's Eve, with six and a half of yours. Watch Bam and Luka tonight; FG% hinges on them, and a clean shooting night from both could be the last point you pick up in 2026. Happy New Year to both managers.
