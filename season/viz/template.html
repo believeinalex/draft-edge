@@ -57,7 +57,7 @@
   <header class="cv-sec-head" style="gap:8px">
     <h1 id="title">Category velocity</h1>
     <p class="cv-lede" id="headline" data-draw="headline" data-source="standings odds">—</p>
-    <p class="cv-muted">Data as of {{ASOF}}. Yahoo league standings for the 15 teams, 8 categories, from {{FIRST}} to {{ASOF_SHORT}}. Pick a team to follow and one to compare with. Every chart responds.</p>
+    <p class="cv-muted">Data as of {{ASOF}}. Category totals for the 15 teams, 8 categories, from {{FIRST}} to {{ASOF_SHORT}}, updated every morning. Last Yahoo standings: {{YAHOO_LATEST}}; days without them are rebuilt from box scores. Pick a team to follow and one to compare with. Every chart responds.</p>
   </header>
 
   <div class="cv-bar" id="controls">
@@ -194,6 +194,6 @@
 
   <details class="cv-note" id="method">
     <summary>How the numbers are built</summary>
-    <p class="cv-muted">Standings are the Yahoo snapshots saved in the repo, {{NSNAPS}} of them from {{FIRST}} to {{ASOF_SHORT}}, spaced unevenly. Velocity compares checkpoints: {{CHECKPOINTS}}. Per-game rates use the change in team games played. Gaps and rank charts use all ten snapshots on a true time axis. Projections apply the draft-day player projections to current rosters, so a team that traded heavily is compared with the roster it has now. The page is rebuilt by season/viz/build_velocity.js each time the morning run completes.</p>
+    <p class="cv-muted">Standings are the {{NSNAPS}} Yahoo snapshots saved in the repo, the latest from {{YAHOO_LATEST}}. Another {{NREBUILT}} days between and after them are rebuilt by the morning report: the last Yahoo totals plus every ESPN box score since, credited to each team's locked lineup. Past rebuilds have landed within a couple of counts of the next Yahoo snapshot. If ESPN box scores were unavailable that morning, the day is left out. Velocity compares checkpoints: {{CHECKPOINTS}}. Per-game rates use the change in team games played. Gaps and rank charts use every day available on a true time axis. Projections apply the draft-day player projections to current rosters, so a team that traded heavily is compared with the roster it has now. The page is rebuilt by season/viz/build_velocity.js each time the morning run completes.</p>
   </details>
 </div>

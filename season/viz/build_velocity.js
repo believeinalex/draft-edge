@@ -1,5 +1,5 @@
 // Builds docs/index.html: the self-contained "Category Velocity" dashboard (GitHub Pages).
-// Reads season/standings, season/league.json, season/transactions.json and reports/*.json.
+// Reads season/standings (gaps filled from reports/*.json, see daily_totals.js), season/league.json, season/transactions.json and reports/*.json.
 // Run: npm run viz   (also runs at the end of npm run morning)
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', '..'), V = __dirname;
@@ -16,9 +16,13 @@ const fmtShort = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', {
 const days = (a, b) => (new Date(b) - new Date(a)) / 864e5;
 
 const files = fs.readdirSync(path.join(ROOT, 'season/standings')).filter((f) => /^\d{4}-\d\d-\d\d\.json$/.test(f)).sort();
+// Yahoo standings where saved; every other morning uses that day's report totals, rebuilt from box scores
+const yahooDates = files.map((f) => f.slice(0, 10)), yahoo = new Set(yahooDates);
+const snapshots = files.map((f) => ({ ...JSON.parse(fs.readFileSync(path.join(ROOT, 'season/standings', f))), asOf: f.slice(0, 10) }))
+  .concat(require('./daily_totals.js').dailyTotals(path.join(ROOT, 'reports'), yahooDates)).sort((a, b) => (a.asOf < b.asOf ? -1 : 1));
 const standings = [], snaps = {};
-for (const f of files) {
-  const d = JSON.parse(fs.readFileSync(path.join(ROOT, 'season/standings', f))), date = f.slice(0, 10);
+for (const d of snapshots) {
+  const date = d.asOf;
   const teams = d.teams.map((t) => ({ ...t, team: norm(t.team) })), N = teams.length;
   const rk = {}; CATS.forEach((c) => (rk[c] = rankAvg(teams.map((t) => t[c]))));
   const rows = teams.map((t, i) => { const r = { date, team: t.team, gp: t.gp, yahooRank: t.yahooRank }; CATS.forEach((c) => { r[c] = t[c]; r['rk_' + c] = rk[c][i]; r['rp_' + c] = N + 1 - rk[c][i]; }); r.rotoTotal = CATS.reduce((s, c) => s + r['rp_' + c], 0); return r; });
@@ -26,9 +30,11 @@ for (const f of files) {
   standings.push(...rows); snaps[date] = rows;
 }
 const dates = Object.keys(snaps), latest = dates[dates.length - 1];
-// checkpoints: first snapshot on/after Oct 26, then each snapshot 3+ days after the last; always end on the latest
+// checkpoints: first snapshot on/after Oct 26, then each one 3+ days after the last; always end on the latest.
+// Rebuilt daily totals only count on Mondays (the lineup lock), so periods stay about a week long.
+const isMonday = (d) => new Date(d + 'T00:00:00Z').getUTCDay() === 1;
 let CK = [];
-for (const d of dates) { if (d < '2026-10-26') continue; if (!CK.length || days(CK[CK.length - 1], d) >= 3) CK.push(d); }
+for (const d of dates) { if (d < '2026-10-26' || !(yahoo.has(d) || isMonday(d))) continue; if (!CK.length || days(CK[CK.length - 1], d) >= 3) CK.push(d); }
 if (CK[CK.length - 1] !== latest) { if (CK.length > 1 && days(CK[CK.length - 1], latest) < 3) CK.pop(); CK.push(latest); }
 const periods = []; let prev = null, prevDate = 'start';
 for (const date of CK) {
@@ -76,7 +82,7 @@ const injData = inj ? { injTop: inj.topDaily, injNow: inj.now, injWeekly: inj.we
 const data = { ...injData, standings, periods, odds, trades, players, projection, draftTeams, draftPicks, draftBrackets, draftAges, draftYears, hindsight };
 
 const STATS_ASOF = JSON.parse(fs.readFileSync(path.join(ROOT, 'stats/latest.json'))).asOf;
-const sub = { INJ_FROM: inj && inj.from ? fmtShort(inj.from) : 'the first report', INJ_ASOF: inj && inj.asOf ? fmtShort(inj.asOf) : 'the latest report', STATS_ASOF: fmtShort(STATS_ASOF), ASOF: fmtLong(latest), ASOF_SHORT: fmtShort(latest), FIRST: fmtShort(dates[0]), ODDS_FIRST: odds.length ? fmtShort(odds[0].date) : 'the first run', NSNAPS: String(dates.length), HINDSIGHT_THROUGH: hindsightThrough ? fmtShort(hindsightThrough) : 'the latest box score', CHECKPOINTS: CK.map(fmtShort).join(', ').replace(/, ([^,]*)$/, ' and $1') };
+const sub = { INJ_FROM: inj && inj.from ? fmtShort(inj.from) : 'the first report', INJ_ASOF: inj && inj.asOf ? fmtShort(inj.asOf) : 'the latest report', STATS_ASOF: fmtShort(STATS_ASOF), ASOF: fmtLong(latest), ASOF_SHORT: fmtShort(latest), FIRST: fmtShort(dates[0]), ODDS_FIRST: odds.length ? fmtShort(odds[0].date) : 'the first run', NSNAPS: String(yahooDates.length), YAHOO_LATEST: fmtShort(yahooDates[yahooDates.length - 1]), NREBUILT: String(dates.length - yahooDates.length), HINDSIGHT_THROUGH: hindsightThrough ? fmtShort(hindsightThrough) : 'the latest box score', CHECKPOINTS: CK.map(fmtShort).join(', ').replace(/, ([^,]*)$/, ' and $1') };
 let body = fs.readFileSync(path.join(V, 'template.html'), 'utf8').replace(/\{\{(\w+)\}\}/g, (_, k) => sub[k]);
 const tokens = `
 :root{--color-fg:#1c1f24;--color-fg-muted:#5f6670;--color-bg:#ffffff;--color-panel:#f6f7f9;--color-border-line:#dfe2e7;--cds-text-secondary:#444b55;--cds-chart-muted:#9aa1ab;--cds-chart-grid:#e8eaee;--cds-chart-axis:#a9afb8;--cds-surface-popover:#ffffff;--cds-border:#cfd3d9;--cds-shadow-popover:0 4px 14px rgba(0,0,0,.14);
@@ -100,4 +106,4 @@ const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta n
 <script>${fs.readFileSync(path.join(V, 'app.js'), 'utf8')}</script></body></html>`;
 fs.mkdirSync(path.join(ROOT, 'docs'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'docs/index.html'), html);
-console.log(`[viz] docs/index.html: ${dates.length} snapshots through ${latest}, checkpoints ${CK.join(' ')}, ${odds.length} odds rows, ${(html.length / 1024).toFixed(0)} KB`);
+console.log(`[viz] docs/index.html: ${yahooDates.length} Yahoo snapshots + ${dates.length - yahooDates.length} rebuilt days through ${latest}, checkpoints ${CK.join(' ')}, ${odds.length} odds rows, ${(html.length / 1024).toFixed(0)} KB`);

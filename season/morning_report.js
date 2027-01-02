@@ -332,6 +332,7 @@ async function main() {
       boxBase.clear();
       warn.push(`Couldn't total season shot attempts from ESPN box scores (${e.message}); percentages since the base standings use attempts estimated from the current lineups and can drift.`);
     }
+    let exact = st.asOf === cur.asOf; // season totals so far are exact (Yahoo's own, or rebuilt from box scores)
     if (st.asOf < cur.asOf) {
       const emptyX = () => ({ gp: 0, fgm: 0, fga: 0, ftm: 0, fta: 0, tpm: 0, pts: 0, treb: 0, ast: 0, stl: 0, blk: 0 });
       const extra = new Map();
@@ -344,7 +345,6 @@ async function main() {
       // Exact ESPN box scores for each game day since the base standings, credited to the team
       // whose locked lineup (that week's) holds the player. Falls back to differencing the
       // rounded season snapshots if ESPN can't be reached or a game day isn't final.
-      let exact = false;
       try {
         if (!lineupFiles.length) throw new Error('no lineup snapshots');
         const staged = [];
@@ -461,7 +461,7 @@ async function main() {
     rotoPoints(teams, 'real');
     rotoPoints(teams, 'proj');
     rotoPoints(teams, 'eow');
-    standingsJson = { base: st.asOf, statsThrough: cur.asOf, teams: teams.map(t => ({ name: t.name, gpNow: t.gpNow, gamesTonight: t.games, now: t.realTotals, nowRoto: t.realRoto, nowRank: t.realRank, proj: t.projTotals, projRoto: t.projRoto, projRank: t.projRank, gamesEow: t.gamesEow, eow: t.eowTotals, eowRoto: t.eowRoto, eowRank: t.eowRank })) };
+    standingsJson = { base: st.asOf, statsThrough: cur.asOf, exact, teams: teams.map(t => ({ name: t.name, gpNow: t.gpNow, gamesTonight: t.games, now: t.realTotals, nowRoto: t.realRoto, nowRank: t.realRank, proj: t.projTotals, projRoto: t.projRoto, projRank: t.projRank, gamesEow: t.gamesEow, eow: t.eowTotals, eowRoto: t.eowRoto, eowRank: t.eowRank })) };
     md.push(`"Now" = Yahoo standings ${st.asOf}${st.asOf < cur.asOf ? ` plus games through stats ${cur.asOf}, rebuilt from player stats` : ''}. "Tonight" adds today's ${tonight.size / 2} NBA games; "EOW" adds every remaining game through Sunday ${days[days.length - 1]}. Each player in a locked active lineup counts his projected per-game stats, weighted by injury status (O/D 0, Q 0.5, P 0.9; an out player counts 0.7 from his ESPN return date). Players traded or dropped mid-week keep counting for the team whose lineup they're locked into until the next lock, as Yahoo does.`, '');
     md.push('| Now | Tonight | EOW | Team | Games tonight / EOW | Points now → tonight → EOW | ' + CATS.map(c => `${c} (EOW)`).join(' | ') + ' |');
     md.push('|---|---|---|---|---|---|' + CATS.map(() => '---').join('|') + '|');
